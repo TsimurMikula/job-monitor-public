@@ -1,0 +1,43 @@
+# Test master CV (fictional person). Real one: config/apply/master.yaml.
+name: {ru: Иван Петров, en: Ivan Petrov}
+file_stem: Petrov_Ivan_Frontend_Angular_CV
+headline: {ru: Frontend-разработчик (Angular), en: Frontend Developer (Angular)}
+location: {ru: "Минск, Беларусь", en: "Minsk, Belarus"}
+links: {github: "https://github.com/example"}
+skills:  # groups in CV order; skills: canonical name -> [synonyms]
+  - group: {ru: Фронтенд, en: Frontend}
+    skills:
+      Angular: [Angular 17, Angular 2+]
+      TypeScript: [TS]
+  - group: {ru: Состояние и данные, en: State & data}
+    skills:
+      RxJS: []
+      NGXS: []
+  - group: {ru: Графика, en: Graphics}
+    skills:
+      Konva: [Konva.js]
+learning: [NestJS]
+header_stack: [Angular, TypeScript, RxJS]
+languages:
+  - {ru: "Русский — родной", en: "Russian — native"}
+  - {ru: "Английский — B1", en: "English — B1"}
+projects:
+  - id: p1
+    company: {ru: Альфа Софт, en: Alfa Soft}
+    role: {ru: Frontend-разработчик, en: Frontend Developer}
+    start: "2022-04"
+    end: null
+    about: {ru: "Редактор схем для инженеров", en: "Diagram editor for engineers"}
+    stack: [Angular, NGXS, RxJS, Konva]
+    facts:
+      - id: p1.f1
+        ru: "Перевёл сборку на Nx, время CI сократилось с 20 до 8 минут"
+        en: "Moved the build to Nx, CI time went from 20 to 8 minutes"
+      - id: p1.f2
+        ru: "Сделал редактор схем на Konva для 3 продуктов компании"
+        en: "Built a Konva diagram editor used in 3 company products"
+previous:
+  - {ru: "Инженер-технолог, Завод, 2017–2020", en: "Process Engineer, Plant, 2017–2020"}
+
+education:
+  - {ru: "БГУИР, программная инженерия, 2021", en: "BSUIR, Software Engineering, 2021"}

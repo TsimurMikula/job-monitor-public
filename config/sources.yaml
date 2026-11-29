@@ -1,0 +1,40 @@
+# Какие источники включены и с какими параметрами. Паузы и частота — по docs/fetch-policy.md.
+
+habr:
+  enabled: true
+  # Поиск Хабра широкий (по «Angular» приходят и .NET, и QA) — лишнее отсекает префильтр.
+  queries: [Angular, NestJS]
+  pause_seconds: [10, 40]
+
+telegram:
+  enabled: true
+  # Какие каналы читать и как часто (tier) — config/telegram_channels.yaml, только status: active.
+  registry: config/telegram_channels.yaml
+  max_channels_per_run: 5
+  pause_seconds: [15, 60]
+
+linkedin:
+  # Выключен 26.10: гостевой поиск даёт мусор и 429. LinkedIn со входом смотрит скилл «поиск» (Claude in Chrome).
+  # Перед включением удалить sources.linkedin из state.json.
+  enabled: false
+  # Гостевой поиск без аккаунта (src/jobbot/sources/linkedin.py). С раннеров LinkedIn отвечает 429 уже на
+  # 2-й запрос, поэтому визит короткий, но в каждом запуске: 1 страница поиска (10 новых карточек) и до 3
+  # описаний до первого отказа. Поиски берутся по очереди, по одному за визит.
+  searches:
+    - {keywords: Angular, location: European Union, remote: true}
+    - {keywords: Angular, location: Belarus, remote: false}  # офисы в Минске тоже подходят
+    - {keywords: NestJS, location: European Union, remote: true}
+    - {keywords: NestJS, location: Belarus, remote: false}
+  visit_gap_hours: [2, 2.5]  # запуски идут раз в 3+ ч; это только защита от ручных перезапусков подряд
+  pause_seconds: [30, 90]
+
+himalayas:
+  # Выключен 26.10: за 2 дня ни одной подходящей (стажировки, бэкенд, международные), а оценки съедал.
+  # Перед включением удалить sources.himalayas из state.json (иначе всплеск вакансий за 7 дней).
+  enabled: false
+  # Официальный API доски удалёнки (src/jobbot/sources/himalayas.py). В каждом запуске по 1 запросу на поиск:
+  # 20 новых вакансий, открытых для кандидатов из `country` (без ограничения по стране или со страной в списке).
+  # Описание приходит в ответе поиска. Условия API: ссылка — applicationLink, источник — Himalayas.
+  queries: [Angular, NestJS]
+  country: BY
+  pause_seconds: [5, 15]

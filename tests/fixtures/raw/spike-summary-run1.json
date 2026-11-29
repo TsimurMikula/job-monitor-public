@@ -1,0 +1,170 @@
+[
+  {
+    "source": "hh",
+    "request": "areas",
+    "status": 200,
+    "items": 0,
+    "ms": 515,
+    "note": ""
+  },
+  {
+    "source": "hh",
+    "request": "vacancies",
+    "status": 403,
+    "items": 0,
+    "ms": 607,
+    "note": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1792770084323842ed190b2ddbdb9003\"}"
+  },
+  {
+    "source": "habr",
+    "request": "rss",
+    "status": 200,
+    "items": 8,
+    "ms": 451,
+    "note": ""
+  },
+  {
+    "source": "habr",
+    "request": "api_frontend",
+    "status": 200,
+    "items": 0,
+    "ms": 587,
+    "note": ""
+  },
+  {
+    "source": "habr",
+    "request": "vacancy_page",
+    "status": 200,
+    "items": 1,
+    "ms": 567,
+    "note": ""
+  },
+  {
+    "source": "habr",
+    "request": "vacancy_page",
+    "status": 200,
+    "items": 1,
+    "ms": 655,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "YotolabFrontend",
+    "status": 200,
+    "items": 20,
+    "ms": 486,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "frontend_remote",
+    "status": 200,
+    "items": 20,
+    "ms": 372,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "getitrussia",
+    "status": 200,
+    "items": 20,
+    "ms": 431,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "job_react",
+    "status": 200,
+    "items": 20,
+    "ms": 465,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "rabotafrontend",
+    "status": 200,
+    "items": 14,
+    "ms": 431,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "geekjobs",
+    "status": 200,
+    "items": 12,
+    "ms": 360,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "habr_career",
+    "status": 200,
+    "items": 19,
+    "ms": 380,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "jsdevjob",
+    "status": 200,
+    "items": 15,
+    "ms": 490,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "javascript_jobs_feed",
+    "status": 200,
+    "items": 20,
+    "ms": 339,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "remocate",
+    "status": 200,
+    "items": 20,
+    "ms": 323,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "forfrontend",
+    "status": 200,
+    "items": 12,
+    "ms": 351,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "angular_jobs_feed",
+    "status": 200,
+    "items": 20,
+    "ms": 516,
+    "note": ""
+  },
+  {
+    "source": "telegram",
+    "request": "JScript_jobs",
+    "status": 200,
+    "items": 20,
+    "ms": 421,
+    "note": ""
+  },
+  {
+    "source": "linkedin",
+    "request": "search",
+    "status": "ok",
+    "items": 20,
+    "ms": 5428,
+    "note": ""
+  },
+  {
+    "source": "linkedin",
+    "request": "search_with_description",
+    "status": "ok",
+    "items": 3,
+    "ms": 2320,
+    "note": "with_description=3; errors={}"
+  }
+]

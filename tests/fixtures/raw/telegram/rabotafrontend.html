@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>FrontEnd Работа – Telegram</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="X-UA-Compatible"
+     content="IE=edge" />
+    <meta name="MobileOptimized" content="176" />
+    <meta name="HandheldFriendly" content="True" />
+    
+<meta property="og:title" content="FrontEnd Работа">
+<meta property="og:image" content="https://cdn4.telesco.pe/file/sYFxRxXmJWNQfj-h-TzP6dTGs_F0XZZFTmvYskd4AoluqJAPLDlsnW38Idap95JrKsoKzq1hfJmEqlFznFHYsADrodGcmDf8yq8aPcC7o-47eKDe4sEKiUoOsO-O8LYMAmiWj1OA6hrTUrQvKlTzVUhKzKB6WkgQ5is2UDOYSSVh8t_jZ90GTIE0zMcTkzdCD0lnLRc87PUgOAIFlmpFJX0YgW0DS0Wf9mkQIcxNdFOEGsJfaaSWPuhZe_RmOyQSgsVlAXE4MJjyzJbftGptyHdC70njSsrlVCFhRkBN7Qt4zrauj0f-NE4vnbLbGQyLTJDJBsXzq53RGxNfq_aiXg.jpg">
+<meta property="og:site_name" content="Telegram">
+<meta property="og:description" content="Вакансии для FrontEnd разработчиков.
+
+По рекламе : @recruiter">
+
+<meta property="twitter:title" content="FrontEnd Работа">
+<meta property="twitter:image" content="https://cdn4.telesco.pe/file/sYFxRxXmJWNQfj-h-TzP6dTGs_F0XZZFTmvYskd4AoluqJAPLDlsnW38Idap95JrKsoKzq1hfJmEqlFznFHYsADrodGcmDf8yq8aPcC7o-47eKDe4sEKiUoOsO-O8LYMAmiWj1OA6hrTUrQvKlTzVUhKzKB6WkgQ5is2UDOYSSVh8t_jZ90GTIE0zMcTkzdCD0lnLRc87PUgOAIFlmpFJX0YgW0DS0Wf9mkQIcxNdFOEGsJfaaSWPuhZe_RmOyQSgsVlAXE4MJjyzJbftGptyHdC70njSsrlVCFhRkBN7Qt4zrauj0f-NE4vnbLbGQyLTJDJBsXzq53RGxNfq_aiXg.jpg">
+<meta property="twitter:site" content="@recruiter">
+
+<meta property="al:ios:app_store_id" content="686449807">
+<meta property="al:ios:app_name" content="Telegram Messenger">
+<meta property="al:ios:url" content="tg://resolve?domain=rabotafrontend">
+
+<meta property="al:android:url" content="tg://resolve?domain=rabotafrontend">
+<meta property="al:android:app_name" content="Telegram">
+<meta property="al:android:package" content="org.telegram.messenger">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@recruiter">
+<meta name="twitter:description" content="Вакансии для FrontEnd разработчиков.
+
+По рекламе : @recruiter
+">
+
+    <link rel="prev" href="/s/rabotafrontend?before=560">
+<link rel="canonical" href="/s/rabotafrontend?before=580">
+
+    <script>window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement&&document.documentElement.classList&&document.documentElement.classList.add('theme_dark');</script>
+    <link rel="icon" type="image/svg+xml" href="//telegram.org/img/website_icon.svg?4">
+<link rel="apple-touch-icon" sizes="180x180" href="//telegram.org/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="//telegram.org/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="//telegram.org/img/favicon-16x16.png">
+<link rel="alternate icon" href="//telegram.org/img/favicon.ico" type="image/x-icon" />
+    <link href="//telegram.org/css/font-roboto.css?1" rel="stylesheet" type="text/css">
+    <link href="//telegram.org/css/widget-frame.css?75" rel="stylesheet" media="screen">
+    <link href="//telegram.org/css/telegram-web.css?39" rel="stylesheet" media="screen">
+    <script>TBaseUrl='/';</script>
+    <style>        .user-color-12 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #3391d4 0px, #3391d4 5px, #7dd3f0 5px, #7dd3f0 10px);
+          --user-accent-color: #3391d4;
+          --user-background: #3391d41f;
+        }        .user-color-10 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #27a910 0px, #27a910 5px, #a7dc57 5px, #a7dc57 10px);
+          --user-accent-color: #27a910;
+          --user-background: #27a9101f;
+        }        .user-color-8 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #e0802b 0px, #e0802b 5px, #fac534 5px, #fac534 10px);
+          --user-accent-color: #e0802b;
+          --user-background: #e0802b1f;
+        }        .user-color-7 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #e15052 0px, #e15052 5px, #f9ae63 5px, #f9ae63 10px);
+          --user-accent-color: #e15052;
+          --user-background: #e150521f;
+        }        .user-color-9 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #a05ff3 0px, #a05ff3 5px, #f48fff 5px, #f48fff 10px);
+          --user-accent-color: #a05ff3;
+          --user-background: #a05ff31f;
+        }        .user-color-11 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #27acce 0px, #27acce 5px, #82e8d6 5px, #82e8d6 10px);
+          --user-accent-color: #27acce;
+          --user-background: #27acce1f;
+        }        .user-color-13 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #dd4371 0px, #dd4371 5px, #ffbe9f 5px, #ffbe9f 10px);
+          --user-accent-color: #dd4371;
+          --user-background: #dd43711f;
+        }        .user-color-14 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #247bed 0px, #247bed 5px, #f04856 5px, #f04856 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #247bed;
+          --user-background: #247bed1f;
+        }        .user-color-15 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #d67722 0px, #d67722 5px, #1ea011 5px, #1ea011 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #d67722;
+          --user-background: #d677221f;
+        }        .user-color-16 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #179e42 0px, #179e42 5px, #e84a3f 5px, #e84a3f 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #179e42;
+          --user-background: #179e421f;
+        }        .user-color-17 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #2894af 0px, #2894af 5px, #6fc456 5px, #6fc456 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #2894af;
+          --user-background: #2894af1f;
+        }        .user-color-18 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #0c9ab3 0px, #0c9ab3 5px, #ffad95 5px, #ffad95 10px, #ffe6b5 10px, #ffe6b5 15px);
+          --user-accent-color: #0c9ab3;
+          --user-background: #0c9ab31f;
+        }        .user-color-19 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #7757d6 0px, #7757d6 5px, #f79610 5px, #f79610 10px, #ffde8e 10px, #ffde8e 15px);
+          --user-accent-color: #7757d6;
+          --user-background: #7757d61f;
+        }        .user-color-20 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #1585cf 0px, #1585cf 5px, #f2ab1d 5px, #f2ab1d 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #1585cf;
+          --user-background: #1585cf1f;
+        }        body.dark .user-color-12, html.theme_dark .user-color-12 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #52bfff 0px, #52bfff 5px, #0b5494 5px, #0b5494 10px);
+          --user-accent-color: #52bfff;
+          --user-background: #52bfff1f;
+        }        body.dark .user-color-10, html.theme_dark .user-color-10 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #a7eb6e 0px, #a7eb6e 5px, #167e2d 5px, #167e2d 10px);
+          --user-accent-color: #a7eb6e;
+          --user-background: #a7eb6e1f;
+        }        body.dark .user-color-8, html.theme_dark .user-color-8 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ecb04e 0px, #ecb04e 5px, #c35714 5px, #c35714 10px);
+          --user-accent-color: #ecb04e;
+          --user-background: #ecb04e1f;
+        }        body.dark .user-color-7, html.theme_dark .user-color-7 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ff9380 0px, #ff9380 5px, #992f37 5px, #992f37 10px);
+          --user-accent-color: #ff9380;
+          --user-background: #ff93801f;
+        }        body.dark .user-color-9, html.theme_dark .user-color-9 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #c697ff 0px, #c697ff 5px, #5e31c8 5px, #5e31c8 10px);
+          --user-accent-color: #c697ff;
+          --user-background: #c697ff1f;
+        }        body.dark .user-color-11, html.theme_dark .user-color-11 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #40d8d0 0px, #40d8d0 5px, #045c7f 5px, #045c7f 10px);
+          --user-accent-color: #40d8d0;
+          --user-background: #40d8d01f;
+        }        body.dark .user-color-13, html.theme_dark .user-color-13 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ff86a6 0px, #ff86a6 5px, #8e366e 5px, #8e366e 10px);
+          --user-accent-color: #ff86a6;
+          --user-background: #ff86a61f;
+        }        body.dark .user-color-14, html.theme_dark .user-color-14 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #3fa2fe 0px, #3fa2fe 5px, #e5424f 5px, #e5424f 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #3fa2fe;
+          --user-background: #3fa2fe1f;
+        }        body.dark .user-color-15, html.theme_dark .user-color-15 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ff905e 0px, #ff905e 5px, #32a527 5px, #32a527 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #ff905e;
+          --user-background: #ff905e1f;
+        }        body.dark .user-color-16, html.theme_dark .user-color-16 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #66d364 0px, #66d364 5px, #d5444f 5px, #d5444f 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #66d364;
+          --user-background: #66d3641f;
+        }        body.dark .user-color-17, html.theme_dark .user-color-17 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #22bce2 0px, #22bce2 5px, #3da240 5px, #3da240 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #22bce2;
+          --user-background: #22bce21f;
+        }        body.dark .user-color-18, html.theme_dark .user-color-18 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #22bce2 0px, #22bce2 5px, #ff9778 5px, #ff9778 10px, #ffda6b 10px, #ffda6b 15px);
+          --user-accent-color: #22bce2;
+          --user-background: #22bce21f;
+        }        body.dark .user-color-19, html.theme_dark .user-color-19 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #9791ff 0px, #9791ff 5px, #f2731d 5px, #f2731d 10px, #ffdb59 10px, #ffdb59 15px);
+          --user-accent-color: #9791ff;
+          --user-background: #9791ff1f;
+        }        body.dark .user-color-20, html.theme_dark .user-color-20 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #3da6eb 0px, #3da6eb 5px, #eea51d 5px, #eea51d 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #3da6eb;
+          --user-background: #3da6eb1f;
+        }.user-color-6, .user-color-4, .user-color-2, .user-color-0, .user-color-1, .user-color-3, .user-color-5,   .user-color-default {
+    --user-accent-color: var(--accent-color);
+    --user-accent-background: var(--accent-background);
+    --user-line-gradient: linear-gradient(45deg, var(--accent-color), var(--accent-color));
+  }</style>
+  </head>
+  <body class="widget_frame_base tgme_webpreview emoji_image thin_box_shadow tme_mode no_transitions">
+    <div class="tgme_background_wrap">
+      <canvas id="tgme_background" class="tgme_background" width="50" height="50" data-colors="dbddbb,6ba587,d5d88d,88b884"></canvas>
+      <div class="tgme_background_pattern"></div>
+    </div>
+    <header class="tgme_header search_collapsed">
+  <div class="tgme_container">
+    <div class="tgme_header_search">
+      <form class="tgme_header_search_form" action="/s/rabotafrontend">
+        <svg class="tgme_header_search_form_icon" width="20" height="20" viewBox="0 0 20 20"><g fill="none" stroke="#7D7F81" stroke-width="1.4"><circle cx="9" cy="9" r="6"></circle><path d="M13.5,13.5 L17,17" stroke-linecap="round"></path></g></svg>
+        <input class="tgme_header_search_form_input js-header_search" placeholder="Search" name="q" autocomplete="off" value="" />
+        <a href="/s/rabotafrontend" class="tgme_header_search_form_clear"><svg class="tgme_action_button_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20"><g class="icon_body" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-width="1.5"><path d="M6 14l8-8m0 8L6 6" stroke-dasharray="0,11.314" stroke-dashoffset="5.657"/><path d="M26 14l8-8m0 8l-8-8" stroke-dasharray="0.371,10.943" stroke-dashoffset="5.842"/><path d="M46 14l8-8m0 8l-8-8" stroke-dasharray="1.982,9.332" stroke-dashoffset="6.647756"/><path d="M66 14l8-8m0 8l-8-8" stroke-dasharray="5.173,6.14" stroke-dashoffset="8.243"/><path d="M86 14l8-8m0 8l-8-8" stroke-dasharray="7.866,3.448" stroke-dashoffset="9.59"/><path d="M106 14l8-8m0 8l-8-8" stroke-dasharray="9.471,1.843" stroke-dashoffset="10.392"/><path d="M126 14l8-8m0 8l-8-8" stroke-dasharray="10.417,0.896" stroke-dashoffset="10.866"/><path d="M146 14l8-8m0 8l-8-8" stroke-dasharray="10.961,0.353" stroke-dashoffset="11.137"/><path d="M166 14l8-8m0 8l-8-8" stroke-dasharray="11.234,0.08" stroke-dashoffset="11.274"/><path d="M186 14l8-8m0 8l-8-8"/></g></svg></a>
+      </form>
+    </div>
+    <div class="tgme_header_right_column">
+      <section class="tgme_right_column">
+        <div class="tgme_channel_info">
+          <div class="tgme_channel_info_header">
+            <i class="tgme_page_photo_image bgcolor4" data-content="FР"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i>
+            <div class="tgme_channel_info_header_title_wrap">
+              <div class="tgme_channel_info_header_title"><span dir="auto">FrontEnd Работа</span></div>
+              <div class="tgme_channel_info_header_labels"></div>
+            </div>
+            <div class="tgme_channel_info_header_username"><a href="https://t.me/rabotafrontend">@rabotafrontend</a></div>
+          </div>
+          <div class="tgme_channel_info_counters"><div class="tgme_channel_info_counter"><span class="counter_value">3.58K</span> <span class="counter_type">subscribers</span></div><div class="tgme_channel_info_counter"><span class="counter_value">50</span> <span class="counter_type">photos</span></div><div class="tgme_channel_info_counter"><span class="counter_value">3</span> <span class="counter_type">videos</span></div><div class="tgme_channel_info_counter"><span class="counter_value">422</span> <span class="counter_type">links</span></div></div>
+          <div class="tgme_channel_info_description">Вакансии для FrontEnd разработчиков.<br/><br/>По рекламе : <a href="https://t.me/recruiter" target="_blank">@recruiter</a></div>
+          <a class="tgme_channel_download_telegram" href="//telegram.org/dl?tme=8f8d162d10adc2f256_11730297134696116444">
+            <svg class="tgme_channel_download_telegram_icon" width="21px" height="18px" viewBox="0 0 21 18"><g fill="none"><path fill="#ffffff" d="M0.554,7.092 L19.117,0.078 C19.737,-0.156 20.429,0.156 20.663,0.776 C20.745,0.994 20.763,1.23 20.713,1.457 L17.513,16.059 C17.351,16.799 16.62,17.268 15.88,17.105 C15.696,17.065 15.523,16.987 15.37,16.877 L8.997,12.271 C8.614,11.994 8.527,11.458 8.805,11.074 C8.835,11.033 8.869,10.994 8.905,10.958 L15.458,4.661 C15.594,4.53 15.598,4.313 15.467,4.176 C15.354,4.059 15.174,4.037 15.036,4.125 L6.104,9.795 C5.575,10.131 4.922,10.207 4.329,10.002 L0.577,8.704 C0.13,8.55 -0.107,8.061 0.047,7.614 C0.131,7.374 0.316,7.182 0.554,7.092 Z"></path></g></svg>Download Telegram
+          </a>
+          <div class="tgme_footer">
+            <div class="tgme_footer_column">
+              <h5><a href="//telegram.org/faq">About</a></h5>
+            </div>
+            <div class="tgme_footer_column">
+              <h5><a href="//telegram.org/blog">Blog</a></h5>
+            </div>
+            <div class="tgme_footer_column">
+              <h5><a href="//telegram.org/apps">Apps</a></h5>
+            </div>
+            <div class="tgme_footer_column">
+              <h5><a href="//core.telegram.org/">Platform</a></h5>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="tgme_header_info">
+      <a class="tgme_channel_join_telegram" href="//telegram.org/dl?tme=8f8d162d10adc2f256_11730297134696116444">
+        <svg class="tgme_channel_join_telegram_icon" width="19px" height="16px" viewBox="0 0 19 16"><g fill="none"><path fill="#ffffff" d="M0.465,6.638 L17.511,0.073 C18.078,-0.145 18.714,0.137 18.932,0.704 C19.009,0.903 19.026,1.121 18.981,1.33 L16.042,15.001 C15.896,15.679 15.228,16.111 14.549,15.965 C14.375,15.928 14.211,15.854 14.068,15.748 L8.223,11.443 C7.874,11.185 7.799,10.694 8.057,10.345 C8.082,10.311 8.109,10.279 8.139,10.249 L14.191,4.322 C14.315,4.201 14.317,4.002 14.195,3.878 C14.091,3.771 13.926,3.753 13.8,3.834 L5.602,9.138 C5.112,9.456 4.502,9.528 3.952,9.333 L0.486,8.112 C0.077,7.967 -0.138,7.519 0.007,7.11 C0.083,6.893 0.25,6.721 0.465,6.638 Z"></path></g></svg>Join
+      </a>
+      <a class="tgme_header_link" href="https://t.me/rabotafrontend">
+        <i class="tgme_page_photo_image bgcolor4" data-content="FР"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i>
+        <div class="tgme_header_title_wrap">
+          <div class="tgme_header_title"><span dir="auto">FrontEnd Работа</span></div>
+          <div class="tgme_header_labels"></div>
+        </div>
+        <div class="tgme_header_counter">3.58K subscribers</div>
+      </a>
+    </div>
+  </div>
+</header>
+<main class="tgme_main" data-url="/rabotafrontend">
+  <div class="tgme_container">
+    <section class="tgme_channel_history js-message_history">
+      <div class="tgme_widget_message_centered js-messages_more_wrap"><a href="/s/rabotafrontend?before=560" class="tme_messages_more js-messages_more" data-before="560"></a></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/560" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTYwLCJ0IjoxNzkyNzcwMTE4LCJoIjoiZDAwOGM2MTljNDAzMWFiMGMwIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5339157769778568087 1243119540_460004247" href="https://t.me/rabotafrontend/560" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/oIy3dTSTsb0WDlZtvUCE-pFrjqdSn-AJPJaOJHVkOXVP1qN0S8RRgpzQicZMBmKiGZL_5IyMJRQBt93I5eiNYg_SYPMreu3hALKC_Ag69RGMaroX5bw3o7H7EdeRRYnz8xCw-lAT3jJ0OZMA0TJwLDdnDzoNTz4tSZxpdwTkrq3sVoBjmkuGGxUQrsSWDZfZfB-Tj14eaGIptfGEfOJu4JNhuAMKjpiHQgppkkzZ-5dKCsmqvCvVkjnFxiXgWRuJZVUBwi8AC3MqFcrl3S7TKWwKmLym-Gm_j28n6dHfjHYRSKOfHPrBNMZFZ7PVVJ-4FywaG27pyFKFWdi0TFYmJw.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Junior Frontend Developer (Angular)</b><br/><br/><b>Формат:</b> гибрид, удалённо по договорённости<br/><b>Компания:</b> Т-Банк<br/><b>ЗП:</b> от 160 000 ₽<br/><b>Полная занятость</b><br/><br/><a href="?q=%23hybrid">#hybrid</a> <a href="?q=%23junior">#junior</a> <a href="?q=%23fulltime">#fulltime</a> <a href="?q=%23job">#job</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/f0867996-e512-4cf1-8c6e-ba1cb6f255ab" target="_blank" rel="noopener">https://talanto.work/jobs/f0867996-e512-4cf1-8c6e-ba1cb6f255ab</a><br/><br/>А перед отправкой резюме - проверьте его на ATS совместимость на <a href="http://updatecv.me/" target="_blank" rel="noopener">updatecv.me</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">970</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/560"><time datetime="2026-10-08T07:05:07+00:00" class="time">07:05</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/561" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTYxLCJ0IjoxNzkyNzcwMTE4LCJoIjoiMTQzYzMwNGU5ZWEwMGM0NjlhIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5346329282831130297 1244789288_460005049" href="https://t.me/rabotafrontend/561" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/eCOqTKkWQNxloznnGm4vSawDm6yrKm1DCL-IlG4bYRxGqeuXGWSL1Mj3SL1ehZcyiIObwzP3gBL15K2mImWMUb4Z5GiznHVmPXrgEGXobuZU1HU6u1YTgXaIgZLlJup_B0sYGjw9WfU5dr32lYJCYZ6n2WxPb0OSxGF3ZbUcxJg69DEkyfQuB7eKJGwO0GS8Ta9vQkkAHr1QFKaID0SGjCoOZV9ggwTFaa0UDw2R7gzxfHWxRPeNFlm0RUVTnwhGc_S36rEGBNws5vB-Wa4CJy5KGhS4HsZouSrQL_Zq0H1v2zDP1vgsgXhHTzTcBLK46m3qJdoZKZbw9eSuupUH6Q.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Frontend Developer (React/Redux)</b><br/><b>Формат:</b> удалённо (РФ)<br/><br/><b>Компания:</b> Альфа-Банк<br/><b>ЗП:</b> от 250 000 до 350 000 ₽<br/><b>Полная занятость</b><br/><br/><a href="?q=%23remote">#remote</a> <a href="?q=%23fulltime">#fulltime</a> <a href="?q=%23react">#react</a> <a href="?q=%23job">#job</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/4499722a-d383-492e-8420-186e7fbb601d" target="_blank" rel="noopener">https://talanto.work/jobs/4499722a-d383-492e-8420-186e7fbb601d</a><br/><br/>А перед отправкой резюме — проверьте его на ATS совместимость на <a href="http://updatecv.me/" target="_blank" rel="noopener">updatecv.me</a></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918C.png')"><b>👌</b></i>1</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">995</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/561"><time datetime="2026-10-09T07:00:00+00:00" class="time">07:00</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/562" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTYyLCJ0IjoxNzkyNzcwMTE4LCJoIjoiZDBlZGM4M2Q4N2JkZmQwZTY4In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5346329282831133399 1244789288_460008151" href="https://t.me/rabotafrontend/562" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/SbA6wG48Lau6hide4jmlyHz8W3JspKY6PljyxCez1JfxB9b_c01OYuLRVakVFk0qx9KpxQxC1tis14Q7dcGSOUCTaFdAAWb6tWMRVbBsOBHwNTZrJapyJH8X3WdaxeEsQ6azEiC_SekI_Ry2MQ0RYamtODIXm0c8ZfwL5pB_5ug-GFPeSOb7VjQAasQVAdgOfOnUb30C5HTNEPJY40qP_21N3yehlzL-TFbAXMYVUdFXV_eLZv2uMpkMqFZdEOwT0I8NXs-N1frBiKBC1sZJIaWpD_eyGUEuhsLD_fabDCrr1CqJdIqoL_ElRS9YfsQ2GbxJWMJbJ8LgmE-knUzQ4A.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>JavaScript разработчик стажёр</b><br/><br/><b>Формат:</b> офис (Москва)<br/><b>Компания:</b> Aston<br/><b>Полная занятость</b><br/><br/><a href="?q=%23office">#office</a> <a href="?q=%23junior">#junior</a> <a href="?q=%23fulltime">#fulltime</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/7252812c-1aae-425e-aa28-6e6f92aba0ea" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">https://talanto.work/jobs/7252812c-1aae-425e-aa28-6e6f92aba0ea</a><br/><br/>А перед отправкой резюме - проверьте его на ATS совместимость на <a href="https://updatecv.me/?utm_source=tgbtm" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">updatecv.me</a></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918E.png')"><b>👎</b></i>10</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">931</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/562"><time datetime="2026-10-10T15:39:01+00:00" class="time">15:39</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/563" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTYzLCJ0IjoxNzkyNzcwMTE4LCJoIjoiZGNlYjQ1NGQyMzE0MmNmN2E2In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto"><a href="https://talanto.work/jobs/c7ee1264-610f-41f3-827d-c31318e58348" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Middle/Senior Full-Stack / AI JavaScript Developer</b></a><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F92B0.png')"><b>💰</b></i> &#036;2 500 – 5 500<br/><br/><i>Mid · </i><a href="?q=%23remote"><i>#remote</i></a></div><a class="tgme_widget_message_link_preview" href="https://talanto.work/jobs/c7ee1264-610f-41f3-827d-c31318e58348">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Talanto</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/AXqoh0vxAvE4glqclcSwx9oYAz5vsBRuAEj2CHX9mBD76aZ92lz8YLjbBMdvxUkbIGgDdeuKYv7Xq4fNna2bYWUbpmh8VaG7RTkxdKOzuUrZi9l-282HlKQ0xVlWEFdoIcAHahMIBmBaEKlfGzTywA9IldUTfiBXzHvwekMUv-I8ygi-4cYsKcPeADtbIntDBD1gTPtog9d0EIJxm8Gk-9J4X6kXAHrn0w33tdqzvNpIghTwk_KtZ2mu6K4QQdNAtebsZ8qKWD4bU4mN0KReMqMs-8-Ly8TuC0TbbxjW6vXTg8EOi1j64Ef-G6ceuzLL77gwpf_FWwa7shGWGCC8CQ.jpg');padding-top:52.5%"></i>
+  <div class="link_preview_title" dir="auto">Preview</div>
+  <div class="link_preview_description" dir="auto">Preview</div>
+</a>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">840</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/563"><time datetime="2026-10-12T08:29:58+00:00" class="time">08:29</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/564" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTY0LCJ0IjoxNzkyNzcwMTE4LCJoIjoiMWFiYzczYzE2ODRiNTE2YjIwIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto"><a href="https://talanto.work/jobs/00f00937-76fc-45c0-af18-41d96f33b152" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Middle Vue / Nuxt Frontend Developer</b></a><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F92B0.png')"><b>💰</b></i> ₽185 000<br/><br/><i>Mid · </i><a href="?q=%23remote"><i>#remote</i></a></div><a class="tgme_widget_message_link_preview" href="https://talanto.work/jobs/00f00937-76fc-45c0-af18-41d96f33b152">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Talanto</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/f-rSNR5I1jRZXFlpRQPmz5oNjjSDiShTxDLWPoqxzpjeBL2LsjdK_hIVSB_2pjt87BCPWvUNRWCvtCQ5MCdg9PhkiXbPu7i5baNQQUgL07pzCTv4taHi9sXmhGR9AhWQ5UauCOJySKIJYrviYqWY9b50wW7s8ID7M5rWdIsh0ZPIOC0JkYMkQgrxy94_Mael_dUh-K4wvDvqDpL8tlcnKoDfYfSzIczByYId-ne3IC6-nYUbRjJzXguDm6UGeYTfe2-SU0exUB--eJ0bV-o6hsMQkKzt0qdMA50VAWo40kts9R9Ese22gpA3wLCbuUlJRZbHkZ_cEfncPXXYUD2CDw.jpg');padding-top:52.5%"></i>
+  <div class="link_preview_title" dir="auto">Preview</div>
+  <div class="link_preview_description" dir="auto">Preview</div>
+</a>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">863</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/564"><time datetime="2026-10-12T08:30:06+00:00" class="time">08:30</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/565" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTY1LCJ0IjoxNzkyNzcwMTE4LCJoIjoiZWNhZDkxNjk3ZGQxYTYxODMxIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5357037018552147713 1247282377_460005121" href="https://t.me/rabotafrontend/565" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/wAD-8PsUw1XQDYmocmoDJ1TsHkTvTbdlBMM9KhcQxZ-3Kwv9fo7KpbzKUBiwmK051nO2mHtAoOSRCfWMxnAmk_254u7dVLIi-B-yzjIGEMvZVSR6yZswGPsOiM-Hc2C86RvIFFTS76hoYl8MG_cHaF4s-Bhth0cZhXNrh6v8AV0xqi7m2WkaOTd9IUyNO0K_HKwkgKSIhbNAJdpbt6yCm9noXzkzyI339u7HBuQyEJUtT62igQfIjl_Y1YjRTroZP7vKp4G8CiZ0R5Ked2VxVqZBRDRH84NckinYeGz1MZJ0XNsT-WN_Y2wOaDAkXH6tRVhDA2joSt5mHSQZOVOncQ.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Frontend Developer React TypeScript</b> | <a href="https://telegra.ph/Frontend-Developer-React-TypeScript-10-11" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Смотреть вакансию</a><br/><br/><b>Формат:</b> удалённо<br/><b>Зарплата:</b> от 90 000 ₽<br/><b>Компания:</b> AsyncFlow<br/><b>Полная занятость</b><br/><br/><a href="?q=%23remote">#remote</a> <a href="?q=%23junior">#junior</a> <a href="?q=%23middle">#middle</a> <a href="?q=%23fulltime">#fulltime</a><br/><br/>Связаться с HR — <a href="https://t.me/recruiter" target="_blank">@recruiter</a><br/><br/>А перед отправкой резюме - проверьте его на ATS совместимость на <a href="https://updatecv.me/?utm_source=tgbtm" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">updatecv.me</a></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918E.png')"><b>👎</b></i>7</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">846</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/565"><time datetime="2026-10-12T15:06:01+00:00" class="time">15:06</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/566" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6IjU2NmciLCJ0IjoxNzkyNzcwMTE4LCJoIjoiMzc3NWRkYThmN2RlZGRlZjM3In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<div class="tgme_widget_message_grouped_wrap js-message_grouped_wrap" data-margin-w="2" data-margin-h="2" style="width:453px;">
+  <div class="tgme_widget_message_grouped js-message_grouped" style="padding-top:199.558%">
+    <div class="tgme_widget_message_grouped_layer js-message_grouped_layer" style="width:453px;height:904px">
+      <a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:0px;top:0px;width:225px;height:338px;margin-right:2px;margin-bottom:2px;background-image:url('https://cdn4.telesco.pe/file/rC0Vlj6L4Lz9hx-FuOrKIzzVBANDqhjPf9M5dAtCbefEbNW-U9t0y8Xjn8mHrtuCr1gOJFNzjOedH8-0Uqbyxd13HMwKVTCccMDjOWWmdRm3m8RCVLaTwtZ1rzgXBsG9G95ts_dJSe-w42puRqbWjJGIwbZVJk9wPynN3ri8wteM7MF87OlHJljO1t5fUAR9t791pJtZoHagn9pWuu4dDDFlV7AtTINeESmlKD27FW8_2Cjw-Jc_p7bfQLaO606-MqYl1kWQTYn_DBtFaoDfOnFHh0PmjKTo3NskoB8vmVCk221m6uNsyRuAMziJpMvelI8zoITKL5sZuakfS_i9nQ.jpg')" data-ratio="0.46125" href="https://t.me/rabotafrontend/566?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:18px;right:18px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-75px;bottom:-75px;"></div>
+  </div>
+</a><a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:227px;top:0px;width:226px;height:338px;margin-right:0px;margin-bottom:2px;background-image:url('https://cdn4.telesco.pe/file/iP5Uxe-78YHcCl-yZJcOBfApMmEEY-BNn0qO8zwFYAU0n1ltS0vU7wktMxc3bZw75dzPZwaTSmriLiyxv-xi2N_2l3cigCjb6lbAkePUKk5aQ_ZpO4GMKzEpLus8y9IMK0haRANA1OoZ29rbi7B9buJZW6V16XdtKeYWm5cB5L0hCpIOLqA4qV7tUyj_q_DLisH1fgvWzZqhYPyQlVjPe86akVgzHQoPyHOsRw4nwYtQrhj4MU1rvIuNncx6PBeeA5UQaOWEMJ8_rrVV56iCQv3FlD2BmNTh8Q-YsykKFpZEXinxsAvqVqfNLxJ7myeo18fEamZmrT2Q_lIQgxpBuw.jpg')" data-ratio="0.46125" href="https://t.me/rabotafrontend/567?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:18px;right:18px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-76px;bottom:-76px;"></div>
+  </div>
+</a><a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:0px;top:340px;width:225px;height:338px;margin-right:2px;margin-bottom:2px;background-image:url('https://cdn4.telesco.pe/file/hPnY6okd4UuYNKQNL4osl5VQqhd_K9W-Fg-mQjOAHzJQH6UobAUWlDJlVoYZV-8v0sn6r7iYbZgKmvJghgMUDNaQGJYNOX9F5Jqjq0WhLahLFFrZyfHx8LRLc29fnGjpdEOgn-rJzmsKyN3RzBcoCz5hPwHwzkMMlo91zCBqD_N2nlytyvQGiWF3ThXOAreTa0LPBw5qbZ-emwLXVeh2Puy4veXuufctWMmHCw9JjQIlAKATynvgNUBFYGn5NJxxL4H-p4gGGwXNgcMXC-vt0snAcRzua1pw6CPEcw6q03tu7UHVNyK9TqujwaeOjFRCxnAE_DxT_12fRm8_BKoLaw.jpg')" data-ratio="0.46125" href="https://t.me/rabotafrontend/568?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:18px;right:18px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-75px;bottom:-75px;"></div>
+  </div>
+</a><a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:227px;top:340px;width:226px;height:338px;margin-right:0px;margin-bottom:2px;background-image:url('https://cdn4.telesco.pe/file/RJErnT_pLU4OL5KHkmmUY5H1fsZa79zmOqLfjUCCAbvj6ca4ahOx-0nJA8MaVBW32Ho90iMYrFZZ2lBqSW9ioRdcm2T5AGenb3RQfCaThZxqmla4yHDjyynSyKLj2JCsxwtBCdMM_7xpc1yNMsxKHk9ZAGhEAtyogFbcPnpLmavANvkuKmolJlNxZqjPXjcUgkX6QGnpeSAa6n7qRfnSSHU6ZDdeoioMMhj4wJQIXu6QVG2Ij3JKxwZR7DZrXbEnkyUJXA84vhe5z5bbL4biSorQGcU-Z6XPrAsC96o2TYbwpGpap4fWpfMYmmqapK5AdnLzOm_rnew8Fc-kOz02ng.jpg')" data-ratio="0.46125" href="https://t.me/rabotafrontend/569?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:18px;right:18px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-76px;bottom:-76px;"></div>
+  </div>
+</a><a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:0px;top:680px;width:149px;height:224px;margin-right:2px;margin-bottom:0px;background-image:url('https://cdn4.telesco.pe/file/Ox0y9rwgntnRDFZ8tIZN0DsM_0jsqOqr14Oe2WTRVrmplJU6biN0NnU7SPdPzbBHks0KymXGKi_nNhkpynsW7VLAfqXTGIefEv3iwriBrG7lbQKKOBF5J01gEZMoJ_JXmzczj23mxCyCf8y-eJM1ftEA3a8Ja51BTJR1ptpFYuP_pbwO_e8gRCn_IsBjmoSvDr1Ks_jPjz7biT3NHVYsX0OJe36M8CVsecUGbeMF4p2InXJG0s4BRoofbDTk0JGKBfWoGDtMrwKAwgNiYp9whtmqW4NPf6LWSzFDaG9hToWQpi4E7bcTzIl0k8ygDDLl8o-CPtOye87E4hxU19graA.jpg')" data-ratio="0.46125" href="https://t.me/rabotafrontend/570?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:18px;right:18px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-50px;bottom:-50px;"></div>
+  </div>
+</a><a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:151px;top:680px;width:149px;height:224px;margin-right:2px;margin-bottom:0px;background-image:url('https://cdn4.telesco.pe/file/OqKN_z5GENDKlzljxdsyiIIAVLcPgLOvmAavDMOgofRx6rWQG674ishPX7u5tsM59zXT0-T73zrJ8bNZxd3Nf9w4LR_SeqqxRs0kB0-KstJ6eOaLtt2A54wdxtKsY4Me5UOmhm_1AKtnY3aQfxwa-hpVk51IhAGf5j8QUP-bt3ONehQG1sHR4AerXtvBLIIAUUOhQMIXWsD36vqIVbYrANFirHW5oiijiQASiiNqMQJx6OsPky22wDJEdwNJ0NK6kBHTHFid1kA3QkV9_S_XdcLOtBSKfdYljCkbGtrxjqL1fkfU9nHrcKBCPukpG7pXMFuNwpxm6yqq7nT-GQDo6w.jpg')" data-ratio="0.48" href="https://t.me/rabotafrontend/571?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:9px;right:10px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-44px;bottom:-43px;"></div>
+  </div>
+</a><a class="tgme_widget_message_photo_wrap grouped_media_wrap blured js-message_photo" style="left:302px;top:680px;width:151px;height:224px;margin-right:0px;margin-bottom:0px;background-image:url('https://cdn4.telesco.pe/file/PGibiuLhiL4s6UAk_exh7h84-mZxBihHwlwVmQOUMVBR5GBnxqf4C4nMDKR6HfpifzEgtTv7cFIm7wuOnY8Ef7_nmFZNYUYgo5BgwizV5-e2Vjj63ebr6peSgqknt86YyoB12CSIwWxtWrureYJOxL6htsF0h_Ara2yG3ydnIWWhmFZ_69nptdLuB3ptLDBTAyrYRbVtLm2ENp1hpMo3puDUPS-N6pDQhw045zF-jbq1R-3K2mPfUTJgErNMKbizQTNElOMh9RDAlvjp4Y6kYqz0qSkS_n5QcsFuZosy5OqXM4rF_Fj4WkasQJN4R8v3x33Hn0W4oxkdVhCcsMCy_A.jpg')" data-ratio="0.46125" href="https://t.me/rabotafrontend/572?single">
+  <div class="grouped_media_helper" style="top:0;bottom:0;left:18px;right:18px;">
+    <div class="tgme_widget_message_photo grouped_media" style="left:0;right:0;top:-52px;bottom:-52px;"></div>
+  </div>
+</a>
+    </div>
+  </div>
+</div><div class="tgme_widget_message_text js-message_text" dir="auto"><div class="tgme_widget_message_text js-message_text" dir="auto"><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>5 офферов получили наши ребята на прошлой неделе</b></a><br/><br/>Оффер на 4,2k долларов<br/>Оффер на 5k евро<br/>Оффер 260k рублей<br/>Оффер на 210k рублей<br/>Оффер на 220k рублей<br/><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">И еще 19 за сентябрь... а за лето более 50...</a> и у тебя получится&#33;<br/><br/><blockquote><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918B.png')"><b>👋</b></i> Меня зовут Тихон, я действующий Frontend-разработчик и ментор. <u>За руку довожу до оффера в Big Tech и не бросаю на испытательном сроке.</u> Вокруг меня собралось целое комьюнити из почти 300 фронтендеров. </blockquote><b><br/><br/></b>Я веду канал, в котором уже 15 тыс разработчиков. Регулярно публикую полезные материалы по подготовке к собесам. А еще <b>каждый четверг </b>у нас проходят<b> полезные стримы</b> с решениями задач и разборами резюме) <br/><br/><b>Забирайте в закрепленном сообщении</b><br/><br/><b>Полные разборы реальных</b> <b>собеседований:</b> <a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Сбер, VK, OZON, M-Video, Evrone, еще раз OZON, IT One, Trading View, МТС, Лантан, ДОМ.РФ</a><br/><br/><b>Сборники вопросов по темам:</b><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Кибербезопасность на собеседовании</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Все вопросы по React на собеседовании</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Все вопросы по TypeScript на собеседовании</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Как решать задачи двумя указателями</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Вопросы с Vue собеседований</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Вопросы по сетям и методологиям с 200 собесов</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Вопросы по JS с 200 собесов</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Какие задачи спрашивают на livecoding чаще</a><br/><br/><b>Полезные посты:</b><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Job-борды для поиска работы</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Запись нашего самого кринжового собеса</a><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Новый HTTP метод QUERY</a><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8F86.png')"><b>🏆</b></i><b>Статистика по рынку</b>:<br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Июль, Июнь, Май, Апрель, Март</a><br/><br/>Подписывайся <i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9187.png')"><b>👇</b></i><br/><a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">frontend_punks</a><br/><br/>Реклама, erid: 2W5zFJPioYV  ИП Галактионов Тихон Витальевич, ИНН 771618975809</div></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29DA4.png')"><b>❤</b></i>2</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F998F.png')"><b>🙏</b></i>2</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918D.png')"><b>👍</b></i>1</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918E.png')"><b>👎</b></i>1</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8C9A.png')"><b>🌚</b></i>1</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.12K</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/566"><time datetime="2026-10-13T06:00:57+00:00" class="time">06:00</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/573" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTczLCJ0IjoxNzkyNzcwMTE4LCJoIjoiNDZiZTZmMWY3MWU3NDJiYjBjIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5357037018552147714 1247282377_460005122" href="https://t.me/rabotafrontend/573" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/aX7KYM2NklzKWVzTvhmztlKEWhuhN43F0jx4Jpxb7Bjgjqo5LG9KyXaWEcpckhG9Lti_AIRdO3YbTwDaefGrMKK7qXTK9z0b3u1Xk8Mzw276smnTA2WAi2MPkv3jbmpVwA2ct0DTdxa-XoIf4MA6lpI8sWfLXQISt5F-NnUDsEHbN-GMS2o1ny5v5bcs6ne2sH5zAtX6fJz93ni4ZrU_9-EvK7zzpntuUg7IvvrQ8G6qHM7-QE_RX-oBo5Nj4_Xp75NThpm7D86B44jRpuG1ndfA3npeenx6Y9sxBfkYl4HcrCdnqkVLA5yPGS097aM_pFoltkRfiBq9CoeJjOhPuQ.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Senior JavaScript разработчик</b><br/><br/><b>Формат:</b> удаленно<br/><b>Зарплата:</b> от 500 000 до 750 000 ₽<br/><b>Компания:</b> United Developers<br/><b>Полная занятость</b><br/><br/><a href="?q=%23remote">#remote</a> <a href="?q=%23fulltime">#fulltime</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/5bbdf629-7dac-486e-a2ec-ed72074c6e02" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">https://talanto.work/jobs/5bbdf629-7dac-486e-a2ec-ed72074c6e02</a><br/><br/>А перед отправкой резюме - проверьте его на ATS совместимость на <a href="https://updatecv.me/?utm_source=tgbtm" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">updatecv.me</a></div>
+<div class="tgme_widget_message_reactions js-message_reactions"></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.24K</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/573"><time datetime="2026-10-13T13:04:56+00:00" class="time">13:04</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/574" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTc0LCJ0IjoxNzkyNzcwMTE4LCJoIjoiMWY1ZjAwNzYyN2M2YTk2YzI0In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5370816806941039473 1250490734_460004209" href="https://t.me/rabotafrontend/574" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/PMBqx9JRyNRukki1k7XSapuNAJqQohMHXMEriOgx6-n_tUrZt8KYnYBp5LZMflyFYlFrKlEcBGd0DGLDmsAct-5dL1ryV_dZ87q3D91aX-Sbl7bdJXH7ZxkfPvCvgNLerxO04CHwL0xJOGRZV4F-nvDAbeJ5LeRT617SEUIbz80xODYGHuhGMx6RjGmgCkcI0ZRlNexv0e2A2zQZxN0Eyu-7RcvH33p9D8RGVTVdjLLDev9nz2iHsSgQv-rdVvBhI2HmWV3kbr2xUrWTDezTdJfojDc1s8Fi0D-b88sCzRwNBwNaW5gvIa9u2i0gfO0mxPbubGIFSUwg7BNAwZYW1A.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>React-разработчик</b><br/><br/><b>Формат:</b> удалённо<br/><b>Зарплата:</b> до 200 000 ₽<br/><b>Компания:</b> SaaSoft<br/><b>Полная занятость</b><br/><br/><a href="?q=%23remote">#remote</a> <a href="?q=%23middle">#middle</a> <a href="?q=%23fulltime">#fulltime</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/d5efe89f-a869-4131-a865-19254405ba05" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">https://talanto.work/jobs/d5efe89f-a869-4131-a865-19254405ba05</a><br/><br/>А перед отправкой резюме - проверьте его на ATS совместимость на <a href="https://updatecv.me/?utm_source=tgbtm" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">updatecv.me</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">965</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/574"><time datetime="2026-10-16T15:11:02+00:00" class="time">15:11</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/575" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTc1LCJ0IjoxNzkyNzcwMTE4LCJoIjoiNjBmYzVmNjJiNDE4MzNhZDc1In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5377724664836202170 1252099095_460005050" href="https://t.me/rabotafrontend/575" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/ODN8F10PpPckChuFd1BkPTu_miPeGb-KjEhXk5dcojtW27anfUFd9MKMvr_3oWDhp0myFO8U-NS-YgilHLSEouoH6NnQY96NFIlUz2UAB2S3Dab_WWrAkhf7sRZ8KULI4Miqqd8q73Aarx9sQo-EyroLQoV3JODX4Q0wMC6GjPLeOPKQUJnmJGe-rsBvq2nu0bZ_WW85SyY-pi0NTFlQmGGPqe-wxh57_fN8gmevoej9D35m8V0R2hApHOy_3SeFZdydNam5IHlkFR2kbNAheW1BjlNjJtScjaBQOY8yaK2iwC4VdTyzLYcOaqCs6T1WVJhyZKPqbfUNozDkIrxQlw.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Frontend Developer</b><br/><br/><b>Формат:</b> удалённо<br/><b>Компания:</b> Касперский<br/><b>Полная занятость</b><br/><br/><a href="?q=%23remote">#remote</a> <a href="?q=%23middle">#middle</a> <a href="?q=%23fulltime">#fulltime</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/0d2a0185-582d-4216-8b1a-42a24f668d9f" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">https://talanto.work/jobs/0d2a0185-582d-4216-8b1a-42a24f668d9f</a><br/><br/>А перед отправкой резюме - проверьте его на ATS совместимость на <a href="https://updatecv.me/?utm_source=tgbtm" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">updatecv.me</a></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29DA4.png')"><b>❤</b></i>2</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">703</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/575"><time datetime="2026-10-19T15:08:01+00:00" class="time">15:08</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/576" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTc2LCJ0IjoxNzkyNzcwMTE4LCJoIjoiODU3YTkxZjNjODZkYTQ1OGU0In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<div class="media_supported_cont"><a class="tgme_widget_message_photo_wrap 5386681591498743045 1254184542_460004613" href="https://t.me/rabotafrontend/576" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/CmfusQcknBFP0vzyV03XhQ4JrNW5N5QB8cbsWo6iz_-Xx9-1DqSH3zZ90KsBgcyx-FkMcc2S6onhmhWTq1LkJCpnW1A9JWyJ3zITStvjyXoR6zlS3wsBxLeyZp5b254VN0eow1bWZym3Ii6YiYlIpP-NrB50HEz6RSIMG9THgP4UYtYFVtKoKJE3lYeyaVhLc0x-fpqM1RGS2EtrXSdnZEDH-PGfNR0SmsAc7QA67JORrsgHVKL2U6qR3Ck84vBkJmaV5Prk4ZVAOzQ_XoKMgB3vJISNK4ET_sOA8uhzG7yi_zFCv5oicvPyolW8rljczi6cs7-j2h6o5K7x8pVBTg.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>FrontendOffer поможет пройти техсобесы</b><br/><br/>Вы сейчас готовитесь к собеседованиям или уже проходите? Не чувствуете себя уверенно со всеми этими километровыми задачами на &quot;что выведет консоль&quot;? Давно не практиковались в лайвкодинге и боитесь налажать?<br/><br/>Поиск работы - дело одинокое и неприятное, но <a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>мы справимся вместе</b></a>.<br/><br/><tg-emoji emoji-id="5398041676457478732"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29AA1.png')"><b>⚡</b></i></tg-emoji> <b>FrontendOffer - это</b>:<br/><br/><tg-emoji emoji-id="5375181146088828414"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29AAB.png')"><b>⚫</b></i></tg-emoji>бот со 100+ вопросами, консольными задачами и лайвкодингами с реальных собеседований от джуновского до сеньорного уровня;<br/><br/><tg-emoji emoji-id="5375181146088828414"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29AAB.png')"><b>⚫</b></i></tg-emoji>эталонные ответы, подробные объяснения и дополнительные ресурсы для всех задач - можно выучить, что от тебя ждут или понять тему вглубь ;<br/><br/><tg-emoji emoji-id="5375181146088828414"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29AAB.png')"><b>⚫</b></i></tg-emoji>коммьюнити, в котором проводят воркшопы и созвоны 3-4 раза в месяц, вместе тренируют решения задач, прожаривают резюме и помогают проходить собесы уверенно;<br/><br/><tg-emoji emoji-id="5375150089180312401"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F938D.png')"><b>📍</b></i></tg-emoji><b>Ближайшие ивенты коммьюнити:</b><br/><br/><b>22 октября</b> - <b>прожарка технического опыта в резюме</b>. Обсудим, как работают алгоритмы аггрегаторов в 26-м году, как собирать опыт, чтобы пройти ИИ-фильтры и как подать потом на собесах;<br/><br/><b>28 октября</b> - <b>консольный блиц</b>. Будем публично решать и разбирать сложные консольные задачи и нарабатывать уверенность с ними;<br/><br/><tg-emoji emoji-id="5395636829779164406"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F96A4.png')"><b>🖤</b></i></tg-emoji><b>Почему мы:</b><br/><br/>Автор проекта, Наташа Давыдова, фронтенд-разработчик с 6+ годами коммерческого опыта, включая бигтехи.<br/><br/>Я расскажу и покажу, как расщелкивать хардовые и софтовые собесы, чтобы получать офферы с максимальным КПД.<br/><br/><tg-emoji emoji-id="5375443946547734296"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29EA1.png')"><b>➡</b></i></tg-emoji> <a href="https://t.me/recruiter" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Приходи к нам</a>, решай задачи, вступай в коммьюнити. Тебе больше не придется бороться с рынком в одиночку.<br/><br/><i>Реклама. ИП РАЙГОРОДСКИЙ Д.В. ИНН: 645395014681 erid:2W5zFGs63Bo</i></div></div><div class="media_not_supported_cont"><div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">Please open Telegram to view this post</div>
+    <a href="https://t.me/rabotafrontend/576" class="message_media_view_in_telegram">VIEW IN TELEGRAM</a>
+  </div>
+</div></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29DA4.png')"><b>❤</b></i>6</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918D.png')"><b>👍</b></i>4</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')"><b>🔥</b></i>3</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09FA494.png')"><b>🤔</b></i>2</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918E.png')"><b>👎</b></i>1</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">579</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/576"><time datetime="2026-10-21T12:02:22+00:00" class="time">12:02</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/577" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTc3LCJ0IjoxNzkyNzcwMTE4LCJoIjoiOTU4N2Q5NjczNzc4NGQ2MTEzIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5386681591498742735 1254184542_460004303" href="https://t.me/rabotafrontend/577" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/EL6rJm9MDlaHW9EPfmuHR6thCTD0gpBBQ7HQqY-ISDy_pFHcby2fgwXHTPobfT0FkN4RxWwFwe4W5yZ4IpimGnqCmy4y0TCT6xd9g5AimXIddvXwLRQnGIwLzoXn7ze-Xt_ERk8nsiPi3nVaZGBBDFAxQ_bXC1NW4L0XWd-W0H3iw8s6Uy-DCEqqZj9rP8RbdEUgG3HJrMMYeXc-BU0qQAVXZdF_R0ZERmCIabKLqiNjwzbKvEFToR9CrPDjSuE09OASXZ279hU6SmuwlbSzAVi4mqHOCmc11_JuXIARGnTNFzgLHfV8PGgA5QW4fdCacLd5u5iIrtnj1YFwupOrjQ.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:56.25%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Frontend-разработчик</b><br/><br/><b>Формат:</b> удалённо<br/><b>Зарплата:</b> 208 000 ₽<br/><b>Компания:</b> ГК Орбита<br/><b>Полная занятость</b><br/><br/><a href="?q=%23remote">#remote</a> <a href="?q=%23middle">#middle</a> <a href="?q=%23fulltime">#fulltime</a><br/><br/>Откликнуться: <a href="https://talanto.work/jobs/05ddb296-6360-44ae-a4a6-6307d810443f" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">https://talanto.work/jobs/05ddb296-6360-44ae-a4a6-6307d810443f</a><br/><br/>Проверить резюме на прохождение ИИ фильтров можно тут: <a href="https://t.me/recruiter" target="_blank">@recruiter</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">585</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/577"><time datetime="2026-10-21T16:00:42+00:00" class="time">16:00</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/578" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTc4LCJ0IjoxNzkyNzcwMTE4LCJoIjoiOGViMzYxOTEzNmNiMzhiNmI2In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto"><a href="https://talanto.work/jobs/684fb1fc-4d04-44b0-8ecf-aef2a04fcd3a" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>React developer</b></a><br/><br/><i>Senior · </i><a href="?q=%23remote"><i>#remote</i></a><i> · Remote work</i><br/><br/>А перед отправкой резюме — проверьте его на ATS совместимость на <a href="http://updatecv.me/" target="_blank" rel="noopener">updatecv.me</a></div><a class="tgme_widget_message_link_preview" href="https://talanto.work/jobs/684fb1fc-4d04-44b0-8ecf-aef2a04fcd3a">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Talanto</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/B5a6e_-yuavvJybcpEV2W3U-lm7_I7U6j0RVcFmuySC6nDw0PxXNMKy0fcJ4g9gDJ6DxEGvgflFVmwPVD1bIWNu-9sO-WAY1_ubjdwQv2WrsDT-Hzh4HPhtZdv2ubKTIz1uytvn7zv8S_sjhdASr5xmx41tgZHrv41j1eME3lPHSnUMuy0S0akTPX1gsKlNdDJv8OEtRGuiwWVAuXdSziZWFPCTNh8MgetSc32hhVwWReG_HUKy0cb_RGXYavM_7otr5In6qrq1NCn6UDg1bU5hQuhYSu4bWI3Ev-xM_-curamyVQacRIKiFulTEQsHMgyju7N4HOVrgglk5y8bs8g.jpg');padding-top:52.5%"></i>
+  <div class="link_preview_title" dir="auto">Preview</div>
+  <div class="link_preview_description" dir="auto">Preview</div>
+</a>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918E.png')"><b>👎</b></i>1</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">425</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/578"><time datetime="2026-10-22T11:53:51+00:00" class="time">11:53</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="rabotafrontend/579" data-view="eyJjIjotMTI5OTIwNDc1NywicCI6NTc5LCJ0IjoxNzkyNzcwMTE4LCJoIjoiYjUxZjQ1YTQ2YjRkM2VlYTljIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/rabotafrontend"><i class="tgme_widget_message_user_photo bgcolor4" data-content="F"><img src="https://cdn4.telesco.pe/file/nmcOpaRbZ1MQSNSueypP6dYNYSCuTo9oXaY2Tv8k9d-B89Myv2N10V00ub1mpDnbafBRv0WD4TRXRu_AwKurTmLsmM4mPvFrifus1whU7g-YsTrXg9CClZ8oXD84fXfbjpNDaC1aKLaIfR5xJ7qwvPWEkdBBs-nZSfYtQAF_tTWcpAVyZx6mL9rC4tOKlZ0LeUcf0vjIKM1z4Kakw1GB1wE2geKGFms5GZhsfe9iEhmNcb_90mlvkDRot8Q7lQKGB0kchPN5-IiYFze6T7lmUnCD_nXk09mzXKqc-FL7N2pLGovSATXOJAFYdPvQ4gqkYJouke7dsdsDXAZVkrvrpA.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/rabotafrontend"><span dir="auto">FrontEnd Работа</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5393445469205241717 1255759380_460005237" href="https://t.me/rabotafrontend/579" style="width:800px;background-image:url('https://cdn4.telesco.pe/file/mFYzeESVdDcK01NzOVjCXEwQMKHOrj6PHamZD_6FU3NSHtpuMfC1rHE3SyL6pYc0pttD_t7UF7V_OV-aimsrkLFMwiVytfXTT5zEaVPFaHT8cezaB0wHimkfD8fMI_UBtRZQ4egVBZkM5TNNQHt9bhEj6XrU27AM1z0te00s0Cf_4JBvm2FT2zIaqeStPH_-v-mMAfPVNVeSk8aVNf_zT8mcyurR6VaLWBw1f6nDCq0kmRrZAf47IfXk70k_2R4Hh1FAJRcD1r0aUO4iAV55yXmtWduYADrLRWj54yHsVk97zQ4IQlriXFeCUQlCPIdfsff3umxfmEmOO6rQBemRMg.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:100%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9A80.png')"><b>🚀</b></i> Мок-собеседование с Senior Frontend из бигтеха за 2000 ₽ вместо 7900 ₽</b><br/><br/>Да, это не просто еще один созвон, где тебе задают вопросы. Это возможность проверить себя до реального собеса и понять, что мешает выйти на следующий грейд <i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F988E.png')"><b>😎</b></i><br/><br/>Мок пригодится, если ты ищешь работу, хочешь вырасти в грейде или проверить свои знания перед техническим интервью<br/><br/><b>Что внутри:<br/></b><blockquote><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9382.png')"><b>📂</b></i> 60 минут технических вопросов и задач, которые встречаются на собеседованиях<br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9382.png')"><b>📂</b></i> Подробный фидбек: что получилось хорошо, где потерял баллы и что стоит подтянуть<br/></blockquote><br/><br/>После мока сможешь самостоятельно разобрать обратную связь или проработать слабые места с ментором. Так будет проще закрыть пробелы и подготовиться к следующему грейду и росту зарплаты.<br/><br/>Мок проходит в рамках менторской программы <a href="https://shortcut.education/?utm_source=telegram&amp;amp;utm_medium=influence&amp;amp;utm_campaign=mock2000_frontend_10_23_2026&amp;amp;utm_content=rabotafrontend" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Шортката</b></a>. У нас 150+ менторов из Авито, Сбера, VK, WB, Uber и Booking, а наши менти получили уже 500+ офферов<br/><br/><b><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')"><b>🔥</b></i> Открыли всего 50 мест по специальной цене 2000 ₽ вместо 7900 ₽ <br/></b><br/>Для записи переходи в бота → <a href="https://t.me/recruiter?start=mock2000_frontend_rabotafrontend_10_23_2026" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>@recruiter</b></a><br/><br/>Реклама.<br/><a href="https://ord.vk.com/adv_info?erid=2VtzqvcRqK3" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">О рекламодателе.</a></div>
+<div class="tgme_widget_message_reactions js-message_reactions"><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29DA4.png')"><b>❤</b></i>1</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F918D.png')"><b>👍</b></i>1</span><span class="tgme_reaction"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09FA5B4.png')"><b>🥴</b></i>1</span></div><div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">274</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/rabotafrontend/579"><time datetime="2026-10-23T08:02:27+00:00" class="time">08:02</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div>
+    </section>
+  </div>
+</main>
+    <script src="//telegram.org/js/jquery.min.js"></script>
+    <script src="//telegram.org/js/jquery-ui.min.js"></script>
+    <script src="//telegram.org/js/tgwallpaper.min.js?3"></script>
+<script src="//telegram.org/js/tgsticker.js?32"></script>
+
+    <script src="//telegram.org/js/widget-frame.js?68"></script>
+    <script src="//telegram.org/js/telegram-web.js?14"></script>
+    <script>TWeb.init();
+</script>
+    
+  </body>
+</html>
+<!-- page generated in 114.45ms -->

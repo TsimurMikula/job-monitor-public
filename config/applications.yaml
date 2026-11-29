@@ -1,0 +1,16 @@
+# Отклики, которые отправил пользователь. Пишет скилл `otklik` в Claude Code (руками — тоже можно).
+# Бот читает файл в каждом запуске:
+# - status: sent и прошло followup_at (по умолчанию дата + 6 рабочих дней) → напоминание в Telegram,
+#   не больше 2 на отклик; mute: true — не напоминать;
+# - вакансия с теми же keys (ссылка, компания+название) пришла снова → пометка «🔁 Уже откликался».
+# Статусы: sent | replied | interview | rejected | closed.
+#
+# - id: 2026-10-25-acme-angular-developer   # = папка applications/<id>/
+#   date: 2026-10-25
+#   company: ACME
+#   title: Angular developer
+#   url: https://career.habr.com/vacancies/1000000000
+#   channel: habr            # telegram | email | form | habr | linkedin
+#   status: sent
+#   keys: ['url:habr:1000000000', 'ct:acme|angulardeveloper']
+applications: []

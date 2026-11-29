@@ -1,0 +1,154 @@
+# Technologies that `python -m jobbot.apply check` looks for in a tailored CV: each one mentioned
+# must be in config/apply/master.yaml (skills, learning, project stack or the fact itself).
+# This is not the candidate's stack; it is the list of things a CV could falsely claim. Add freely.
+terms:
+  # frontend frameworks and libraries
+  - Angular
+  - AngularJS
+  - React
+  - React Native
+  - Next.js
+  - Vue
+  - Vue.js
+  - Nuxt
+  - Svelte
+  - SvelteKit
+  - Solid
+  - Ember
+  - Backbone
+  - jQuery
+  - Redux
+  - MobX
+  - Zustand
+  - NgRx
+  - NGXS
+  - Akita
+  - RxJS
+  - Signals
+  - Angular Material
+  - PrimeNG
+  - Taiga UI
+  - Bootstrap
+  - Tailwind
+  - Material UI
+  - Storybook
+  - Konva
+  - Canvas
+  - WebGL
+  - Three.js
+  - D3
+  - Chart.js
+  - Highcharts
+  - Leaflet
+  - Mapbox
+  - Electron
+  - Ionic
+  - Capacitor
+  - Flutter
+  - PWA
+  - Web Components
+  - Module Federation
+  - Micro Frontends
+  - SSR
+  - Angular Universal
+  # languages
+  - TypeScript
+  - JavaScript
+  - HTML
+  - CSS
+  - SCSS
+  - Sass
+  - Less
+  - Python
+  - Java
+  - Kotlin
+  - Swift
+  - C#
+  - .NET
+  - Go
+  - Golang
+  - PHP
+  - Ruby
+  - Rust
+  - C++
+  - Scala
+  # backend
+  - Node.js
+  - NestJS
+  - Express
+  - Fastify
+  - Koa
+  - Deno
+  - Bun
+  - Django
+  - Flask
+  - FastAPI
+  - Spring
+  - Laravel
+  - Rails
+  - GraphQL
+  - Apollo
+  - REST
+  - gRPC
+  - WebSocket
+  - Socket.IO
+  - tRPC
+  - Prisma
+  - TypeORM
+  - Sequelize
+  - Mongoose
+  # data
+  - PostgreSQL
+  - MySQL
+  - MongoDB
+  - Redis
+  - Elasticsearch
+  - ClickHouse
+  - Kafka
+  - RabbitMQ
+  - Firebase
+  - Supabase
+  # testing
+  - Jest
+  - Jasmine
+  - Karma
+  - Vitest
+  - Cypress
+  - Playwright
+  - Selenium
+  - Testing Library
+  # tooling
+  - Nx
+  - Webpack
+  - Vite
+  - esbuild
+  - Rollup
+  - Babel
+  - ESLint
+  - Prettier
+  - Lerna
+  - Turborepo
+  - npm
+  - Yarn
+  - pnpm
+  - Git
+  - GitHub Actions
+  - GitLab CI
+  - Jenkins
+  - Docker
+  - Kubernetes
+  - Terraform
+  - AWS
+  - GCP
+  - Azure
+  - Vercel
+  - Netlify
+  - Nginx
+  - Sentry
+  - Figma
+  - Jira
+  # AI
+  - OpenAI
+  - LangChain
+  - LLM
+  - RAG

@@ -1,0 +1,911 @@
+# Реестр Telegram-каналов: ВСЕ когда-либо проверенные каналы, не только подключённые.
+#
+# Зачем: не проверять один и тот же канал повторно. Перед поиском новых каналов —
+# сверяться с этим файлом; каждый проверенный кандидат добавлять сюда с итогом.
+#
+# status:
+#   active      — бот читает канал
+#   removed     — был active, убран по итогам работы (см. reason и stats_at_removal)
+#   rejected    — отклонён при проверке (неактивен / нерелевантен)
+#   unreadable  — группа или чат: нет веб-превью t.me/s, без входа в аккаунт не прочитать
+#   reserve     — живой, но пользы мало; бот НЕ читает. Кандидат на замену, если active-каналы не дадут вакансий
+# tier (только для active) — как часто заходить, см. docs/fetch-policy.md:
+#   high — ~20 постов/день, 2 визита в день; normal — 1 визит в день; rare — раз в 2 дня
+#
+# Повторная проверка: rejected «Неактивен» и removed — можно перепроверить не раньше чем через 3 месяца
+# после checked (каналы оживают). rejected «Нерелевантен» и unreadable — не перепроверять.
+#
+# Статистика по каналам во время работы (сколько постов, сколько прошло фильтр,
+# сколько отправлено) копится в состоянии бота, а не здесь. Раз в неделю по ней решаем,
+# кого перевести в removed.
+
+channels:
+  # --- active ---
+  - handle: angular_jobs_feed
+    status: active
+    tier: normal
+    topic: Angular — вакансии и резюме
+    posts_per_day: 1
+    angular: true
+    notes: "18 из 20 постов — #резюме; отбрасывать #резюме до LLM. Ссылки hh.ru в основном /resume/"
+    checked: 2026-10-23
+
+  - handle: javascript_jobs_feed
+    status: active
+    tier: high
+    topic: JS — вакансии и резюме
+    posts_per_day: 20
+    angular: rare
+    notes: "Короткий текст, без внешних ссылок"
+    checked: 2026-10-23
+
+  - handle: jsdevjob
+    status: active
+    tier: rare
+    topic: JS / фронтенд вакансии
+    posts_per_day: 0.6
+    angular: true
+    notes: "Есть реклама. Ссылки career.habr.com, hh.ru/vacancy"
+    checked: 2026-10-23
+
+  - handle: JScript_jobs
+    status: active
+    tier: normal
+    topic: JS вакансии и стажировки
+    posts_per_day: 2.5
+    angular: true
+    notes: "Полный текст"
+    checked: 2026-10-23
+
+  - handle: job_react
+    status: active
+    tier: normal
+    topic: React / JS
+    posts_per_day: 2
+    angular: rare
+    notes: "#удаленка, иногда hh.ru/vacancy"
+    checked: 2026-10-23
+
+  - handle: rabotafrontend
+    status: active
+    tier: normal
+    topic: Фронтенд
+    posts_per_day: 1
+    angular: rare
+    notes: "Есть реклама; ссылки talanto.work"
+    checked: 2026-10-23
+
+  - handle: YotolabFrontend
+    status: active
+    tier: rare
+    topic: Фронтенд
+    posts_per_day: 0.1
+    angular: true
+    notes: "Редко, но были Angular Middle"
+    checked: 2026-10-23
+
+  - handle: frontend_remote
+    status: active
+    tier: high
+    topic: Удалённый фронтенд, агрегатор
+    posts_per_day: 20
+    angular: unknown
+    notes: "Карточка + ссылки hirify.me, linkedin, hh.ru/vacancy"
+    checked: 2026-10-23
+
+  - handle: forfrontend
+    status: active
+    tier: normal
+    topic: Фронтенд + Node, международные
+    posts_per_day: 3
+    angular: unknown
+    notes: "Коротко + LinkedIn, Ashby, geekjob"
+    checked: 2026-10-23
+
+  - handle: getitrussia
+    status: active
+    tier: normal
+    topic: Все IT, СНГ
+    posts_per_day: 5
+    angular: unknown
+    notes: "Полный текст с хэштегами"
+    checked: 2026-10-23
+
+  - handle: geekjobs
+    status: active
+    tier: normal
+    topic: IT и digital
+    posts_per_day: 2
+    angular: unknown
+    notes: "Коротко + lnkd.in"
+    checked: 2026-10-23
+
+  - handle: habr_career
+    status: active
+    tier: normal
+    topic: Хабр Карьера (не только вакансии)
+    posts_per_day: 6
+    angular: unknown
+    notes: "Ссылки u.habr.com; возможны дубли с RSS Хабра"
+    checked: 2026-10-23
+
+  - handle: remocate
+    status: active
+    tier: normal
+    topic: Удалёнка, все роли
+    posts_per_day: 5
+    angular: unknown
+    notes: "Одна строка + remocate.app"
+    checked: 2026-10-23
+
+  # --- unreadable (группы/чаты без веб-превью) ---
+  - handle: angular_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  - handle: belit_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  - handle: nestjs_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  # --- rejected ---
+  - handle: frontend_vacancy
+    status: rejected
+    reason: "Неактивен: последний пост 2026-07-11"
+    checked: 2026-10-23
+
+  - handle: jobsdevby
+    status: rejected
+    reason: "Неактивен: последний пост 2026-02-27"
+    checked: 2026-10-23
+
+  - handle: belarusitwant
+    status: rejected
+    reason: "Неактивен: последний пост 2026-04-29"
+    checked: 2026-10-23
+
+  - handle: web_vacancies
+    status: rejected
+    reason: "Неактивен: последний пост 2026-05-14"
+    checked: 2026-10-23
+
+  - handle: remote_it_jobs
+    status: rejected
+    reason: "Неактивен (нет постов за 14 дней)"
+    checked: 2026-10-23
+
+  - handle: nodejs_jobs_feed
+    status: rejected
+    reason: "Неактивен (нет постов за 14 дней)"
+    checked: 2026-10-23
+
+  - handle: frontend_job
+    status: rejected
+    reason: "Нерелевантен: узбекский контент"
+    checked: 2026-10-23
+
+  - handle: frontendvacancy
+    status: rejected
+    reason: "Нерелевантен: узбекский контент"
+    checked: 2026-10-23
+
+  - handle: JobsMinsk
+    status: rejected
+    reason: "Нерелевантен: не IT, ссылки kufar.by"
+    checked: 2026-10-23
+
+  - handle: minsk_job
+    status: rejected
+    reason: "Нерелевантен: не IT, ссылки kufar.by"
+    checked: 2026-10-23
+
+  # --- добавлено поиском 2026-10-23 ---
+  # active
+  - handle: frontend_jobs_vakansii
+    status: active
+    tier: normal
+    topic: Фронтенд / JS — удалёнка RU/EU
+    posts_per_day: 0.85
+    angular: true
+    notes: "Карточка «📑 Вакансия …» + описание; ссылки на карьерные сайты компаний, greenhouse. Был Angular Middle+/Senior (удалёнка). Та же сеть, что node_js_jobs_vakansii"
+    checked: 2026-10-23
+
+  - handle: jobhunter_frontend
+    status: active
+    tier: normal
+    topic: Фронтенд вакансии СНГ (вкл. Минск)
+    posts_per_day: 2.3
+    angular: true
+    notes: "Карточки (компания, 📍город/формат, 🛠стек) + посты-подготовка к собесам (отбрасывать). Ссылки rabota.by, career.habr.com, hh.ru/hh.kz/hh.uz. Встречаются вакансии Минск/гибрид"
+    checked: 2026-10-23
+
+  - handle: jsjobru
+    status: active
+    tier: normal
+    topic: JS / фронтенд вакансии (в основном РФ)
+    posts_per_day: 0.8
+    angular: true
+    notes: "Полный текст + хэштеги #middle #Angular; ссылки jsjob.ru. Москва офис/удалёнка"
+    checked: 2026-10-23
+
+  - handle: runello_rus_frontend
+    status: active
+    tier: high
+    topic: Фронтенд, агрегатор Runello
+    posts_per_day: 12
+    angular: rare
+    notes: "Заголовок + тизер о компании, «Откликнуться через Runello-бот», внешних ссылок нет; хэштеги #office/#remote. Встречаются минские компании"
+    checked: 2026-10-23
+
+  - handle: runello_rus_webdevelopment
+    status: reserve  # много шума (.NET, Go), дубли с runello_rus_frontend
+    tier: high
+    topic: Fullstack / Software, агрегатор Runello
+    posts_per_day: 17
+    angular: rare
+    notes: "Формат как runello_rus_frontend, без внешних ссылок; много нерелевантного (.NET, Go, Java)"
+    checked: 2026-10-23
+
+  - handle: runello_rus_javascript
+    status: active
+    tier: normal
+    topic: JavaScript, агрегатор Runello
+    posts_per_day: 0.8
+    angular: rare
+    notes: "Формат Runello, без внешних ссылок; вероятны дубли с runello_rus_frontend"
+    checked: 2026-10-23
+
+  - handle: runello_rus_typescript
+    status: active
+    tier: normal
+    topic: Node.js / TypeScript backend, агрегатор Runello
+    posts_per_day: 1.5
+    angular: rare
+    notes: "Формат Runello, без внешних ссылок; есть NestJS"
+    checked: 2026-10-23
+
+  - handle: JavaScript_Jobb
+    status: active
+    tier: normal
+    topic: JS вакансии (фронт + Node)
+    posts_per_day: 1.9
+    angular: true
+    notes: "Хэштеги #middle #удаленка + полный текст в hh-формате, без ссылок; есть реклама. Тот же админ, что frontend_rabota — дубли"
+    checked: 2026-10-23
+
+  - handle: frontend_rabota
+    status: active
+    tier: normal
+    topic: Фронтенд вакансии
+    posts_per_day: 2
+    angular: true
+    notes: "Формат как JavaScript_Jobb (тот же админ, дубли); полный текст, почти без ссылок"
+    checked: 2026-10-23
+
+  - handle: senior_frontender
+    status: active
+    tier: normal
+    topic: Фронтенд вакансии и стажировки (сеть young_junior)
+    posts_per_day: 2.4
+    angular: rare
+    notes: "Отдельные вакансии + подборки, ссылки youngjunior.ru; реклама курсов/менторства; уклон junior/middle"
+    checked: 2026-10-23
+
+  - handle: remote_frontend_jobs
+    status: active
+    tier: rare
+    topic: Международная удалёнка, фронтенд (англ.)
+    posts_per_day: 0.56
+    angular: true
+    notes: "Англ. карточки Published/Company/Title/Grades/Salary + теги; ссылки workingnomads, workable, jobicy, wantapply. В основном senior"
+    checked: 2026-10-23
+
+  - handle: findmyremote_frontend
+    status: reserve  # англ. дайджест, локации часто только US/EU
+    tier: normal
+    topic: Международная удалёнка, фронтенд (дайджест)
+    posts_per_day: 1
+    angular: true
+    notes: "Ежедневный англ. дайджест 5–7 вакансий, ссылки findmyremote.ai; локации часто US/EU/LatAm-only"
+    checked: 2026-10-23
+
+  - handle: remote_job_frontend
+    status: reserve  # только ссылки на telegra.ph, текста вакансий в посте нет
+    tier: normal
+    topic: Удалёнка React/Vue/Angular (дайджест)
+    posts_per_day: 0.8
+    angular: unknown
+    notes: "Раз в день список «React, Vue.js, Angular: Remote» со ссылками telegra.ph; Angular в заголовке шаблона, а не в вакансиях"
+    checked: 2026-10-23
+
+  - handle: opento_dev
+    status: reserve  # вакансии вне РФ и РБ — неясно, можно ли работать из Беларуси
+    tier: normal
+    topic: Dev вакансии за рубежом / remote (вне РФ и РБ)
+    posts_per_day: 1.2
+    angular: rare
+    notes: "Хэштег стека + текст; ссылки wantapply.com. Позиции «строго вне РФ, РБ» — проверять, можно ли работать из Беларуси"
+    checked: 2026-10-23
+
+  - handle: node_js_jobs_vakansii
+    status: active
+    tier: rare
+    topic: Node.js / NestJS вакансии
+    posts_per_day: 0.44
+    angular: rare
+    notes: "Формат «📑 Вакансия …» как frontend_jobs_vakansii; есть Node/Nest и Fullstack Node+Vue; ссылки на карьерные сайты компаний, ashby"
+    checked: 2026-10-23
+
+  - handle: it_vakansii_jobs
+    status: reserve  # фронтенда мало
+    tier: normal
+    topic: IT и digital (сеть vseti)
+    posts_per_day: 1.2
+    angular: unknown
+    notes: "Карточки и подборки, ссылки vseti.app; много маркетинга/HR, фронтенда мало"
+    checked: 2026-10-23
+
+  - handle: Remoteit
+    status: reserve  # фронтенда мало, ссылки teletype.in
+    tier: normal
+    topic: Удалёнка IT
+    posts_per_day: 2.5
+    angular: unknown
+    notes: "Одна строка CAPS + ссылка teletype.in; в основном backend/AI/Java, фронтенда мало; продвигает платный закрытый канал"
+    checked: 2026-10-23
+
+  # unreadable
+  - handle: javascript_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  - handle: front_end_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  - handle: react_js_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  - handle: nodejs_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-10-23
+
+  # rejected
+  - handle: team_inno_jobs
+    status: rejected
+    reason: "Неактивен: последний пост 2026-09-30 (Innowise, IT-вакансии Беларуси — перепроверить через 3 мес.)"
+    checked: 2026-10-23
+
+  - handle: it_entrance
+    status: rejected
+    reason: "Неактивен: последний пост 2026-07-22"
+    checked: 2026-10-23
+
+  - handle: frontend_jobs_remote
+    status: rejected
+    reason: "Неактивен: последний пост 2026-05-11"
+    checked: 2026-10-23
+
+  - handle: typescript_jobs
+    status: rejected
+    reason: "Неактивен: последний пост 2019-03-11"
+    checked: 2026-10-23
+
+  - handle: jobsRB
+    status: rejected
+    reason: "Нерелевантен: не IT, ссылки praca.by"
+    checked: 2026-10-23
+
+  - handle: kpeople
+    status: rejected
+    reason: "Нерелевантен: блог рекрутера, вакансий нет"
+    checked: 2026-10-23
+
+  - handle: jun_v_it
+    status: rejected
+    reason: "Нерелевантен: дайджесты junior/стажировок по всем профессиям (hh.ru)"
+    checked: 2026-10-23
+
+  - handle: epambelarus
+    status: rejected
+    reason: "Нерелевантен: корпоративные новости EPAM, вакансий нет"
+    checked: 2026-10-23
+
+  - handle: andersencompany
+    status: rejected
+    reason: "Нерелевантен: корпоративный канал Andersen (митапы), вакансий нет"
+    checked: 2026-10-23
+
+  - handle: job_webdev
+    status: rejected
+    reason: "Нерелевантен: в основном фриланс-заказы kwork"
+    checked: 2026-10-23
+
+  - handle: backend_frontend_jobs
+    status: rejected
+    reason: "Нерелевантен: много рекламы/инфобиза, фронтенда мало, дубли сети vseti (it_vakansii_jobs)"
+    checked: 2026-10-23
+
+  - handle: progjob
+    status: rejected
+    reason: "Нерелевантен: зеркало career.habr.com по всем IT (~40/день), 0 фронтенд-вакансий из 20, дубли RSS Хабр Карьеры"
+    checked: 2026-10-23
+
+  - handle: jobhunter_backend
+    status: rejected
+    reason: "Нерелевантен: backend Python/PHP/Go, Node почти нет"
+    checked: 2026-10-23
+
+  - handle: nodejsjobsfeed
+    status: rejected
+    reason: "Нерелевантен: только резюме (20 из 20 постов #резюме)"
+    checked: 2026-10-23
+
+  - handle: frontEndJobo
+    status: rejected
+    reason: "Нерелевантен: узбекский контент"
+    checked: 2026-10-23
+
+  - handle: forweb
+    status: rejected
+    reason: "Нерелевантен: канала не существует (t.me — пустая страница Contact)"
+    checked: 2026-10-23
+
+  - handle: reactjs_jobs
+    status: rejected
+    reason: "Нерелевантен: канала не существует (t.me — пустая страница Contact)"
+    checked: 2026-10-23
+
+  # --- каталог «Давай найдём работу! v. 2.0», 2026-11-26 ---
+  # отсеяны по описанию в таблице, без проверки
+  # блоги и консультации без вакансий
+  - handle: gingerbun_job
+    status: rejected
+    reason: "Нерелевантен: канал автора таблицы, вакансий нет"
+    checked: 2026-11-26
+
+  - handle: kate_update2024
+    status: rejected
+    reason: "Нерелевантен: блог карьерного консультанта"
+    checked: 2026-11-26
+
+  - handle: practicing_marketer
+    status: rejected
+    reason: "Нерелевантен: блог digital-маркетолога"
+    checked: 2026-11-26
+
+  # только джуны и стажировки
+  - handle: young_june
+    status: rejected
+    reason: "Нерелевантен: удалёнка для джунов"
+    checked: 2026-11-26
+
+  - handle: young_intern
+    status: rejected
+    reason: "Нерелевантен: только стажировки"
+    checked: 2026-11-26
+
+  - handle: remotejun
+    status: rejected
+    reason: "Нерелевантен: только junior"
+    checked: 2026-11-26
+
+  - handle: juno_jobs
+    status: rejected
+    reason: "Нерелевантен: только junior и стажировки"
+    checked: 2026-11-26
+
+  - handle: yuniorapp
+    status: rejected
+    reason: "Нерелевантен: только джуны и стажёры (Remocate Junior)"
+    checked: 2026-11-26
+
+  - handle: juniors_rabota_jobs
+    status: rejected
+    reason: "Нерелевантен: только junior и стажировки"
+    checked: 2026-11-26
+
+  - handle: jobs_for_it_juniors
+    status: rejected
+    reason: "Нерелевантен: только IT-junior (Беларусь)"
+    checked: 2026-11-26
+
+  # только релокация, одна страна или город
+  - handle: opento_cyprus
+    status: rejected
+    reason: "Нерелевантен: Кипр и релокация"
+    checked: 2026-11-26
+
+  - handle: svoijobs
+    status: rejected
+    reason: "Нерелевантен: вакансии на Кипре"
+    checked: 2026-11-26
+
+  - handle: rabotavserbii
+    status: rejected
+    reason: "Нерелевантен: работа в Сербии, в основном не IT"
+    checked: 2026-11-26
+
+  - handle: serbia_jobs
+    status: rejected
+    reason: "Нерелевантен: IT в Сербии, релокация"
+    checked: 2026-11-26
+
+  - handle: israjobs
+    status: rejected
+    reason: "Нерелевантен: IT в Израиле"
+    checked: 2026-11-26
+
+  - handle: georgiaitjobs
+    status: rejected
+    reason: "Нерелевантен: Грузия, Армения, Польша"
+    checked: 2026-11-26
+
+  - handle: cvjobge
+    status: rejected
+    reason: "Нерелевантен: IT в Грузии (чат)"
+    checked: 2026-11-26
+
+  - handle: relocaty_jobs
+    status: rejected
+    reason: "Нерелевантен: релокация"
+    checked: 2026-11-26
+
+  - handle: relocateme
+    status: rejected
+    reason: "Нерелевантен: релокация"
+    checked: 2026-11-26
+
+  - handle: young_relocate
+    status: rejected
+    reason: "Нерелевантен: зарубежные компании, «строго вне РФ, РБ»"
+    checked: 2026-11-26
+
+  - handle: polejobs
+    status: rejected
+    reason: "Нерелевантен: работа в Красноярске"
+    checked: 2026-11-26
+
+  # другая профессия
+  - handle: python_work1
+    status: rejected
+    reason: "Нерелевантен: только Python"
+    checked: 2026-11-26
+
+  - handle: sql_jobs
+    status: rejected
+    reason: "Нерелевантен: только SQL"
+    checked: 2026-11-26
+
+  - handle: legaltalents
+    status: rejected
+    reason: "Нерелевантен: юристы"
+    checked: 2026-11-26
+
+  - handle: ingamejob_art
+    status: rejected
+    reason: "Нерелевантен: арт, анимация, дизайн в геймдеве"
+    checked: 2026-11-26
+
+  - handle: young_gamedev
+    status: rejected
+    reason: "Нерелевантен: геймдизайн, анимация, 3D, Unity / UE — фронтенд не заявлен"
+    checked: 2026-11-26
+
+  - handle: edujobs
+    status: rejected
+    reason: "Нерелевантен: образование"
+    checked: 2026-11-26
+
+  - handle: tutvacancy
+    status: rejected
+    reason: "Нерелевантен: HR-вакансии"
+    checked: 2026-11-26
+
+  - handle: hrhubvacancy
+    status: rejected
+    reason: "Нерелевантен: HR-вакансии"
+    checked: 2026-11-26
+
+  - handle: hrdigital
+    status: rejected
+    reason: "Нерелевантен: чат про HR"
+    checked: 2026-11-26
+
+  - handle: hrcampus
+    status: rejected
+    reason: "Нерелевантен: HR"
+    checked: 2026-11-26
+
+  - handle: hr_recrute
+    status: rejected
+    reason: "Нерелевантен: чат HR и рекрутеров"
+    checked: 2026-11-26
+
+  - handle: mobile_jobs
+    status: rejected
+    reason: "Нерелевантен: мобильная разработка"
+    checked: 2026-11-26
+
+  - handle: marketing_rabota
+    status: rejected
+    reason: "Нерелевантен: маркетинг"
+    checked: 2026-11-26
+
+  - handle: marketing_jobs
+    status: rejected
+    reason: "Нерелевантен: маркетинг и PR"
+    checked: 2026-11-26
+
+  - handle: morejobs
+    status: rejected
+    reason: "Нерелевантен: маркетинг, реклама, PR"
+    checked: 2026-11-26
+
+  - handle: seohr
+    status: rejected
+    reason: "Нерелевантен: digital и маркетинг"
+    checked: 2026-11-26
+
+  - handle: digital_jobster
+    status: rejected
+    reason: "Нерелевантен: маркетинг и digital"
+    checked: 2026-11-26
+
+  - handle: rabota_go
+    status: rejected
+    reason: "Нерелевантен: маркетинг, медиа, продажи, SMM"
+    checked: 2026-11-26
+
+  - handle: digitalclubjobs
+    status: rejected
+    reason: "Нерелевантен: digital-маркетинг"
+    checked: 2026-11-26
+
+  - handle: jun_hi_vacancies
+    status: rejected
+    reason: "Нерелевантен: дизайн"
+    checked: 2026-11-26
+
+  - handle: designhunters
+    status: rejected
+    reason: "Нерелевантен: дизайн"
+    checked: 2026-11-26
+
+  - handle: designer_ru
+    status: rejected
+    reason: "Нерелевантен: дизайн"
+    checked: 2026-11-26
+
+  - handle: comeindesign
+    status: rejected
+    reason: "Нерелевантен: дизайн"
+    checked: 2026-11-26
+
+  - handle: devops_jobs_feed
+    status: rejected
+    reason: "Нерелевантен: DevOps"
+    checked: 2026-11-26
+
+  - handle: dartlang_jobs
+    status: rejected
+    reason: "Нерелевантен: Dart / Flutter"
+    checked: 2026-11-26
+
+  - handle: jvmjobs
+    status: rejected
+    reason: "Нерелевантен: Java / Scala / Kotlin / Clojure"
+    checked: 2026-11-26
+
+  - handle: bankman_20
+    status: rejected
+    reason: "Нерелевантен: вакансии в банках"
+    checked: 2026-11-26
+
+  # не IT
+  - handle: naudalenkebro
+    status: rejected
+    reason: "Нерелевантен: не IT, удалёнка (кандидат для скилла rabota)"
+    checked: 2026-11-26
+
+  - handle: samuznaj
+    status: rejected
+    reason: "Нерелевантен: не IT, удалёнка (кандидат для скилла rabota)"
+    checked: 2026-11-26
+
+  - handle: rabotauvalery
+    status: rejected
+    reason: "Нерелевантен: НКО и благотворительность"
+    checked: 2026-11-26
+
+  - handle: kudavalera
+    status: rejected
+    reason: "Нерелевантен: НКО и релоканты"
+    checked: 2026-11-26
+
+  - handle: vacanciesbest
+    status: rejected
+    reason: "Нерелевантен: разные вакансии из разных сфер"
+    checked: 2026-11-26
+
+  - handle: horseatwork
+    status: rejected
+    reason: "Нерелевантен: необычные вакансии из разных сфер"
+    checked: 2026-11-26
+
+  - handle: amurpoint
+    status: rejected
+    reason: "Нерелевантен: нефтегаз, промышленность, R&D"
+    checked: 2026-11-26
+
+  # приватные ссылки
+  - handle: "+zJQ5Deypoc5lZjVi"
+    status: unreadable
+    reason: "Приватная ссылка («Такса ищет оффер!», публичное имя — taksa_offer)"
+    checked: 2026-11-26
+
+  - handle: "+UseO6uvyzZXRa9oa"
+    status: unreadable
+    reason: "Приватная ссылка (Jobify: релокация, стажировки, волонтёрство)"
+    checked: 2026-11-26
+
+  - handle: "+tYgAH0PgPQVkOWIy"
+    status: unreadable
+    reason: "Приватная ссылка (HR-КУХНЯ, чат HR)"
+    checked: 2026-11-26
+
+  - handle: "+pTOffPAbUcw2MjA6"
+    status: unreadable
+    reason: "Приватная ссылка (вакансии «Ашманов и партнёры», дубли hh.ru)"
+    checked: 2026-11-26
+
+  # проверены (t.me/s, группы — Telegram Web без вступления). Новых active нет:
+  # за 13–26.11 ни в одном читаемом канале нет вакансии, проходящей профиль
+  # reserve
+  - handle: workaem_jobs
+    status: reserve
+    tier: normal
+    topic: Вакансии Workaem по направлениям (ежедневные дайджесты)
+    posts_per_day: 0.9
+    angular: rare
+    notes: "Дайджесты: название, зарплата, теги и ссылка workaem.com; описания за регистрацией (3 бесплатно за 30 дней). Angular: GO Digital 09.11, фулстек Angular + React (гибрид) 14.11. 16 подписчиков"
+    checked: 2026-11-26
+
+  - handle: Gamedevjobs
+    status: reserve
+    tier: normal
+    topic: Геймдев (Inflow)
+    posts_per_day: 2.5
+    angular: rare
+    notes: "Одна строка CAPS + ссылка teletype.in. За 03–26.11 один фронтенд: Angular, remote RU, 09.11"
+    checked: 2026-11-26
+
+  # unreadable
+  - handle: taksa_offer
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    topic: «Такса ищет оффер!» — группа с темами, карточки вакансий по направлениям
+    angular: true
+    notes: "Читается в Telegram Web без вступления: темы Frontend & Mobile (t.me/taksa_offer/8), Backend; полный текст. Angular удалёнка РФ: 18.11 и 20.11. Смотреть вручную"
+    checked: 2026-11-26
+
+  - handle: your_future_candidates
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    topic: "Чат: резюме и вакансии IT"
+    notes: "Темы «Резюме» и «Вакансии»; в «Вакансиях» последний пост 24.10"
+    checked: 2026-11-26
+
+  - handle: jobGeeks
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    topic: Чат IT-вакансий с вилками
+    notes: "Мало постов; Angular по поиску последний раз 06.2025, frontend — 04.11"
+    checked: 2026-11-26
+
+  - handle: hiring_relocatin_hr_it
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    topic: Чат вакансий и резюме (Алерон)
+    notes: "Свежие результаты поиска Angular и frontend — резюме"
+    checked: 2026-11-26
+
+  - handle: helloworldagencyfaq
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    topic: Чат HR-сообщества Hello, World
+    notes: "Свежие результаты поиска Angular и frontend — резюме"
+    checked: 2026-11-26
+
+  # rejected
+  - handle: it_vakansii_udalenka
+    status: rejected
+    reason: "Нерелевантен: фронтенда на Angular или без фреймворка нет"
+    topic: IT и digital, удалёнка и офис
+    posts_per_day: 6.5
+    angular: false
+    notes: "100 постов за 11–26.11: Angular 0, фулстек и бэкенд на чужих стеках. 295 подписчиков"
+    checked: 2026-11-26
+
+  - handle: youritjob
+    status: rejected
+    reason: "Нерелевантен: за 2 недели фронтенд только на React"
+    topic: "Lenkep: IT в Сербии и удалёнка"
+    posts_per_day: 2.7
+    angular: false
+    notes: "Полный текст; в основном Сербия"
+    checked: 2026-11-26
+
+  - handle: remote_jobs_relocate
+    status: rejected
+    reason: "Нерелевантен: дайджесты digital-вакансий и резюме, фронтенда за 2 недели нет"
+    topic: "vseti: вакансии за рубежом"
+    posts_per_day: 0.8
+    angular: rare
+    notes: "Ссылки vseti.app"
+    checked: 2026-11-26
+
+  - handle: evacuatejobs
+    status: rejected
+    reason: "Нерелевантен: за 2 недели фронтенда нет"
+    topic: "Remocate: релокация и удалёнка, все роли"
+    posts_per_day: 6.3
+    angular: false
+    notes: "96 постов за 11–26.11, фронтенд 0. Ссылки remocate.app, как у active-канала remocate"
+    checked: 2026-11-26
+
+  - handle: Relocats
+    status: rejected
+    reason: "Нерелевантен: релокация, подходящего фронтенда за 2 недели нет"
+    topic: "Inflow: релокация"
+    posts_per_day: 2.8
+    angular: rare
+    notes: "Ссылки wantapply.com, teletype.in"
+    checked: 2026-11-26
+
+  - handle: remotejobss
+    status: rejected
+    reason: "Нерелевантен: фронтенда нет"
+    topic: Удалёнка по миру, все роли (англ.)
+    posts_per_day: 3.1
+    angular: false
+    notes: "60 постов за 07–26.11, фронтенд 0"
+    checked: 2026-11-26
+
+  - handle: gdjobs
+    status: rejected
+    reason: "Нерелевантен: геймдев, фронтенда нет"
+    topic: Геймдев (GDTalents)
+    posts_per_day: 1.6
+    angular: false
+    notes: "Короткие посты со ссылками offerclaw.app"
+    checked: 2026-11-26
+
+  - handle: devjobs
+    status: rejected
+    reason: "Нерелевантен: геймдев, фронтенда за 2 недели нет"
+    topic: Геймдев
+    posts_per_day: 1.6
+    angular: false
+    notes: "Полный текст"
+    checked: 2026-11-26
+
+  - handle: gamedevjob
+    status: rejected
+    reason: "Нерелевантен: геймдев, фронтенда нет (за неделю — Node backend)"
+    topic: Геймдев
+    posts_per_day: 0.9
+    angular: false
+    notes: "Полный текст"
+    checked: 2026-11-26

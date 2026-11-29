@@ -1,0 +1,1601 @@
+{
+ "telegram:angular_jobs_feed/2150": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Frontend Developer — Angular & TypeScript"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Стек: Angular 20+, TypeScript, RxJS"
+   },
+   "level": {
+    "value": "no",
+    "quote": "От 8+ лет коммерческого опыта frontend-разработки на Angular"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалёнка"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Коммуникация на проекте на русском языке."
+   }
+  },
+  "summary": "Вакансия подходит по стеку, но требует минимум 8 лет опыта, что превышает опыт кандидата."
+ },
+ "telegram:forfrontend/7428": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Backend Developer (Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Senior Backend Developer (Node.js)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Backend Developer"
+   },
+   "location": {
+    "value": "no",
+    "quote": "On-site / hybrid (Warsaw, Poland)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит, так как это чисто backend‑роль без Angular и требуются офисные/гибридные условия в Варшаве, а не удалёнка из Беларуси."
+ },
+ "telegram:forfrontend/7436": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Инженер данных (Node.js)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Миддл / Сеньор"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Офис (Санкт-Петербург)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит по опыту и стеку Node.js, но не содержит Angular, требует работу в офисе в Санкт‑Петербурге и не требует разговорного английского."
+ },
+ "telegram:habr_career/76201": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level"
+  ],
+  "unknown": [
+   "stack",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансии в разработке на Хабр Карьере."
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "no",
+    "quote": "Младший программист 1С"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансии не подходят: используют другие технологии, требуют младший уровень или не уточнён английский."
+ },
+ "telegram:javascript_jobs_feed/44446": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "level",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Full-stack AI Engineer"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Full-stack AI Engineer"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит: стек не включает Angular/Node.js/NestJS, требуется релокация в Кипр, а разговорный английский не уточнён."
+ },
+ "telegram:job_react/5878": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "Реклама."
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Это рекламное предложение о мок‑собеседовании, а не вакансия."
+ },
+ "telegram:JScript_jobs/6095": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Backend-разработчик (Java Spring / Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Backend-разработчик (Java Spring / Node.js)"
+   },
+   "level": {
+    "value": "no",
+    "quote": "#junior"
+   },
+   "location": {
+    "value": "no",
+    "quote": "офис (Москва, Санкт-Петербург)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия junior‑уровня для бэкенда в Москве, без Angular и без возможности удалёнки из Беларуси, поэтому не подходит."
+ },
+ "telegram:JScript_jobs/6097": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик (React)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "React"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Нахождение на территории РФ"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия требует React и наличие в России, поэтому не подходит кандидатe с Angular‑стеком и из Беларуси."
+ },
+ "telegram:JScript_jobs/6098": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Старший разработчик frontend, Qt"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Qt"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо или гибрид или офис"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Английский на уровне чтения технической документации"
+   }
+  },
+  "summary": "Вакансия интересна уровнем и форматом, но стек не подходит (требуется Qt/C++, а кандидат работает с Angular)."
+ },
+ "telegram:JScript_jobs/6105": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Backend-разработчик (TypeScript/Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Backend-разработчик (TypeScript/Node.js)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит по уровню и формату удалённой работы, но это чисто бэкенд‑роль без Angular, поэтому не соответствует желаемому фронтенд‑стеку."
+ },
+ "telegram:JScript_jobs/6110": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "spoken_english"
+  ],
+  "unknown": [
+   "stack"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Automation QA Engineer (JS/TS)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо или гибрид или офис"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "English level B2 or higher"
+   }
+  },
+  "summary": "Вакансия QA‑инженера, не соответствует стеку Angular/Node.js, поэтому не подходит кандидату."
+ },
+ "telegram:jsdevjob/2485": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "Реклама"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Это рекламный пост, а не вакансия, поэтому не подходит."
+ },
+ "telegram:rabotafrontend/560": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level"
+  ],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Junior Frontend Developer (Angular)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Junior"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "гибрид, удалённо по договорённости"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия интересна по стеку, но уровень Junior не подходит кандидатуре среднего/старшего уровня."
+ },
+ "telegram:rabotafrontend/576": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "FrontendOffer поможет пройти техсобесы"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Это рекламное объявление о сервисе подготовки к интервью, а не вакансия."
+ },
+ "telegram:YotolabFrontend/1291": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Junior Backend-разработчик"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Стек: Python / Node.js / Go"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Junior Backend-разработчик"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённый формат"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "знание английского языка"
+   }
+  },
+  "summary": "Вакансия не подходит, так как требует Junior‑уровень и стек без Angular, хотя удалённый формат допускает работу из Беларуси."
+ },
+ "telegram:YotolabFrontend/1302": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "Это не вакансия"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Объявление не является вакансией, а приглашением к тестированию игры, поэтому не подходит."
+ },
+ "telegram:jsjobru/2086": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "С другими вакансиями можете ознакомиться на сайте."
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "⚡ Middle"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Это лишь список вакансий без деталей; стек не указан, уровень подходит, но работа в Москве, что не соответствует требованиям."
+ },
+ "telegram:JavaScript_Jobb/4334": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "TypeScript-разработчик (backend)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "backend"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Опыт работы: 1–3 года"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит по формату (удалёнка) и является реальной вакансией, но требует только backend и опыт до 3 лет, а также не указывает требования к английскому."
+ },
+ "telegram:JavaScript_Jobb/4335": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior .NET-разработчик"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Развивать серверную часть на C# / .NET 8"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Опыт коммерческой разработки на .NET / C# от 5 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: можно удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит: основной стек — .NET/C#, а не Angular/Node.js, и требуется опыт от 5 лет, что превышает текущий опыт кандидата."
+ },
+ "telegram:frontend_rabota/3231": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "spoken_english"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle/Senior JavaScript Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Навыки: React, React Native, Vue.js, Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle/Senior JavaScript Developer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Location: Worldwide (Remote)"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "English level: B2 (Upper-Intermediate) or higher"
+   }
+  },
+  "summary": "Вакансия подходит: есть Angular, уровень Middle/Senior, удалёнка из любой страны, но требуется разговорный английский уровня B2."
+ },
+ "telegram:jobhunter_frontend/49": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": ""
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Текст представляет собой совет по подготовке к интервью, а не описание вакансии."
+ },
+ "telegram:jobhunter_frontend/50": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Shopify Full Stack Developer — СпурАйТи, ЧУП"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Shopify / Liquid · HTML / CSS / JavaScript · PHP / Laravel"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "📍 Минск, удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит, так как основной стек (Shopify, PHP/Laravel) не соответствует Angular/Node/NestJS кандидата."
+ },
+ "telegram:jobhunter_frontend/55": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Frontend Developer Angular — Winline"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular 18+"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle Frontend Developer"
+   },
+   "location": {
+    "value": "no",
+    "quote": "📍 Москва, офис (гибрид после испытательного срока)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит, так как требует работу в офисе в Москве, а кандидат ищет работу в Минске или удалённо из Беларуси."
+ },
+ "telegram:jobhunter_frontend/65": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Angular Frontend-разработчик — ООО INNASOFT DIGITAL SERVICE"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "🛠 Angular · TypeScript · JavaScript"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "no",
+    "quote": "📍 Ташкент, офис"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия интересна технологически (Angular), но требует работы в офисе в Ташкенте и не указывает уровень опыта, поэтому не подходит для кандидата из Минска."
+ },
+ "telegram:frontend_jobs_vakansii/2390": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "spoken_english"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Angular Developer (Storage BU)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Опыт и понимание Angular/React"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённая работа"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "Уровень владения английским языком достаточен для прохождения собеседований и участия в совещаниях (B2)"
+   }
+  },
+  "summary": "Вакансия подходит по стеку и формату работы, но требует разговорного английского уровня B2, что не соответствует жёсткому условию кандидата."
+ },
+ "telegram:frontend_jobs_vakansii/2410": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level",
+   "spoken_english"
+  ],
+  "unknown": [
+   "stack",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior JS Developer"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "no",
+    "quote": "от 7 лет профессионального опыта"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "уровень английского B2 и выше"
+   }
+  },
+  "summary": "Вакансия не подходит: требуется более 5 лет опыта и стек без Angular, хотя удалённая работа и английский требуются."
+ },
+ "telegram:angular_jobs_feed/2151": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Fullstack-разработчик (Angular + C#)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Frontend — Angular, backend — C#"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "Опыт: от 5 лет опыта"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Локация: РФ"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит из‑за требуемого опыта от 5 лет и ограничения работы только для РФ, а также бэкенда на C#."
+ },
+ "telegram:forfrontend/7437": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Frontend Engineer"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle Frontend Engineer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Remote work"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит по уровню и формату удалёнки, но в описании не указано требуемое стек и английский."
+ },
+ "telegram:frontend_remote/25172": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "JavaScript Software Developer II"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Location: 🌍 Nicosia, Cyprus"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит, так как указано местоположение в Никосии, Кипр, без возможности удалённой работы из Беларуси."
+ },
+ "telegram:frontend_remote/25176": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Position: Sr. Developer, AI and Agentforce"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Skills: JAVASCRIPT, AWS, GCP, SALESFORCE"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Sr. Developer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Location: Remote"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит, так как в требуемом стеке нет Angular и других технологий из профиля кандидата."
+ },
+ "telegram:frontend_remote/25185": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI-разработчик (fullstack, Claude Code / Cursor)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Experience: От 1 года до 3 лет"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Location: 🇷🇺 Москва"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит из‑за требуемого местоположения в Москве, а стек не указан."
+ },
+ "telegram:frontend_remote/25186": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер (AI)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Location: 🇷🇺 Remote (Russia)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит: требуемый стек основан на Python, а кандидат работает с Angular/Node.js, и работа удалённая только для России, что исключает возможность работать из Беларуси."
+ },
+ "telegram:frontend_remote/25187": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer (AI)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer (AI)"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Remote (United Kingdom)"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит из‑за удалёнки только из Великобритании и отсутствия информации о требуемом стеке."
+ },
+ "telegram:javascript_jobs_feed/44428": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Middle/Senior JavaScript Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "JavaScript Developer"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle/Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удаленка"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: JavaScript без указания другого фреймворка, уровень Middle/Senior, удалёнка без ограничений."
+ },
+ "telegram:job_react/5867": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Ведущий фронтенд (frontend) разработчик/программист (JS, PHP, web)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "React, Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо или гибрид или офис"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит по стеку (Angular), уровню и формату работы, английский не требуется."
+ },
+ "telegram:JScript_jobs/6088": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "FullStack-разработчик (ASP.NET, Angular 17, TypeScript)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "ASP.NET"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия не подходит, потому что бекенд реализуется на ASP.NET, а не на Node.js/NestJS из стека кандидата."
+ },
+ "telegram:JScript_jobs/6089": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик (процессы обработки и защиты ПДн)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Глубокое знание React, Vue.js или Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: фронтенд‑разработчик с требованием Angular, уровень Middle/Senior, удалённый формат, английский не обязателен."
+ },
+ "telegram:jsdevjob/2499": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Selectel ищет fullstack-разработчика..."
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "интерфейсы — на Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: fullstack с Angular и Node.js, удалённая работа без ограничений, уровень не ограничен."
+ },
+ "telegram:rabotafrontend/563": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle/Senior Full-Stack / AI JavaScript Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Full-Stack / AI JavaScript Developer"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle/Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "#remote"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: указаны Middle/Senior уровень, удалённый формат, стек JavaScript без ограничений, разговорный английский не требуется."
+ },
+ "telegram:rabotafrontend/573": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior JavaScript разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Senior JavaScript разработчик"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат: удаленно"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: удалённый Senior JavaScript разработчик без требований к разговорному английскому, стек не ограничен конкретным фреймворком."
+ },
+ "telegram:rabotafrontend/575": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend Developer"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия удалённая, но в описании не указаны требуемый стек и уровень опыта."
+ },
+ "telegram:rabotafrontend/577": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "#middle"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: фронтенд без конкретного фреймворка, уровень middle, удалёнка без ограничений, английский не требуется."
+ },
+ "telegram:YotolabFrontend/1313": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend Angular Middle в международную IT-компанию"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённая работа"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: Angular‑frontend Middle, удалёнка без требования английского."
+ },
+ "habr:1000168612": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "ищет хорошего специалиста на вакансию «Angular-разработчик»"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Практический опыт разработки на Angular"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "Опыт работы не менее 5 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Можно удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия требует минимум 5 лет опыта, что превышает текущий опыт кандидата (~3,5 года)."
+ },
+ "habr:1000168967": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "вакансию «Fullstack-разработчик»"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Можно удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: Fullstack с Angular и Node.js, удалёнка из Беларуси, уровень подходит."
+ },
+ "telegram:jsjobru/2075": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Рассматривают кандидатов уровня middle"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удаленная"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: фронтенд на Angular, уровень middle, удалёнка без ограничений по стране, английский не требуется."
+ },
+ "telegram:jsjobru/2082": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "#Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Рассматривают кандидатов уровня middle"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия интересна по стеку и уровню, но требует работу в офисе в Москве, что не подходит."
+ },
+ "telegram:jsjobru/2089": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "#Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Рассматривают кандидатов уровня middle"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия интересна по стеку и уровню, но формат работы (офис в Москве) не подходит для работы из Беларуси."
+ },
+ "telegram:frontend_jobs_vakansii/2401": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Senior Frontend Developer (Angular)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Senior Frontend Developer (Angular)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Полная удалёнка"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": "Английский B1+"
+   }
+  },
+  "summary": "Вакансия подходит: Angular‑фронтенд, уровень Senior, полностью удалённая работа, требуется английский B1+."
+ },
+ "telegram:frontend_jobs_vakansii/2416": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Frontend (Angular) разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Frontend (Angular) разработчик"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle+/Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Вакансия подходит: Angular‑frontend, уровень Middle+/Senior, удалённая работа без требований к английскому."
+ }
+}

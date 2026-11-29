@@ -1,0 +1,87 @@
+name: job-monitor
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Ignore schedule and start pause"
+        type: boolean
+        default: true
+      dry_run:
+        description: "Preview only: print messages, do not send or save state"
+        type: boolean
+        default: true
+      ping:
+        description: "Only send one test message to Telegram"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # push the state branch
+
+concurrency:
+  group: job-monitor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Load state branch
+        run: |
+          if git ls-remote --exit-code --heads origin state > /dev/null; then
+            git fetch --depth=1 origin state
+            git worktree add --detach state origin/state
+          else
+            git worktree add --detach state
+            git -C state checkout --orphan state
+            git -C state rm -rfq .
+          fi
+
+      - name: Is a run due?
+        id: due
+        if: github.event_name == 'schedule'
+        run: PYTHONPATH=src python3 -m jobbot.due state/state.json
+
+      - uses: actions/setup-python@v5
+        if: github.event_name != 'schedule' || steps.due.outputs.due == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Run bot
+        id: bot
+        if: github.event_name != 'schedule' || steps.due.outputs.due == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          pip install -q -e .
+          FLAGS=""
+          [ "${{ inputs.force }}" = "true" ] && FLAGS="$FLAGS --force"
+          [ "${{ inputs.dry_run }}" = "true" ] && FLAGS="$FLAGS --dry-run"
+          [ "${{ inputs.ping }}" = "true" ] && FLAGS="--ping"
+          python -m jobbot --state state/state.json $FLAGS
+
+      - name: Save state branch
+        if: steps.bot.outcome == 'success'
+        run: |
+          cd state
+          [ -f state.json ] || exit 0
+          git add state.json
+          git -c user.name="job-monitor-bot" -c user.email="actions@users.noreply.github.com" \
+            commit -qm "state: run ${{ github.run_id }}" || exit 0
+          git push -q origin HEAD:state
+
+      - uses: actions/upload-artifact@v4
+        if: always() && (github.event_name != 'schedule' || steps.due.outputs.due == 'true')
+        with:
+          name: run-${{ github.run_id }}
+          path: out/
+          retention-days: 7
+          if-no-files-found: ignore

@@ -1,0 +1,40 @@
+# ПРИМЕР ответов на типовые поля форм отклика (скилл otklik → answers.md). Кандидат вымышленный.
+salary:  # одной цифры нет: скилл спрашивает пользователя при каждом отклике, где форма просит ожидания
+  ask: true
+  format:
+    ru: "от {X} на руки, обсуждаемо"
+    en: "from {X} net, negotiable"
+notice_period:
+  ru: "Через две недели"
+  en: "In two weeks"
+english:
+  ru: "Читаю техническую документацию"
+  en: "Technical reading"
+citizenship:
+  ru: "Беларусь"
+  en: "Belarus"
+location:
+  ru: "Минск, Беларусь"
+  en: "Minsk, Belarus"
+relocation:
+  ru: "Не рассматриваю"
+  en: "Not open to relocation"
+work_format:
+  ru: "Удалённо; офис или гибрид — в Минске"
+  en: "Remote; office or hybrid in Minsk"
+github:
+  ru: "github.com/example"
+  en: "github.com/example"
+personal_data_consent:
+  ru: "Да"
+  en: "Yes"
+# вакансии «разработка с ИИ»
+ai_experience:
+  ru: "Пишу код с AI-агентами каждый день: ставлю задачи, проверяю результат тестами."
+  en: "I write code with AI agents every day: I set the tasks and check the result with tests."
+ai_tools:
+  ru: "Claude Code, Cursor"
+  en: "Claude Code, Cursor"
+github_project:
+  ru: ""
+  en: ""

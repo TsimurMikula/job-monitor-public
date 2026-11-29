@@ -1,0 +1,92 @@
+# Префильтр: отсекает только ЯВНО неподходящие вакансии до нейросети.
+# Всё пограничное (английский, формат работы, грейд без чисел) решает нейросеть.
+# Шаблоны — регулярные выражения Python, без учёта регистра.
+
+# Вакансия должна хоть как-то касаться стека. Иначе — reason: stack.
+# Сюда же автоматически добавляются frameworks и backend из config/profile.md.
+stack_any:
+  - frontend
+  - front-end
+  - фронтенд
+  - фронт-энд
+  - full[- ]?stack
+  - фулстек
+  - фуллстек
+  - typescript
+  - javascript
+
+# Другие фронтенд-фреймворки. Если вакансия упоминает какой-то из них, но ни одного из
+# frameworks профиля — reason: framework. Фреймворки из профиля отсюда исключаются сами.
+other_frameworks:
+  - React
+  - Vue
+  - Svelte
+
+# Только в НАЗВАНИИ вакансии — reason: seniority.
+seniority_title:
+  - \b(?:team|tech)\s*lead\b
+  - \blead\b
+  - \bstaff\b
+  - \bprincipal\b
+  - \bhead\s+of\b
+  - тимлид
+  - техлид
+  - руководител
+
+# ...кроме названий, где есть и другой вариант грейда («Senior/Lead»): их решает нейросеть.
+seniority_also:
+  - senior
+  - middle
+  - сеньор
+  - синьор
+  - мидл
+
+# 7+ лет опыта, только рядом со словом «опыт/experience» — reason: experience.
+# (?<![\d\-–]) не даёт сработать на диапазонах вида «3–7 лет».
+experience:
+  - опыт[^.\n]{0,40}?(?<![\d\-–])(?:[7-9]|1\d)\s*\+?\s*(?:лет|года)
+  - (?<![\d\-–])(?:[7-9]|1\d)\s*\+?\s*(?:лет|года)\s+опыт
+  - (?<![\d\-–])(?:[7-9]|1\d)\s*\+?\s*years?(?:\s+of)?(?:\s+\w+){0,3}?\s+experience
+
+# Требование резидентства/локации, исключающее Беларусь — reason: residency.
+residency:
+  - резидент\w*\s+(?:рф|россии)
+  - граждан\w*\s+(?:рф|россии)
+  - \beu\s+only\b
+  - must\s+be\s+(?:based|located|residing)\s+in\s+(?:the\s+)?(?:eu|europe|us|usa|united\s+states)
+
+# Только для источников из role_sources: в НАЗВАНИИ должна быть роль разработчика (или слово из stack_any /
+# стека профиля) — иначе reason: role. Поиск LinkedIn по Беларуси подмешивает посторонние вакансии (юрист, SAP),
+# а пометка «найдено по запросу «Angular»» в тексте карточки иначе проходила бы проверку стека.
+role_sources:
+  - linkedin
+role_title:
+  - \bdevelop(?:er|ers)\b
+  - \bengineer
+  - \bprogrammer
+  - разработчи
+  - программист
+  - d[ée]veloppeu
+  - entwickler
+
+# Явно чужая роль в НАЗВАНИИ — reason: title (для всех источников). Не срабатывает, если в названии есть
+# слово из title_keep или фреймворк из профиля («Fullstack (Java/Angular)» решает нейросеть).
+# Telegram: только если первая строка поста похожа на роль (слово из role_title) — иначе это «Привет!» или
+# «Backend, Frontend, QA» в подборке.
+title_reject:
+  - backend|back-end|бэкенд|бекенд|бэк-энд
+  - \bsre\b|site\s+reliability|devops|\bqa\b|тестировщ|\bsdet\b
+  - \bintern(?:ship)?s?\b|стаж[её]р|стажировк|trainee
+  - data\s+(?:engineer|scientist|analyst)|инженер\s+данных|\bml\b|machine\s+learning
+  - c\#|(?<!\w)\.net\b|\bjava\b|\bpython\b|\bphp\b|\bgolang\b|\bgo[- ]?(?:developer|разработ|engineer)
+  - \b1[сc]\b|\bsap\b|salesforce
+  - \bios\b|android|mobile|мобильн|flutter|react\s+native
+title_keep:
+  - front[- ]?end
+  - фронт[- ]?енд|фронтенд|фронт-энд
+  - full[- ]?stack|фулл?стек
+
+# Офис/гибрид (remote: false) допустим только в этих городах — иначе reason: office_location.
+home_cities:
+  - минск
+  - minsk

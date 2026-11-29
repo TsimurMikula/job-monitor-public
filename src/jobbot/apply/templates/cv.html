@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8">
+<title>$name</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.4; color: #1a1a1a; }
+  .page { padding: 16mm 18mm 14mm; }
+  header { display: flex; gap: 16px; align-items: center; margin-bottom: 10px; }
+  .photo { width: 30mm; height: 30mm; object-fit: cover; border-radius: 4px; flex: none; }
+  h1 { font-size: 20pt; margin: 0; font-weight: 600; }
+  .headline { font-size: 12pt; margin: 2px 0 4px; color: #333; }
+  .stack-line { font-size: 10pt; margin: 0; color: #333; }
+  .meta { font-size: 9.5pt; color: #444; }
+  .meta a { color: #2b4c7e; text-decoration: none; }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .04em; color: #2b4c7e;
+       border-bottom: 1px solid #c9d3e3; padding-bottom: 2px; margin: 12px 0 6px; break-after: avoid; }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 6px; padding-left: 16px; }
+  li { margin-bottom: 2px; }
+  .job { margin-bottom: 8px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; gap: 12px; }
+  .period { color: #555; white-space: nowrap; }
+  .stack { font-size: 9.5pt; color: #444; }
+  .about { font-style: italic; color: #333; }
+  /* compact: a CV that spills a few lines onto page 2 gets one more try on one page */
+  body.compact { font-size: 10pt; line-height: 1.32; }
+  body.compact .page { padding: 12mm 15mm 10mm; }
+  body.compact h2 { margin: 9px 0 4px; }
+  body.compact .job { margin-bottom: 6px; }
+</style>
+</head>
+<body class="$density">
+<div class="page">
+<header>
+  $photo
+  <div>
+    <h1>$name</h1>
+    <div class="headline">$headline</div>
+    $stack_line
+    <div class="meta">$location · $contacts</div>
+  </div>
+</header>
+$sections
+</div>
+</body>
+</html>

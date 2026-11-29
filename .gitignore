@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local run output
+out/
+state/
+*.log
+
+# Applications: contacts, photo and PDFs stay on your computer
+config/apply/*.local.*
+applications/
+
+# Search skill (poisk): vacancy texts may hold recruiter contacts
+search/

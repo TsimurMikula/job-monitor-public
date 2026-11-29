@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Вакансии — Хабр Карьера</title>
+    <description>Вакансии — Хабр Карьера</description>
+    <link>https://career.habr.com/vacancies/rss</link>
+    <language>ru</language>
+    <item>
+      <title>Требуется «Angular-разработчик»</title>
+      <description>Компания «Top Selection» ищет хорошего специалиста на вакансию «Angular-разработчик». Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #JavaScript.</description>
+      <author>Top Selection</author>
+      <pubDate>Fri, 23 Oct 2026 10:44:40 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000168612</link>
+      <guid>1000168612</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/008/086/9/logo/medium_471913a34c9e1fd546aecd2d816485c8.png</image>
+    </item>
+    <item>
+      <title>Требуется «Fullstack-разработчик» (Санкт-Петербург)</title>
+      <description>Компания «Selectel» ищет хорошего специалиста на вакансию «Fullstack-разработчик». Санкт-Петербург (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #Node.js, #TypeScript, #RESTfulAPI, #Angular.</description>
+      <author>Selectel</author>
+      <pubDate>Wed, 21 Oct 2026 17:08:33 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000168967</link>
+      <guid>1000168967</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/150/575/758/logo/medium_bf6b8cfdad2813d51a02ca10b5e0540d.png</image>
+    </item>
+    <item>
+      <title>Требуется «.NET разработчик (Новосибирск, офис)» (Новосибирск)</title>
+      <description>Компания «True Engineering» ищет хорошего специалиста на вакансию «.NET разработчик (Новосибирск, офис)». Новосибирск (Россия). Полный рабочий день. Требуемые навыки: #middle, #C#, #.NETCore, #Entityframework, #RabbitMQ.</description>
+      <author>True Engineering</author>
+      <pubDate>Thu, 08 Oct 2026 10:13:42 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000168983</link>
+      <guid>1000168983</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/004/383/5/logo/medium_2915f097f15628744d50f932d25727ac.jpg</image>
+    </item>
+    <item>
+      <title>Требуется «Product Manager (B2C, подписка, EdTech)»</title>
+      <description>Компания «Правое полушарие Интроверта» ищет хорошего специалиста на вакансию «Product Manager (B2C, подписка, EdTech)». Полный рабочий день. Можно удалённо. Требуемые навыки: #middle, #SQL, #Продуктоваяаналитика, #JTBD, #A/Bтестирование, #Управлениепродуктами, #Приоритизация, #Внедрениегеймификации.</description>
+      <author>Правое полушарие Интроверта</author>
+      <pubDate>Tue, 20 Oct 2026 11:46:25 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000169166</link>
+      <guid>1000169166</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/007/051/1/logo/medium_fd5df008270dfb94bacab898ee534ffa.png</image>
+    </item>
+    <item>
+      <title>Требуется «QA engineer (г. Новосибирск)» (Новосибирск)</title>
+      <description>Компания «True Engineering» ищет хорошего специалиста на вакансию «QA engineer (г. Новосибирск)». Новосибирск (Россия). Полный рабочий день. Требуемые навыки: #middle, #ApacheJMeter, #Ручноетестирование, #Тестированиемобильныхприложений, #Swagger, #Postman, #SQL.</description>
+      <author>True Engineering</author>
+      <pubDate>Thu, 08 Oct 2026 11:41:15 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000169003</link>
+      <guid>1000169003</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/004/383/5/logo/medium_2915f097f15628744d50f932d25727ac.jpg</image>
+    </item>
+    <item>
+      <title>Требуется «System Analyst (Внутренний контроль)»</title>
+      <description>Компания «RWB» ищет хорошего специалиста на вакансию «System Analyst (Внутренний контроль)». Полный рабочий день. Можно удалённо. Требуемые навыки: #Git, #GitLab.</description>
+      <author>RWB</author>
+      <pubDate>Thu, 22 Oct 2026 11:42:40 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000169430</link>
+      <guid>1000169430</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/004/679/1/logo/medium_8fd0371fb7e95437462915129cb3809f.png</image>
+    </item>
+    <item>
+      <title>Требуется «ML Разработчик» (Новосибирск)</title>
+      <description>Компания «True Engineering» ищет хорошего специалиста на вакансию «ML Разработчик». Новосибирск (Россия). Полный рабочий день. Требуемые навыки: #senior, #PyTorch, #NumPy, #Pandas, #Python, #Kubernetes, #CI/CD, #Docker, #Langgraph, #LLM, #LangChain.</description>
+      <author>True Engineering</author>
+      <pubDate>Thu, 08 Oct 2026 11:19:38 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000168375</link>
+      <guid>1000168375</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/004/383/5/logo/medium_2915f097f15628744d50f932d25727ac.jpg</image>
+    </item>
+    <item>
+      <title>Требуется «Старший администратор информационных систем (Windows/Linux) » (Новосибирск)</title>
+      <description>Компания «True Engineering» ищет хорошего специалиста на вакансию «Старший администратор информационных систем (Windows/Linux) ». Новосибирск (Россия). Полный рабочий день. Требуемые навыки: #senior, #Activedirectory, #HyperV, #MicrosoftExchangeServer, #DNS, #DHCP, #АдминистрированиеWindows, #Docker.</description>
+      <author>True Engineering</author>
+      <pubDate>Mon, 12 Oct 2026 12:36:42 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1000169125</link>
+      <guid>1000169125</guid>
+      <image>https://habrastorage.org/getpro/moikrug/uploads/company/100/004/383/5/logo/medium_2915f097f15628744d50f932d25727ac.jpg</image>
+    </item>
+  </channel>
+</rss>
