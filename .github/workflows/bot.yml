@@ -26,7 +26,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60  # a bad run is ~46 min (docs/fetch-policy.md); one cut short saves no state and repeats messages
     steps:
       - uses: actions/checkout@v4
 
@@ -43,11 +43,18 @@ jobs:
 
       - name: Is a run due?
         id: due
-        if: github.event_name == 'schedule'
-        run: PYTHONPATH=src python3 -m jobbot.due state/state.json
+        env:
+          FORCE: ${{ inputs.force }}
+          PING: ${{ inputs.ping }}
+        run: |
+          if [ "$FORCE" = "true" ] || [ "$PING" = "true" ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"  # a manual preview or ping works at any time
+          else
+            PYTHONPATH=src python3 -m jobbot.due state/state.json
+          fi
 
       - uses: actions/setup-python@v5
-        if: github.event_name != 'schedule' || steps.due.outputs.due == 'true'
+        if: steps.due.outputs.due == 'true'
         with:
           python-version: "3.12"
           cache: pip
@@ -55,7 +62,7 @@ jobs:
 
       - name: Run bot
         id: bot
-        if: github.event_name != 'schedule' || steps.due.outputs.due == 'true'
+        if: steps.due.outputs.due == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -79,7 +86,7 @@ jobs:
           git push -q origin HEAD:state
 
       - uses: actions/upload-artifact@v4
-        if: always() && (github.event_name != 'schedule' || steps.due.outputs.due == 'true')
+        if: always() && steps.due.outputs.due == 'true'
         with:
           name: run-${{ github.run_id }}
           path: out/

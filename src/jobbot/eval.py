@@ -9,6 +9,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import datetime
 from pathlib import Path
 
+from jobbot.profile import ANGULAR, FILES
 from jobbot.scoring import ScorerUnavailable
 from jobbot.vacancy import Vacancy
 
@@ -26,9 +27,12 @@ class EvalReport:
         return self.hits / self.positives if self.positives else 0.0
 
 
-def evaluate(dataset: list[dict], results: dict[str, dict]) -> EvalReport:
+def evaluate(dataset: list[dict], results: dict[str, dict], track: str | None = None) -> EvalReport:
+    """`track`: only the items of this track."""
     report = EvalReport()
     for item in dataset:
+        if track and _track(item) != track:
+            continue
         key, r = item["key"], results.get(item["key"])
         if r is None:
             report.not_scored.append(key)
@@ -45,6 +49,10 @@ def evaluate(dataset: list[dict], results: dict[str, dict]) -> EvalReport:
     return report
 
 
+def _track(item: dict) -> str:
+    return item.get("track", ANGULAR)
+
+
 def run_eval(dataset: list[dict], path: Path, scorer, limit: int, after_each=lambda: None) -> list[str]:
     """Score the next `limit` vacancies that have no result yet and add them to the results file.
     Stops early if the model is unavailable; what was scored is kept, the next run goes on from there."""
@@ -56,9 +64,10 @@ def run_eval(dataset: list[dict], path: Path, scorer, limit: int, after_each=lam
                 break
             if item["key"] in results:
                 continue
-            a = scorer.score(to_vacancy(item["vacancy"]))
+            a = scorer.score(to_vacancy(item["vacancy"]), _track(item))
             results[item["key"]] = {
                 "verdict": a.verdict, "model": a.model, "failed": a.failed, "unknown": a.unknown,
+                "dropped": a.dropped, "forced": a.forced,
                 "answers": {q: {"value": ans.value, "quote": ans.quote} for q, ans in a.answers.items()},
                 "summary": a.summary,
             }
@@ -155,11 +164,11 @@ def score(dataset_path: Path, results_path: Path, limit: int, root: Path) -> Non
 
     import requests
 
-    from jobbot.profile import load_profile
+    from jobbot.profile import load_profiles
     from jobbot.scoring import MODELS, GroqScorer
 
     meter = TokenMeter(requests.Session(), time.sleep)
-    scorer = GroqScorer(os.environ["GROQ_API_KEY"], load_profile(root / "config/profile.md"), meter, time.sleep)
+    scorer = GroqScorer(os.environ["GROQ_API_KEY"], load_profiles(root / "config"), meter, time.sleep)
     scorer.exhausted.update(MODELS[1:])  # measure the main model only; no silent fallback
     dataset = json.loads(dataset_path.read_text(encoding="utf-8"))
     # GroqScorer itself paces calls under the per-minute limit; the meter only counts tokens here.
@@ -169,14 +178,16 @@ def score(dataset_path: Path, results_path: Path, limit: int, root: Path) -> Non
 
 
 def print_report(dataset: list[dict], results: dict[str, dict]) -> None:
-    r = evaluate(dataset, results)
     by_key = {item["key"]: item for item in dataset}
-    print(f"\nRecall (fit/maybe): {r.hits}/{r.positives} = {r.recall:.0%}  (goal >= 90%)")
-    print(f"Scored {len(results)} of {len(dataset)}; not scored: {len(r.not_scored)}")
-    for key, failed in r.missed:
-        _print_case("MISSED", by_key[key], results[key], failed)
-    for key in r.false_pass:
-        _print_case("EXTRA ", by_key[key], results[key], results[key]["unknown"])
+    for track in FILES:
+        r = evaluate(dataset, results, track)
+        total = sum(_track(item) == track for item in dataset)
+        print(f"\n[{track}] Recall (fit/maybe): {r.hits}/{r.positives} = {r.recall:.0%}  (goal >= 90%)")
+        print(f"Scored {total - len(r.not_scored)} of {total}; extra: {len(r.false_pass)}")
+        for key, failed in r.missed:
+            _print_case("MISSED", by_key[key], results[key], failed)
+        for key in r.false_pass:
+            _print_case("EXTRA ", by_key[key], results[key], results[key]["unknown"])
 
 
 def _print_case(tag: str, item: dict, result: dict, questions: list[str]) -> None:

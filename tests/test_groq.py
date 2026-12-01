@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -54,8 +55,12 @@ class FakeHttp:
 PROFILE = Profile(frameworks=["Angular"], backend=["NestJS"], skills=[], learning=[], text="Профиль: Angular, Минск")
 
 
+AI_PROFILE = Profile(frameworks=["Angular", "React"], backend=["NestJS", "Python"], skills=[], learning=[],
+                     text="Профиль: вайбкодер, Минск")
+
+
 def scorer(http, sleep=lambda s: None, profile=PROFILE):
-    return GroqScorer(KEY, profile=profile, http=http, sleep=sleep)
+    return GroqScorer(KEY, profiles={"angular": profile, "ai": AI_PROFILE}, http=http, sleep=sleep)
 
 
 def test_scores_with_the_big_model_using_a_strict_schema():
@@ -127,3 +132,57 @@ def test_stack_question_follows_the_profile():
 
     system = http.requests[0]["body"]["messages"][0]["content"]
     assert "Angular, React" in system and "NestJS, Go" in system
+
+
+# --- two tracks: each vacancy is judged by the profile of its track ---
+
+def reply(**answers):
+    data = json.loads(GOOD)
+    data.update(answers)
+    return FakeResponse(content=json.dumps(data, ensure_ascii=False))
+
+
+def test_ai_track_is_judged_by_its_own_profile_and_questions():
+    http = FakeHttp({BIG: [FakeResponse()]})
+
+    scorer(http).score(VACANCY, "ai")
+
+    system = http.requests[0]["body"]["messages"][0]["content"]
+    assert "Профиль: вайбкодер, Минск" in system and "Профиль: Angular, Минск" not in system
+    assert "Angular, React, NestJS, Python" in system and "Claude Code" in system
+
+
+def test_ai_track_leaves_required_python_to_the_owner_but_not_python_as_a_choice():
+    http = FakeHttp({BIG: [FakeResponse(), FakeResponse()]})
+    s = scorer(http)
+
+    s.score(VACANCY, "ai")
+    s.score(VACANCY, "angular")
+
+    ai, angular = (r["body"]["messages"][0]["content"] for r in http.requests)
+    assert "обязателен Python (уверенный или с коммерческим опытом)" in ai
+    assert "Python как плюс или на выбор («Python либо TypeScript») — не исключение" in ai
+    assert "«Уверенный Python», свои проекты" not in ai  # «уверенный» used to be a «yes»
+    assert "обязателен Python" not in angular
+
+
+def test_ai_track_answers_are_checked_by_its_own_reasons():
+    vacancy = replace(VACANCY, text=VACANCY.text + " Бэкенд на Python")
+    no = reply(stack={"answer": "no", "quote": "Бэкенд на Python"})
+
+    assert scorer(FakeHttp({BIG: [no]})).score(vacancy, "ai").verdict == "maybe"
+    assert scorer(FakeHttp({BIG: [no]})).score(vacancy, "angular").verdict == "no"
+
+
+def test_tracks_share_the_rate_limit_and_the_spent_daily_limit():
+    slept = []
+    http = FakeHttp({BIG: [FakeResponse(), FakeResponse(status=429, headers={"retry-after": "3600"})],
+                     SMALL: [FakeResponse(), FakeResponse()]})
+    s = scorer(http, sleep=slept.append)
+
+    s.score(VACANCY, "angular")
+    s.score(VACANCY, "ai")
+    s.score(VACANCY, "angular")
+
+    assert [r["body"]["model"] for r in http.requests] == [BIG, BIG, SMALL, SMALL]
+    assert slept and all(pause > 0 for pause in slept)

@@ -3,14 +3,18 @@
 Свежесть берётся из `python -m jobbot.search since` (`hours`, `days`, `linkedin_f_TPR`).
 `period` для hh и getmatch — ближайшее значение не меньше `days`: 1, 3 или 7.
 Порядок площадок: Хабр → rabota.by → hh.ru → getmatch → LinkedIn (самая строгая — последней).
+У каждого запроса — трек карточек, которые он находит: **[A]** Angular, **[AI]** AI-трек, **[оба]**.
+Кириллицу, кавычки и пробелы (`+`) в адресе Chrome кодирует сам — адрес можно открывать как написан.
 
 Карточка для `check`/`remember`: `{"url", "company", "title", "site", "date", "place"}` — ссылка без
 хвоста трекинга (`?…` у hh, LinkedIn, Хабра можно отрезать: id стоит в пути).
 
 ## Хабр Карьера (без входа)
 Фронтенда и фулстека на Хабре мало (26.10 — 24 вакансии всего), поэтому один список без фильтров уровня:
-- `https://career.habr.com/vacancies?s[]=3&s[]=4&type=all&sort=date` — фронтенд (`s[]=3`) + фулстек (`s[]=4`), новые сверху.
-- `https://career.habr.com/vacancies?q=Angular&type=all&sort=date` — Angular в любой специализации.
+- [оба] `https://career.habr.com/vacancies?s[]=3&s[]=4&type=all&sort=date` — фронтенд (`s[]=3`) + фулстек (`s[]=4`), новые сверху.
+- [A] `https://career.habr.com/vacancies?q=Angular&type=all&sort=date` — Angular в любой специализации.
+- [AI] `https://career.habr.com/vacancies?q=%22Claude+Code%22+OR+вайбкодер+OR+вайбкодинг+OR+LLM&type=all&sort=date`
+  — `q=` ищет по всему тексту и шумит (28.11 за месяц — единицы AI-ролей); хватает первой страницы.
 
 Фильтр уровня `qid[]` с двумя значениями отдаёт ошибку 500 — не ставить; уровень видно в карточке.
 25 карточек на странице, следующая — `&page=2`; листать, пока дата карточки не старше `since`.
@@ -25,10 +29,20 @@
 
 ## rabota.by (Беларусь, без входа или со входом)
 Одна база с hh.ru: ссылка `rabota.by/vacancy/<id>` = `hh.ru/vacancy/<id>`.
-- По названию: `https://rabota.by/search/vacancy?text=NAME%3A%28Angular+OR+Frontend+OR+Front-end+OR+%D0%A4%D1%80%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D0%B4+OR+NestJS+OR+Fullstack+OR+Full-stack+OR+%D0%A4%D1%83%D0%BB%D1%81%D1%82%D0%B5%D0%BA+OR+TypeScript%29&area=16&order_by=publication_time&search_period=<period>`
+- [A] По названию: `https://rabota.by/search/vacancy?text=NAME%3A%28Angular+OR+Frontend+OR+Front-end+OR+%D0%A4%D1%80%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D0%B4+OR+NestJS+OR+Fullstack+OR+Full-stack+OR+%D0%A4%D1%83%D0%BB%D1%81%D1%82%D0%B5%D0%BA+OR+TypeScript%29&area=16&order_by=publication_time&search_period=<period>`
   (`NAME:(Angular OR Frontend OR Front-end OR Фронтенд OR NestJS OR Fullstack OR Full-stack OR Фулстек OR TypeScript)`).
-- По тексту: `https://rabota.by/search/vacancy?text=Angular&area=16&order_by=publication_time&search_period=<period>`
+- [A] По тексту: `https://rabota.by/search/vacancy?text=Angular&area=16&order_by=publication_time&search_period=<period>`
   (ловит «Frontend Developer» с Angular в описании; много чужих — .NET/Java с Angular в стеке).
+- [AI] По названию: `https://rabota.by/search/vacancy?text=<AI_NAME>&area=16&order_by=publication_time&search_period=<period>`,
+  `<AI_NAME>` — ниже (28.11: 37 за 30 дней по всей РБ; 29.11 за неделю — 41, из них 30 «торговый агент»: hh ищет
+  «AI agent» как «агент» — отсев по названию). `professional_role=96` здесь не ставить: теряет Product Builder.
+- [AI] По тексту: `https://rabota.by/search/vacancy?text=<AI_TEXT>&area=16&professional_role=96&order_by=publication_time&search_period=<period>`
+  (`professional_role=96` — «Программист, разработчик»; половина — чужой стек с Cursor «плюсом», отсев по названию).
+
+Запросы AI-трека (новое частое название — дописать сюда):
+- `<AI_NAME>` = `NAME:(вайбкодер OR вайбкодинг OR "вайб-кодер" OR вейбкодер OR "vibe coder" OR "vibe coding" OR "product builder" OR "product engineer" OR "AI-разработчик" OR "AI разработчик" OR "ИИ-разработчик" OR "AI developer" OR "AI-программист" OR "AI engineer" OR "AI-инженер" OR "ИИ-инженер" OR LLM OR "AI automation" OR "AI-автоматизации" OR "AI-автоматизатор" OR "AI-интегратор" OR "ИИ-агентов" OR "AI-агентов" OR "AI agents" OR "AI agent" OR agentic OR "AI-first" OR "AI-native" OR "AI fullstack" OR "Claude Code")`
+- `<AI_TEXT>` = `"Claude Code" OR Cursor OR вайбкодинг OR "vibe coding" OR "AI-assisted" OR Codex OR Windsurf`
+  (на hh.ru — `"Claude Code" OR вайбкодинг OR "vibe coding" OR вайбкодер`: Cursor и Codex там тонут в чужом стеке).
 
 `area=16` — вся Беларусь, `area=1002` — только Минск, `work_format=REMOTE` — только удалёнка.
 20 карточек на странице, следующая — `&page=1`. **Ловушка:** при пустой выдаче заголовок «По запросу … ничего
@@ -47,10 +61,13 @@
 Вход на rabota.by/hh.ru для поиска не нужен.
 
 ## hh.ru (удалёнка в компаниях РФ)
-- `https://hh.ru/search/vacancy?text=Angular&work_format=REMOTE&order_by=publication_time&search_period=<period>`
-- `https://hh.ru/search/vacancy?text=NestJS&work_format=REMOTE&order_by=publication_time&search_period=<period>`
-- `https://hh.ru/search/vacancy?text=NAME%3A%28%28AI+OR+LLM+OR+%D0%98%D0%98%29+AND+%28Frontend+OR+Fullstack+OR+%D0%A4%D1%80%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D0%B4+OR+%D0%A4%D1%83%D0%BB%D1%81%D1%82%D0%B5%D0%BA%29%29&work_format=REMOTE&order_by=publication_time&search_period=<period>`
-  (`NAME:((AI OR LLM OR ИИ) AND (Frontend OR Fullstack OR Фронтенд OR Фулстек))`).
+- [A] `https://hh.ru/search/vacancy?text=Angular&work_format=REMOTE&order_by=publication_time&search_period=<period>`
+- [A] `https://hh.ru/search/vacancy?text=NestJS&work_format=REMOTE&order_by=publication_time&search_period=<period>`
+- [AI] `https://hh.ru/search/vacancy?text=<AI_NAME>&work_format=REMOTE&professional_role=96&items_on_page=100&order_by=publication_time&search_period=<period>`
+  (28.11: 113 за 30 дней — самый большой источник AI-трека; ≈ 25 за неделю).
+- [AI] `https://hh.ru/search/vacancy?text=<AI_TEXT>&work_format=REMOTE&professional_role=96&items_on_page=100&order_by=publication_time&search_period=<period>`
+  с hh-вариантом `<AI_TEXT>`. `items_on_page=100`: карточки догружаются прокруткой окна (по ~1000 px, до конца).
+  `<AI_NAME>` и `<AI_TEXT>` — в разделе rabota.by. Прежний `NAME:((AI OR LLM OR ИИ) AND (Frontend OR …))` входит в `<AI_NAME>`.
 
 Без `area` — все регионы (26.10: Angular, удалёнка, 7 дней — 21 вакансия, из них 2 ✅ и 2 🤔 — самая
 полезная площадка пробного запуска). Та же ловушка с «ничего не найдено».
@@ -59,7 +76,8 @@
 
 ## getmatch.ru (без входа)
 Текстового поиска нет, только фильтры:
-- `https://getmatch.ru/vacancies?p=1&sa=any&pa=<period>d&sp=js_frontend&sp=fullstack&se=middle&se=senior`
+- [оба] `https://getmatch.ru/vacancies?p=1&sa=any&pa=<period>d&sp=js_frontend&sp=fullstack&se=middle&se=senior`
+  (AI-трек отдельного фильтра не имеет: AI-роль видно по названию или тексту).
 
 `sp=js_frontend` — «JavaScript / TypeScript», `sp=fullstack`, `se=` — уровни, `pa=1d|3d|7d` — период,
 `l=remote` — только удалёнка (не ставить: офис в Минске тоже подходит, а отсев по месту — по карточке).
@@ -68,13 +86,17 @@
 
 ## LinkedIn (со входом пользователя)
 `https://www.linkedin.com/jobs/search/?keywords=<запрос>&geoId=<гео>&f_TPR=<linkedin_f_TPR>&sortBy=DD[&f_WT=2]`
-| Запрос (`keywords`) | `geoId` | `f_WT` |
-|---|---|---|
-| `Angular` | `101705918` (Беларусь) | — (офис/гибрид в Минске тоже) |
-| `Angular` | `91000000` (Евросоюз) | `2` (удалёнка) |
-| `NestJS` | `91000000` | `2` |
-| `Frontend` | `101705918` | — |
-| `(AI OR LLM) AND (frontend OR fullstack)` | `91000000` | `2` |
+| Трек | Запрос (`keywords`) | `geoId` | `f_WT` |
+|---|---|---|---|
+| A | `Angular` | `101705918` (Беларусь) | — (офис/гибрид в Минске тоже) |
+| A | `Angular` | `91000000` (Евросоюз) | `2` (удалёнка) |
+| A | `NestJS` | `91000000` | `2` |
+| оба | `Frontend` | `101705918` | — |
+| AI | `(AI OR LLM) AND (frontend OR fullstack)` | `91000000` | `2` |
+| AI | `AI OR LLM OR "Claude Code" OR "vibe coding"` | `101705918` | — |
+
+Для AI-трека LinkedIn почти пуст (28.11 за месяц: Беларусь — 3 мимо, ЕС — только «жить в стране»): эти два
+поиска — первая страница, без второй.
 
 `f_TPR=r86400` — сутки, `r604800` — неделя (не больше). `sortBy=DD` — новые сверху. `f_WT=2` — удалёнка
 (`1` офис, `3` гибрид). LinkedIn перенаправляет на `/jobs/search-results/…` и сам подставляет фильтры

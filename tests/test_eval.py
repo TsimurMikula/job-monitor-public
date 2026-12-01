@@ -1,9 +1,14 @@
 """Eval of the LLM scorer: recall over vacancies that should reach the user."""
 
 import json
+from pathlib import Path
 
-from jobbot.eval import evaluate, run_eval
+from jobbot.eval import evaluate, run_eval, to_vacancy
+from jobbot.prefilter import prefilter
 from jobbot.scoring import Answer, Assessment, ScorerUnavailable
+from test_run import RULES
+
+ROOT = Path(__file__).parents[1]
 
 
 def item(key, expected):
@@ -46,13 +51,14 @@ def vacancy_item(key, expected="pass"):
 
 class FakeScorer:
     def __init__(self, down_after=None):
-        self.scored = []
+        self.scored, self.tracks = [], []
         self.down_after = down_after
 
-    def score(self, v):
+    def score(self, v, track="angular"):
         if self.down_after is not None and len(self.scored) >= self.down_after:
             raise ScorerUnavailable("120b: HTTP 429, retry after 3600s")
         self.scored.append(v.key)
+        self.tracks.append(track)
         return Assessment("fit", {"stack": Answer("yes", "Angular")}, "ok", "openai/gpt-oss-120b")
 
 
@@ -77,3 +83,47 @@ def test_unavailable_model_stops_the_run_and_keeps_what_was_scored(tmp_path):
     run_eval(dataset, path, FakeScorer(down_after=1), limit=8)
 
     assert list(json.loads(path.read_text(encoding="utf-8"))) == ["habr:1"]
+
+
+# --- two tracks ---
+
+def test_each_item_is_scored_by_the_profile_of_its_track(tmp_path):
+    dataset = [vacancy_item("habr:1"), {**vacancy_item("habr:2"), "track": "ai"}]
+    scorer = FakeScorer()
+
+    run_eval(dataset, tmp_path / "results.json", scorer, limit=8)
+
+    assert scorer.tracks == ["angular", "ai"]
+
+
+def test_report_can_be_narrowed_to_one_track():
+    dataset = [item("a", "pass"), {**item("b", "pass"), "track": "ai"}, {**item("c", "no"), "track": "ai"}]
+    results = {"a": result("no", ["stack"]), "b": result("maybe"), "c": result("no", ["location"])}
+
+    angular, ai = evaluate(dataset, results, "angular"), evaluate(dataset, results, "ai")
+
+    assert (angular.hits, angular.positives) == (0, 1) and (ai.hits, ai.positives) == (1, 1)
+    assert ai.false_pass == []
+
+
+def test_prefilter_lets_every_suitable_vacancy_of_the_dataset_reach_its_track():
+    dataset = json.loads((ROOT / "eval/dataset.json").read_text(encoding="utf-8"))
+
+    lost = [i["key"] for i in dataset if i["expected"] == "pass"
+            and i.get("track", "angular") not in prefilter(to_vacancy(i["vacancy"]), RULES).tracks]
+
+    assert len([i for i in dataset if i.get("track") == "ai"]) >= 10
+    assert lost == []
+
+
+def test_results_keep_the_rejections_the_code_did_not_accept(tmp_path):
+    class Dropping(FakeScorer):
+        def score(self, v, track="angular"):
+            a = super().score(v, track)
+            a.dropped = {"location": "переезд на Кипр"}
+            return a
+
+    run_eval([vacancy_item("habr:1")], tmp_path / "results.json", Dropping(), limit=1)
+
+    results = json.loads((tmp_path / "results.json").read_text(encoding="utf-8"))
+    assert results["habr:1"]["dropped"] == {"location": "переезд на Кипр"}

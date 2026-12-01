@@ -16,7 +16,7 @@ import yaml
 from jobbot.applications import applied_index, load_applications, send_reminders
 from jobbot.http import PoliteSession
 from jobbot.prefilter import load_rules
-from jobbot.profile import load_profile
+from jobbot.profile import ANGULAR, load_profiles
 from jobbot.run import SourceStats, run_once
 from jobbot.schedule import MINSK, is_due, next_run_at
 from jobbot.scoring import GroqScorer
@@ -58,12 +58,12 @@ def build_sources(config: dict, state) -> list:
     return sources
 
 
-def build_scorer(profile) -> GroqScorer | None:
+def build_scorer(profiles) -> GroqScorer | None:
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         print("GROQ_API_KEY is not set: vacancies are sent without LLM score")
         return None
-    return GroqScorer(key, profile, http=requests.Session(), sleep=time.sleep)
+    return GroqScorer(key, profiles, http=requests.Session(), sleep=time.sleep)
 
 
 def load_channels(path: Path) -> list[dict]:
@@ -75,7 +75,7 @@ def main() -> None:
     parser.add_argument("--state", type=Path, default=Path("state/state.json"))
     parser.add_argument("--out", type=Path, default=Path("out"))
     parser.add_argument("--dry-run", action="store_true", help="print messages, do not save state")
-    parser.add_argument("--force", action="store_true", help="ignore schedule and start jitter")
+    parser.add_argument("--force", action="store_true", help="ignore schedule (also at night) and start jitter")
     parser.add_argument("--ping", action="store_true", help="send one test message and exit")
     args = parser.parse_args()
 
@@ -89,7 +89,7 @@ def main() -> None:
     now = datetime.now(MINSK)
     state = load_state(args.state)
     if not args.force and not is_due(now, state.next_run):
-        print(f"Not due yet: next run at {state.next_run}")
+        print(f"Not due now: next run at {state.next_run}, and only 08:30-23:00 Minsk")
         return
 
     token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
@@ -110,12 +110,15 @@ def main() -> None:
         sender = TelegramSender(token, chat_id)
     if not args.force:
         time.sleep(random.uniform(0, START_JITTER_SECONDS))
+        if not is_due(datetime.now(MINSK), state.next_run):  # the pause went past 23:00: wait for the morning
+            print("Not due any more after the start pause")
+            return
 
-    profile = load_profile(ROOT / "config" / "profile.md")
-    rules = load_rules(ROOT / "config" / "filters.yaml", profile)
+    profiles = load_profiles(ROOT / "config")
+    rules = load_rules(ROOT / "config" / "filters.yaml", profiles[ANGULAR])
     applications = load_applications(ROOT / "config" / "applications.yaml")
     report = run_once(build_sources(config, state), state, sender, rules, datetime.now(MINSK),
-                      scorer=build_scorer(profile), applied=applied_index(applications), digest_now=dry_run)
+                      scorer=build_scorer(profiles), applied=applied_index(applications), digest_now=dry_run)
     send_reminders(applications, state, sender, datetime.now(MINSK), report)
     state.next_run = next_run_at(datetime.now(MINSK), random)
 
@@ -132,8 +135,8 @@ def main() -> None:
         encoding="utf-8",
     )
     llm_rejected = [(key, why) for key, why in report.rejected if why.startswith("llm:")]
-    for key, verdict, model in report.scored:
-        print(f"LLM {verdict:5} {model.split('/')[-1]:13} {key}")
+    for key, track, verdict, model in report.scored:
+        print(f"LLM {track:7} {verdict:5} {model.split('/')[-1]:13} {key}")
     for key, why in llm_rejected:
         print(f"LLM rejected {key}: {why}")
     for key, why in report.fallbacks:

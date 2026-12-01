@@ -10,11 +10,10 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from jobbot.apply.master import Master
-from jobbot.apply.render import pdf_pages
+from jobbot.apply.master import Master, Variant
+from jobbot.apply.render import MAX_PAGES, pdf_pages
 
 LANGS = ("ru", "en")
-MAX_PAGES = 2
 LETTER_LIMITS = {"telegram": 500, "email": 1200}
 ALLOWED_PLACEHOLDERS = {"phone", "email"}  # filled in by hand when sending
 SECTION = re.compile(r"^## (\w+) · (RU|EN)\s*$", re.M)
@@ -28,14 +27,17 @@ class Issue:
 
 
 def check_application(folder: Path, master: Master, vocab: list[str], stamps: dict, contacts: dict,
-                      today: date) -> list[Issue]:
+                      today: date, sent: bool = False) -> list[Issue]:
+    """`sent`: the folder records what the company already got, so facts added to the master later may be
+    missing; everything the CV does say is still checked."""
     issues: list[Issue] = []
     for lang in LANGS:
         path = folder / f"cv-{lang}.json"
         if not path.exists():
             issues.append(Issue("error", f"нет {path.name}"))
             continue
-        issues += _check_cv(path.name, json.loads(path.read_text(encoding="utf-8")), master, vocab, stamps, today)
+        cv = json.loads(path.read_text(encoding="utf-8"))
+        issues += _check_cv(path.name, cv, master, vocab, stamps, today, sent)
     letters = folder / "letters.md"
     if letters.exists():
         issues += _check_letters(letters.read_text(encoding="utf-8"), stamps)
@@ -50,12 +52,13 @@ def check_application(folder: Path, master: Master, vocab: list[str], stamps: di
 
 # --- CV ---
 
-def _check_cv(name: str, cv: dict, master: Master, vocab: list[str], stamps: dict, today: date) -> list[Issue]:
+def _check_cv(name: str, cv: dict, master: Master, vocab: list[str], stamps: dict, today: date,
+              sent: bool) -> list[Issue]:
     issues = []
     lang = cv.get("lang")
     if lang not in LANGS:
         return [Issue("error", f"{name}: lang должен быть ru или en")]
-    skill_names, known = master.skill_names(), master.known_terms()
+    skill_names = master.skill_names()
     learning = {t.lower() for t in master.learning}
     strip = sorted(skill_names | learning, key=len, reverse=True)  # "Angular 17" is not a claim about 17
 
@@ -68,15 +71,17 @@ def _check_cv(name: str, cv: dict, master: Master, vocab: list[str], stamps: dic
         variant = master.variant(cv.get("variant"))
     except KeyError:
         return [*issues, Issue("error", f"{name}: варианта {cv.get('variant')} нет в мастере (variants)")]
+    known, required = master.known_terms(variant), master.required_facts(variant)
 
     # Every fact of the variant goes into the CV; the vacancy only decides their order.
-    used = {b.get("fact") for block in cv.get("projects", []) for b in block.get("bullets", [])}
-    for fact_id in master.required_facts(variant):
-        if fact_id not in used:
+    used = {fact_id for block in cv.get("projects", []) for b in block.get("bullets", []) for fact_id in _fact_ids(b)}
+    for fact_id in required:
+        if fact_id not in used and not sent:
             issues.append(Issue("error", f"{name}: пропущен факт {fact_id} — в резюме идут все факты мастера"))
 
     years = master.experience_years(today)
-    all_fact_numbers = set().union(*(_numbers(f["ru"] + " " + f["en"], strip) for f in master.facts.values()))
+    facts = [master.facts[fact_id] for fact_id in required]
+    all_fact_numbers = set().union(*(_numbers(f["ru"] + " " + f["en"], strip) for f in facts))
     allowed_summary = all_fact_numbers | {_num(math.floor(years)), _num(math.floor(years * 2) / 2)}
     for field in ("headline", "summary"):
         text = cv.get(field, "")
@@ -89,29 +94,46 @@ def _check_cv(name: str, cv: dict, master: Master, vocab: list[str], stamps: dic
 
     for block in cv.get("projects", []):
         project_id = block.get("project")
-        if not master.project(project_id):
+        if not (project := master.project(project_id)):
             issues.append(Issue("error", f"{name}: проекта {project_id} нет в мастере"))
             continue
         section = "own_projects" if master.is_own(project_id) else "experience"
         if section not in variant.sections:
             issues.append(Issue("error", f"{name}: проект {project_id} — раздела {section} нет в этом варианте"))
             continue
+        if not variant.shows(project):
+            issues.append(Issue("error", f"{name}: проект {project_id} — только для вариантов {project['only']}"))
+            continue
         for bullet in block.get("bullets", []):
-            fact_id, text = bullet.get("fact"), bullet.get("text", "")
-            fact = master.facts.get(fact_id)
-            if not fact or fact["project"] != project_id:
-                issues.append(Issue("error", f"{name}: факта {fact_id} нет в проекте {project_id}"))
+            fact_ids, text = _fact_ids(bullet), bullet.get("text", "")
+            if bad := _unusable_facts(fact_ids, master, variant, project_id):
+                issues += [Issue("error", f"{name}: {message}") for message in bad]
                 continue
-            if not variant.shows(fact):
-                issues.append(Issue("error", f"{name}: факт {fact_id} — только для вариантов {fact['only']}"))
-                continue
-            source = fact["ru"] + " " + fact["en"]
+            where = " + ".join(fact_ids)
+            source = " ".join(master.facts[f]["ru"] + " " + master.facts[f]["en"] for f in fact_ids)
             if extra := _numbers(text, strip) - _numbers(source, strip):
-                issues.append(Issue("error", f"{name}: пункт {fact_id}: чисел {sorted(extra)} нет в факте"))
+                issues.append(Issue("error", f"{name}: пункт {where}: чисел {sorted(extra)} нет в факте"))
             in_fact = {t.lower() for t in _terms(source, vocab)}
             if unknown := {t for t in _terms(text, vocab) if t.lower() not in known | in_fact}:
-                issues.append(Issue("error", f"{name}: пункт {fact_id}: {sorted(unknown)} нет ни в факте, ни в мастере"))
+                issues.append(Issue("error", f"{name}: пункт {where}: {sorted(unknown)} нет ни в факте, ни в мастере"))
     return issues
+
+
+def _fact_ids(bullet: dict) -> list[str]:
+    """A bullet tells one fact ("p1.f1") or joins several related ones (["p1.f3", "p1.f5"])."""
+    fact = bullet.get("fact")
+    return fact if isinstance(fact, list) and fact else [fact]
+
+
+def _unusable_facts(fact_ids: list[str], master: Master, variant: Variant, project_id: str) -> list[str]:
+    bad = []
+    for fact_id in fact_ids:
+        fact = master.facts.get(fact_id)
+        if not fact or fact["project"] != project_id:
+            bad.append(f"факта {fact_id} нет в проекте {project_id}")
+        elif not variant.shows(fact):
+            bad.append(f"факт {fact_id} — только для вариантов {fact['only']}")
+    return bad
 
 
 def _numbers(text: str, strip: list[str]) -> set[str]:

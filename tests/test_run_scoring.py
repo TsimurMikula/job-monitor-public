@@ -18,18 +18,20 @@ def assessment(verdict, failed=()):
 
 
 class FakeScorer:
-    """Verdict by vacancy title; `down=True` makes every call fail like Groq being unavailable."""
+    """Verdict by (title, track) or by title; `down=True` makes every call fail like Groq being unavailable."""
 
     def __init__(self, verdicts=None, down=False):
         self.verdicts = verdicts or {}
         self.down = down
-        self.scored = []
+        self.scored, self.tracks = [], []
 
-    def score(self, v):
+    def score(self, v, track="angular"):
         if self.down:
             raise ScorerUnavailable("120b: HTTP 503; 20b: HTTP 503")
         self.scored.append(v.source_id)
-        return self.verdicts.get(v.title, assessment("fit"))
+        self.tracks.append(track)
+        found = self.verdicts.get((v.title, track)) or self.verdicts.get(v.title) or assessment("fit")
+        return replace(found)
 
 
 def test_scored_vacancy_is_sent_with_verdict_and_rejected_one_is_not():
@@ -43,7 +45,8 @@ def test_scored_vacancy_is_sent_with_verdict_and_rejected_one_is_not():
     assert len(messages) == 1 and "https://example.com/1" in messages[0] and "✅ Подходит" in messages[0]
     assert ("habr:2", "llm: spoken_english") in report.rejected
     assert state.is_seen("habr:2")
-    assert report.scored == [("habr:1", "fit", "openai/gpt-oss-120b"), ("habr:2", "no", "openai/gpt-oss-120b")]
+    assert report.scored == [("habr:1", "angular", "fit", "openai/gpt-oss-120b"),
+                             ("habr:2", "angular", "no", "openai/gpt-oss-120b")]
 
 
 def test_over_budget_vacancies_wait_and_go_first_next_run():
@@ -215,3 +218,143 @@ def test_queue_is_refiltered_with_current_rules():
     report = run_once([FakeSource("habr", [])], state, sender, RULES, NOW, scorer=FakeScorer())
 
     assert ("habr:1", "title") in report.rejected and report.sent == ["habr:2"]
+
+
+# --- two tracks: Angular and AI ---
+
+BOTH = "AI Fullstack-разработчик (Angular)"
+
+
+def run_one(title, verdicts=None, digest_now=False):
+    state, sender, scorer = bootstrapped_state("habr"), FakeSender(), FakeScorer(verdicts)
+    report = run_once([FakeSource("habr", [vacancy("1", title=title)])], state, sender, RULES, NOW,
+                      scorer=scorer, digest_now=digest_now)
+    return report, scorer, vacancy_messages(sender)
+
+
+def test_ai_vacancy_is_judged_by_the_ai_profile_only_and_marked():
+    report, scorer, messages = run_one("Вайбкодер")
+
+    assert scorer.tracks == ["ai"]
+    assert report.sent == ["habr:1"] and "Трек: AI" in messages[0] and "Angular" not in messages[0]
+
+
+def test_main_track_vacancy_is_judged_once_and_marked():
+    _, scorer, messages = run_one("Angular-разработчик")
+
+    assert scorer.tracks == ["angular"] and "Трек: Angular\n" in messages[0]
+
+
+def test_unclear_vacancy_is_judged_by_both_profiles_and_the_better_verdict_wins():
+    better = replace(assessment("fit"), summary="Пишем код с Claude Code")
+    report, scorer, messages = run_one(BOTH, {(BOTH, "angular"): assessment("maybe"), (BOTH, "ai"): better})
+
+    assert scorer.tracks == ["angular", "ai"]
+    assert "✅ Подходит — Пишем код с Claude Code" in messages[0]
+    assert "Трек: AI ✅, Angular 🤔" in messages[0]
+    assert report.scored == [("habr:1", "angular", "maybe", "openai/gpt-oss-120b"),
+                             ("habr:1", "ai", "fit", "openai/gpt-oss-120b")]
+
+
+def test_track_that_rejected_the_vacancy_is_not_named():
+    _, _, messages = run_one(BOTH, {(BOTH, "ai"): assessment("no", failed=["stack"])})
+
+    assert "Трек: Angular\n" in messages[0]
+
+
+def test_vacancy_is_rejected_only_if_every_track_rejects_it_and_the_report_says_why():
+    report, _, messages = run_one(BOTH, {(BOTH, "angular"): assessment("no", failed=["stack", "level"]),
+                                         (BOTH, "ai"): assessment("no", failed=["spoken_english"])})
+
+    assert messages == []
+    assert report.rejected == [("habr:1", "llm: stack,level; ai: spoken_english")]
+
+
+def test_maybe_digest_names_the_track():
+    _, _, messages = run_one("Вайбкодер", {"Вайбкодер": assessment("maybe")}, digest_now=True)
+
+    assert messages[0].startswith("🤔") and "трек AI" in messages[0]
+
+
+def test_each_track_counts_towards_the_budget():
+    state, sender, scorer = bootstrapped_state("habr"), FakeSender(), FakeScorer()
+    source = FakeSource("habr", [vacancy("1", title=BOTH), vacancy("2")])
+
+    run_once([source], state, sender, RULES, NOW, scorer=scorer, budget=2)
+
+    assert scorer.scored == ["1", "1"] and [p.vacancy.key for p in state.pending] == ["habr:2"]
+
+
+def test_vacancy_of_both_tracks_waits_for_a_run_with_room_for_both_calls():
+    state, sender, scorer = bootstrapped_state("habr"), FakeSender(), FakeScorer()
+    source = FakeSource("habr", [vacancy("1"), vacancy("2", title=BOTH)], [])
+
+    run_once([source], state, sender, RULES, NOW, scorer=scorer, budget=2)
+    assert scorer.tracks == ["angular"]
+
+    run_once([source], state, sender, RULES, NOW + timedelta(hours=4), scorer=scorer, budget=2)
+    assert scorer.tracks == ["angular", "angular", "ai"] and state.pending == []
+
+
+def test_unscored_digest_names_the_track():
+    state, sender = bootstrapped_state("habr"), FakeSender()
+    source = FakeSource("habr", [vacancy("1", title="Вайбкодер")], [], [])
+
+    for i in range(3):
+        run_once([source], state, sender, RULES, NOW + timedelta(hours=4 * i), scorer=FakeScorer(down=True))
+
+    assert "трек AI" in vacancy_messages(sender)[0]
+
+
+class SecondCallFails(FakeScorer):
+    def score(self, v, track="angular"):
+        if track == "ai":
+            raise ScorerUnavailable("120b: HTTP 503")
+        return super().score(v, track)
+
+
+def test_main_track_result_is_not_lost_when_the_second_call_fails():
+    state, sender = bootstrapped_state("habr"), FakeSender()
+
+    run_once([FakeSource("habr", [vacancy("1", title=BOTH)])], state, sender, RULES, NOW, scorer=SecondCallFails())
+
+    assert "Трек: Angular" in vacancy_messages(sender)[0] and state.pending == []
+
+
+def test_vacancy_the_main_track_rejected_waits_for_the_ai_track():
+    state, sender = bootstrapped_state("habr"), FakeSender()
+    scorer = SecondCallFails({BOTH: assessment("no", failed=["stack"])})
+
+    report = run_once([FakeSource("habr", [vacancy("1", title=BOTH)])], state, sender, RULES, NOW, scorer=scorer)
+
+    assert [p.vacancy.key for p in state.pending] == ["habr:1"] and report.rejected == []
+    assert any("503" in e for e in report.errors)
+
+
+def test_claude_code_in_the_full_text_adds_the_ai_track():
+    class WithClaude(DetailedSource):
+        def details(self, v):
+            return replace(v, text="Пишем код в Claude Code")
+
+    state, sender, scorer = bootstrapped_state("habr"), FakeSender(), FakeScorer()
+    run_once([WithClaude("habr", [vacancy("1", title="Fullstack-разработчик")])], state, sender, RULES, NOW,
+             scorer=scorer)
+
+    assert scorer.tracks == ["angular", "ai"]
+
+
+def test_queue_gets_its_tracks_from_the_current_rules():
+    state, scorer = bootstrapped_state("habr"), FakeScorer()
+    state.pending = [Pending(vacancy("1", title="Вайбкодер"), NOW)]  # as loaded from state.json
+
+    run_once([FakeSource("habr", [])], state, FakeSender(), RULES, NOW, scorer=scorer)
+
+    assert scorer.tracks == ["ai"]
+
+
+def test_without_a_scorer_the_message_still_names_the_track():
+    state, sender = bootstrapped_state("habr"), FakeSender()
+
+    run_once([FakeSource("habr", [vacancy("1", title="Вайбкодер")])], state, sender, RULES, NOW)
+
+    assert "Трек: AI" in vacancy_messages(sender)[0]

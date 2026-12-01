@@ -3,8 +3,8 @@ Every fact is stored in Russian and English, so the two versions never drift apa
 
 One master feeds several CV variants. The default variant is the top-level `file_stem`, `headline` and
 `header_stack`; `variants` add others (e.g. `ai`) with their own header, section order and skill groups.
-A skill group or a fact marked `only: [ai]` shows up only in those variants; `own_projects` (personal
-projects) appear only in variants whose `sections` list them and never count as work experience."""
+A skill group, a project or a fact marked `only: [ai]` shows up only in those variants (`null` is the default
+one); `own_projects` (personal projects) never count as work experience."""
 
 from dataclasses import dataclass, field
 from datetime import date
@@ -12,8 +12,9 @@ from pathlib import Path
 
 import yaml
 
-DEFAULT_SECTIONS = ["summary", "skills", "experience", "previous", "education", "languages"]
-SECTIONS = {*DEFAULT_SECTIONS, "own_projects"}
+DEFAULT_SECTIONS = ["summary", "skills", "experience", "workflow", "own_projects", "previous", "education",
+                    "languages"]
+SECTIONS = set(DEFAULT_SECTIONS)
 
 
 @dataclass
@@ -26,7 +27,7 @@ class Variant:
     skill_groups: list[dict]  # in CV order
 
     def shows(self, item: dict) -> bool:
-        """A group or fact without `only` is in every variant; with it, only in the listed ones."""
+        """A group, project or fact without `only` is in every variant; with it, only in the listed ones."""
         return "only" not in item or self.name in item["only"]
 
 
@@ -45,6 +46,7 @@ class Master:
     previous: list[dict[str, str]]  # work outside development: one line each, not counted as experience
     facts: dict[str, dict]  # fact id -> {"ru", "en", "project", "only"?}
     header_stack: list[str] = field(default_factory=list)
+    workflow: list[dict[str, str]] = field(default_factory=list)  # how the owner works with AI agents: one line each
     own_projects: list[dict] = field(default_factory=list)  # personal projects: the "own_projects" section
     variants: dict[str, Variant] = field(default_factory=dict)
 
@@ -57,9 +59,9 @@ class Master:
         """Lowercased skill names and synonyms of every group (not `learning`)."""
         return {n.lower() for name, synonyms in self.skills.items() for n in [name, *synonyms]}
 
-    def known_terms(self) -> set[str]:
-        """Everything the candidate may be said to know or study: skills, learning, project stacks."""
-        stacks = {t.lower() for p in [*self.projects, *self.own_projects] for t in p.get("stack", [])}
+    def known_terms(self, variant: Variant) -> set[str]:
+        """Everything this CV may say the candidate knows or studies: skills, learning, stacks of its projects."""
+        stacks = {t.lower() for p in self.shown_projects(variant) for t in p.get("stack", [])}
         return self.skill_names() | {t.lower() for t in self.learning} | stacks
 
     def project(self, project_id: str) -> dict | None:
@@ -76,11 +78,15 @@ class Master:
             raise KeyError(name)
         return self.variants[name]
 
+    def shown_projects(self, variant: Variant) -> list[dict]:
+        """Jobs and personal projects of this variant: their section is in it and `only` allows it."""
+        listed = [*(self.projects if "experience" in variant.sections else []),
+                  *(self.own_projects if "own_projects" in variant.sections else [])]
+        return [p for p in listed if variant.shows(p)]
+
     def required_facts(self, variant: Variant) -> list[str]:
         """Facts a CV of this variant must hold: every fact of the projects it shows, minus other variants' ones."""
-        shown = [*(self.projects if "experience" in variant.sections else []),
-                 *(self.own_projects if "own_projects" in variant.sections else [])]
-        ids = {p["id"] for p in shown}
+        ids = {p["id"] for p in self.shown_projects(variant)}
         return [fid for fid, f in self.facts.items() if f["project"] in ids and variant.shows(f)]
 
     def experience_years(self, today: date) -> float:
@@ -108,6 +114,7 @@ def parse_master(data: dict) -> Master:
         learning=data.get("learning") or [], languages=data.get("languages") or [],
         projects=data["projects"], education=data.get("education") or [], facts=facts,
         previous=data.get("previous") or [], header_stack=data.get("header_stack") or [], own_projects=own,
+        workflow=data.get("workflow") or [],
     )
     by_id = {g["id"]: g for g in groups if "id" in g}
     for name, v in (data.get("variants") or {}).items():

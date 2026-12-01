@@ -6,8 +6,9 @@ from datetime import datetime, time, timedelta
 from jobbot import dedup
 from jobbot.applications import find_applied
 from jobbot.message import format_digest, format_maybe_digest, format_message
-from jobbot.prefilter import Rules, prefilter
-from jobbot.scoring import ScorerUnavailable
+from jobbot.prefilter import Decision, Rules, prefilter
+from jobbot.profile import ANGULAR, FILES
+from jobbot.scoring import ScorerUnavailable, assess
 from jobbot.state import ChannelState, Maybe, Pending, SourceState, State
 from jobbot.vacancy import Vacancy
 
@@ -37,7 +38,7 @@ class RunReport:
     sent: list[str] = field(default_factory=list)
     rejected: list[tuple[str, str]] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
-    scored: list[tuple[str, str, str]] = field(default_factory=list)  # key, verdict, model
+    scored: list[tuple[str, str, str, str]] = field(default_factory=list)  # key, track, verdict, model
     sources: dict[str, SourceStats] = field(default_factory=dict)
     reminders: list[str] = field(default_factory=list)  # application ids reminded about
     fallbacks: list[tuple[str, str]] = field(default_factory=list)  # key, why the main model did not answer
@@ -100,6 +101,7 @@ def _refilter_pending(state: State, rules: Rules, report: RunReport) -> None:
     for p in state.pending:
         decision = prefilter(p.vacancy, rules)
         if decision.keep:
+            p.tracks = decision.tracks
             kept.append(p)
         else:
             report.rejected.append((p.vacancy.key, decision.reason))
@@ -143,13 +145,14 @@ def _process(v: Vacancy, source, state: State, sender, rules: Rules, now: dateti
         return
     report.source(source.name).passed += 1
     if scorer:
-        state.pending.append(Pending(_with_details(v, source, report), now))
+        full = _with_details(v, source, report)
+        state.pending.append(Pending(full, now, tracks=_tracks(decision, prefilter(full, rules))))
         _remember(v, state, now)
         if stats := _channel_stats(v, state):
             stats.passed += 1
         return
     try:
-        sender.send(format_message(v, applied=find_applied(v, applied)))
+        sender.send(format_message(v, applied=find_applied(v, applied), tracks=dict.fromkeys(decision.tracks, "")))
     except Exception as e:  # keep unseen: retried next run
         report.errors.append(f"send {v.key}: {e}")
         return
@@ -158,6 +161,11 @@ def _process(v: Vacancy, source, state: State, sender, rules: Rules, now: dateti
     if stats := _channel_stats(v, state):
         stats.passed += 1
         stats.sent += 1
+
+
+def _tracks(short: Decision, full: Decision) -> tuple[str, ...]:
+    """The full text may add a track («Claude Code» is seldom in the short one), but takes none away."""
+    return tuple(track for track in FILES if track in short.tracks + full.tracks)
 
 
 def _with_details(v: Vacancy, source, report: RunReport) -> Vacancy:
@@ -172,30 +180,36 @@ def _with_details(v: Vacancy, source, report: RunReport) -> Vacancy:
 
 
 def _score_pending(state: State, sender, scorer, budget: int, report: RunReport, applied, now: datetime) -> None:
-    """Score the queue oldest first, at most `budget` calls. If the LLM is down, everything waits;
+    """Score the queue oldest first, at most `budget` calls (two for a vacancy of both tracks).
+    If the LLM is down, everything waits;
     after LLM_DOWN_RUNS such runs a vacancy is sent unscored in one digest."""
-    queue, waiting, down = state.pending, [], False
-    for i, p in enumerate(queue):
-        if down or i >= budget:
+    waiting, down, calls = [], False, 0
+    for p in state.pending:
+        calls += len(p.tracks)
+        if down or calls > budget:
             waiting.append(p)
             continue
         try:
-            assessment = scorer.score(p.vacancy)
+            judged = assess(scorer, p.vacancy, p.tracks)
         except ScorerUnavailable as e:
             down = True
             report.errors.append(f"llm: {e}")
             waiting.append(p)
             continue
-        report.scored.append((p.vacancy.key, assessment.verdict, assessment.model))
-        if assessment.fallback_why:
-            report.fallbacks.append((p.vacancy.key, assessment.fallback_why))
-        if assessment.verdict == "no":
-            report.rejected.append((p.vacancy.key, "llm: " + ",".join(assessment.failed)))
+        for track, a in sorted(judged.items(), key=lambda item: p.tracks.index(item[0])):
+            report.scored.append((p.vacancy.key, track, a.verdict, a.model))
+            if a.fallback_why:
+                report.fallbacks.append((p.vacancy.key, a.fallback_why))
+        assessment = next(iter(judged.values()))  # the best one
+        passed = {track: a.verdict for track, a in judged.items() if a.verdict != "no"}
+        if not passed:
+            why = [("" if track == ANGULAR else f"{track}: ") + ",".join(a.failed) for track, a in judged.items()]
+            report.rejected.append((p.vacancy.key, "llm: " + "; ".join(why)))
             report.source(p.vacancy.source).llm_rejected += 1
         elif assessment.verdict == "maybe":
-            state.maybe.append(Maybe(p.vacancy, assessment.summary, assessment.model, now))
+            state.maybe.append(Maybe(p.vacancy, assessment.summary, assessment.model, now, tuple(passed)))
             report.source(p.vacancy.source).maybe += 1
-        elif _send(p.vacancy, format_message(p.vacancy, assessment, find_applied(p.vacancy, applied)),
+        elif _send(p.vacancy, format_message(p.vacancy, assessment, find_applied(p.vacancy, applied), passed),
                    sender, state, report):
             continue
         else:
@@ -208,7 +222,7 @@ def _score_pending(state: State, sender, scorer, budget: int, report: RunReport,
     if overdue:
         vacancies = [p.vacancy for p in overdue]
         try:
-            for text in format_digest(vacancies):
+            for text in format_digest([(p.vacancy, p.tracks) for p in overdue]):
                 sender.send(text)
         except Exception as e:  # try again next run
             report.errors.append(f"send digest: {e}")
@@ -231,7 +245,7 @@ def _maybe_digest(state: State, sender, now: datetime, report: RunReport, applie
     due = (state.last_digest is None or state.last_digest < today) and (now.time() >= DIGEST_AT or oldest_day < today)
     if not (due or force):
         return
-    items = [(m.vacancy, m.summary, m.model, find_applied(m.vacancy, applied)) for m in state.maybe]
+    items = [(m.vacancy, m.summary, m.model, find_applied(m.vacancy, applied), m.tracks) for m in state.maybe]
     try:
         for text in format_maybe_digest(items):
             sender.send(text)

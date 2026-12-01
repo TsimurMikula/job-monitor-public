@@ -5,6 +5,7 @@ from dataclasses import asdict
 from datetime import date, datetime
 from pathlib import Path
 
+from jobbot.profile import ANGULAR
 from jobbot.state import ChannelState, Maybe, Pending, SourceState, State
 from jobbot.vacancy import Vacancy
 
@@ -39,7 +40,8 @@ def load_state(path: Path) -> State:
         next_run=_dt(data.get("next_run")),
         reminded={k: datetime.fromisoformat(v) for k, v in data.get("reminded", {}).items()},
         maybe=[
-            Maybe(_vacancy(m["vacancy"]), m["summary"], m["model"], datetime.fromisoformat(m["added_at"]))
+            Maybe(_vacancy(m["vacancy"]), m["summary"], m["model"], datetime.fromisoformat(m["added_at"]),
+                  tuple(m.get("tracks", [ANGULAR])))
             for m in data.get("maybe", [])
         ],
         last_digest=date.fromisoformat(data["last_digest"]) if data.get("last_digest") else None,
@@ -64,7 +66,7 @@ def save_state(state: State, path: Path) -> None:
         "reminded": {k: v.isoformat() for k, v in sorted(state.reminded.items())},
         "maybe": [
             {"vacancy": _vacancy_dict(m.vacancy), "summary": m.summary, "model": m.model,
-             "added_at": m.added_at.isoformat()}
+             "added_at": m.added_at.isoformat(), "tracks": list(m.tracks)}
             for m in state.maybe
         ],
         "last_digest": state.last_digest.isoformat() if state.last_digest else None,

@@ -1,4 +1,5 @@
-"""Candidate profile (config/profile.md): stack in the YAML header, free text below.
+"""Candidate profiles, one per track (config/profile.md, config/ai-profile.md): stack in the YAML header,
+free text below.
 
 The stack is the single source for both the prefilter and the LLM prompt."""
 
@@ -7,6 +8,8 @@ from pathlib import Path
 
 import yaml
 
+ANGULAR, AI = "angular", "ai"  # the tracks, as in search/seen.yaml and config/applications.yaml
+FILES = {ANGULAR: "profile.md", AI: "ai-profile.md"}
 
 @dataclass(frozen=True)
 class Profile:
@@ -28,4 +31,11 @@ def load_profile(path: Path) -> Profile:
         f"- другие навыки: {', '.join(lists['skills'])}",
         f"- сейчас изучает: {', '.join(lists['learning']) or 'нет'}",
     ])
+    if data.get("ai_tools"):
+        stack += f"\n- ИИ-инструменты каждый день: {', '.join(data['ai_tools'])}"
     return Profile(**lists, text=stack + "\n\n" + body.strip())
+
+
+def load_profiles(config: Path) -> dict[str, Profile]:
+    """Track -> its profile, the main track first."""
+    return {track: load_profile(config / name) for track, name in FILES.items()}

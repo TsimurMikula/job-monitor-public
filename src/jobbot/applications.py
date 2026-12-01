@@ -32,6 +32,8 @@ class Application:
     followup_at: date | None = None  # when to remind; moved forward by the skill after a follow-up letter
     mute: bool = False
     keys: list[str] = field(default_factory=list)  # dedup keys (url:*, ct:*) of the vacancy
+    track: str = "angular"  # angular | ai — which profile and resume the application went with
+    resume: str = ""  # what was attached: "hh: <resume title>" or "PDF <file_stem>"
 
     def __post_init__(self):
         if self.followup_at is None:

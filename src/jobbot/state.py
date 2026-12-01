@@ -3,6 +3,7 @@
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 
+from jobbot.profile import ANGULAR
 from jobbot.vacancy import Vacancy
 
 FORGET_AFTER = timedelta(days=60)
@@ -37,6 +38,7 @@ class Pending:
     vacancy: Vacancy
     added_at: datetime
     failures: int = 0  # runs in which the LLM was unavailable while this waited
+    tracks: tuple[str, ...] = (ANGULAR,)  # whose profiles judge it; not saved: every run refilters the queue
 
 
 @dataclass
@@ -47,6 +49,7 @@ class Maybe:
     summary: str
     model: str
     added_at: datetime
+    tracks: tuple[str, ...] = (ANGULAR,)  # tracks that did not reject it
 
 
 @dataclass

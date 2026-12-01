@@ -41,12 +41,15 @@ seniority_also:
   - синьор
   - мидл
 
-# 7+ лет опыта, только рядом со словом «опыт/experience» — reason: experience.
+# 7+ лет опыта, только рядом со словом «опыт/experience», или поле «более 6 лет» — reason: experience.
+# Общее для двух треков: в обоих профилях минимальный опыт больше 5 лет не подходит.
 # (?<![\d\-–]) не даёт сработать на диапазонах вида «3–7 лет».
 experience:
   - опыт[^.\n]{0,40}?(?<![\d\-–])(?:[7-9]|1\d)\s*\+?\s*(?:лет|года)
   - (?<![\d\-–])(?:[7-9]|1\d)\s*\+?\s*(?:лет|года)\s+опыт
   - (?<![\d\-–])(?:[7-9]|1\d)\s*\+?\s*years?(?:\s+of)?(?:\s+\w+){0,3}?\s+experience
+  # Поле «Опыт работы: более 6 лет» (карточки hh в Telegram). Только с начала строки: «наш опыт работы: …» — не оно.
+  - \n\W*опыт\s+работы\s*:\s*более\s+6\s+лет
 
 # Требование резидентства/локации, исключающее Беларусь — reason: residency.
 residency:
@@ -90,3 +93,38 @@ title_keep:
 home_cities:
   - минск
   - minsk
+
+# AI-ТРЕК (config/ai-profile.md). Вакансия проходит, если подходит хотя бы одному треку; правила выше — основной трек.
+ai:
+  # НАЗВАНИЕ, которое само означает роль AI-трека.
+  names:
+    - в(?:а|е)?йб[- ]?кодер
+    - \bvibe[- ]?coder
+    - \bproduct\s+(?:builder|engineer)
+    - \bharness\b
+    - \bclaude\s+code\b
+  # Тема ИИ в НАЗВАНИИ: считается, только если там же есть роль (roles).
+  topics:
+    - в(?:а|е)?йб[- ]?код|\bvibe[- ]?cod
+    - \bAI\b|\bИИ\b|\bLLM\b|\bGPT\b|\bagentic\b|нейросет|искусственн\w*\s+интеллект
+  roles:
+    - develop|engineer|programmer|builder
+    - разработчик|программист|инженер|кодер|автоматизатор|автоматизаци[ия]|интегратор
+  # Фразы в ТЕКСТЕ обычной вакансии (роль — в названии, у постов Telegram — в первых 300 знаках).
+  # Один Cursor, Codex или Copilot — не признак: их пишут «плюсом» в любую вакансию.
+  phrases:
+    - claude[- ]?code|\bCLAUDE\.md\b|\bAGENTS\.md\b
+    - в(?:а|е)йб[- ]?код|\bvibe[- ]?cod
+    - \b(?:AI|ИИ)[- ](?:first|native)\b|\bagentic\b|spec[- ]driven
+    - субагент|оркестр\w+\s+(?:AI|ИИ)[- ]?агент
+  # Чужая роль или обязательный чужой язык в НАЗВАНИИ. Бэкенд и Python здесь подходят.
+  # Общие правила (seniority_title, experience, residency, home_cities) действуют и на AI-трек.
+  title_reject:
+    - \bml\b|machine\s+learning|\bnlp\b|computer\s+vision|\bcv\b|исследовател|research
+    - \bdata\b|инженер\s+данных|аналитик|analyst
+    - \bqa\b|\bsdet\b|тестировщ|dev(?:sec)?ops|\bsre\b|infrastructure
+    - c\#|c\+\+|(?<!\w)\.net\b|\bjava\b|kotlin|\bphp\b|\brust\b|\bgolang\b|\bgo[- ]?(?:developer|разработ|engineer)
+    - \b1[сc]\b|\bsap\b|salesforce|agentforce|битрикс|bitrix
+    - \bios\b|android|mobile|мобильн|flutter|react\s+native|gamedev|геймдев|\bunity\b
+    - \bintern(?:ship)?s?\b|стаж[её]р|стажировк|trainee|student|студент
+    - \bseo\b|маркет|продаж|поддержк|\bsales\b|marketing|support|разметчик|асессор|тренер

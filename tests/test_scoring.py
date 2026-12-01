@@ -242,3 +242,118 @@ def test_csharp_and_years_plus_still_reject_after_normalization():
     )
 
     assert a.failed == ["stack", "level"]
+
+
+# --- the AI track: its own reasons to reject (config/ai-profile.md) ---
+
+def ai_verdict(quote, question="stack"):
+    a = parse_assessment(answer(**{question: {"answer": "no", "quote": quote}}), TEXT + "\n" + quote,
+                         model="m", track="ai")
+    return a.verdict
+
+
+@pytest.mark.parametrize("quote", [
+    "Коммерческий Python от 1 года", "Backend на FastAPI", "Фронтенд на React и Vue 3", "Интеграция данных и API",
+    "Любой backend-язык",
+])
+def test_ai_track_does_not_reject_python_backend_or_react(quote):
+    assert ai_verdict(quote) == "maybe"
+
+@pytest.mark.parametrize("quote", [
+    "Опыт fine-tuning LLM (LoRA/PEFT, SFT)", "Обучение моделей на PyTorch", "C# / .NET - обязательно!",
+    "Обслуживать GPU-серверы", "Специалист клиентской поддержки", "Cursor будет плюсом", "Разработка на Yii2 и PHP",
+])
+def test_ai_track_rejects_ml_infrastructure_other_languages_and_ai_as_a_mere_plus(quote):
+    assert ai_verdict(quote) == "no"
+
+
+def test_ai_track_level_leaves_juniors_and_no_experience_to_the_owner_but_rejects_internships():
+    assert ai_verdict("Junior, можно без опыта", "level") == "maybe"
+    assert ai_verdict("Оплачиваемая стажировка", "level") == "no"
+    assert ai_verdict("Опыт от 6 лет", "level") == "no"
+
+
+@pytest.mark.parametrize("quote", ["Remote (Germany)", "Удалённо (только Польша)", "удалёнка (Сербия)", "Remote - Cyprus",
+                                   "релокейт, офис"])
+def test_ai_track_rejects_remote_work_tied_to_another_country_and_relocation(quote):
+    assert ai_verdict(quote, "location") == "no"
+
+
+@pytest.mark.parametrize("quote", ["удалённо (Казань)", "Remote (Belarus, Poland)", "Удалённо (Беларусь, Польша)",
+                                   "Remote. Company: Acme, Germany", "Berlin, Germany", "Remote (Worldwide)"])
+def test_ai_track_does_not_reject_a_city_an_address_or_a_list_with_belarus(quote):
+    assert ai_verdict(quote, "location") == "maybe"
+
+
+def test_rejection_the_code_did_not_accept_is_kept_for_diagnosis():
+    invented = answer(location={"answer": "no", "quote": "переезд на Кипр"},
+                      stack={"answer": "no", "quote": "Опыт от 3 лет"})
+
+    a = parse_assessment(invented, TEXT, model="m")
+
+    assert a.verdict == "maybe"
+    assert a.dropped == {"stack": "Опыт от 3 лет", "location": "переезд на Кипр"}
+    assert parse_assessment(answer(), TEXT, model="m").dropped == {}
+
+
+# --- the AI track: a reordered quote and a «yes» that contradicts its own quote ---
+
+def location(text, value, quote, track="ai"):
+    return parse_assessment(answer(location={"answer": value, "quote": quote}), TEXT + "\n" + text, "m", track)
+
+
+def test_ai_track_accepts_a_rejection_whose_quote_only_reorders_one_line():
+    a = location("Инженер, г. Белград, Сербия, релокейт, офис, фуллтайм", "no", "релокейт, офис, г. Белград, Сербия")
+
+    assert a.failed == ["location"] and a.dropped == {}
+
+
+@pytest.mark.parametrize("text, quote", [
+    ("Без релокации.\nОфис есть", "офис, релокации"),  # pieces of different lines
+    ("Помогаем, релокейта нет, офис уютный", "офис уютный, релокейт"),  # a part of a word
+    ("г. Минск, релокейт не нужен, офис", "офис, г. Минск"),  # an office in Minsk fits
+    ("г. Белград, фуллтайм", "фуллтайм, г. Белград"),  # names no reason
+    ("г. Белград, офис", "офис, релокейт"),  # an invented piece
+])
+def test_ai_track_does_not_build_a_rejection_out_of_unrelated_pieces(text, quote):
+    assert location(text, "no", quote).verdict == "maybe"
+
+
+def test_main_track_still_needs_the_quote_word_for_word():
+    line = "Инженер, г. Белград, Сербия, релокейт, офис"
+
+    assert location(line, "no", "релокейт, офис, г. Белград", track="angular").verdict == "maybe"
+
+
+@pytest.mark.parametrize("quote", ["Remote (United Kingdom)", "Location: 🌍 Remote (Germany)", "удалённо (только Польша)",
+                                   "Remote (Spain, Portugal)", "Remote (USA only)"])
+def test_ai_track_yes_with_remote_work_only_from_other_countries_is_a_rejection(quote):
+    a = location(quote, "yes", quote)
+
+    # TEXT itself allows Belarus, so the vacancy is judged on its own line here
+    own = parse_assessment(answer(location={"answer": "yes", "quote": quote}), quote, "m", "ai")
+    assert a.verdict == "fit"
+    assert own.failed == ["location"] and own.forced == ["location"]
+
+
+@pytest.mark.parametrize("text, quote", [
+    ("удалённо (Казань)", "удалённо (Казань)"),
+    ("Remote (Poland, Belarus)", "Remote (Poland, Belarus)"),
+    ("Remote (Germany). Можно и из Беларуси", "Remote (Germany)"),
+    ("Remote (Germany) или удалённо из любой точки мира", "Remote (Germany)"),
+    ("Remote (Germany, worldwide)", "Remote (Germany, worldwide)"),
+    ("Remote (Germany-based company)", "Remote (Germany-based company)"),
+    ("Remote (Russia)", "Remote (Russia)"),
+    ("Remote. Acme, Germany", "Remote. Acme, Germany"),
+])
+def test_ai_track_keeps_yes_for_a_city_an_address_belarus_anywhere_and_russia(text, quote):
+    a = parse_assessment(answer(location={"answer": "yes", "quote": quote}), text, "m", "ai")
+
+    assert a.answers["location"].value == "yes" and a.forced == []
+
+
+def test_main_track_yes_is_never_overruled():
+    quote = "Remote (United Kingdom)"
+    a = parse_assessment(answer(location={"answer": "yes", "quote": quote}), quote, "m")
+
+    assert a.answers["location"].value == "yes" and a.forced == []

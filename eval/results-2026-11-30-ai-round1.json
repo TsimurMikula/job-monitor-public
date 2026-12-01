@@ -1,0 +1,394 @@
+{
+ "hh:51": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Product Builder (вйбкодер)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Практический опыт разработки с использованием ИИ-инструментов: Claude (claude.ai, Claude Code, API), OpenAI Codex, Cursor"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Минск, улица Чапаева, 3 (офис)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:52": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Python-разработчик (по работе с ИИ-агентами)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Код мы почти не пишем руками. За последние полгода в репозитории больше двух тысяч коммитов, и большую часть сделали агенты, в основном Claude Code."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года; от 4 000 Br на руки"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Полный день, 5/2, в офисе в Минске. Удалёнки нет"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Много говорить не обязательно. Созвонов у нас почти нет, общаемся в телеграме"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:53": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Harness Engineer / ИИ-инженер"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Уверенная работа с TypeScript и Node.js; опыт с React ... Практический опыт разработки и сопровождения систем с ИИ-агентами"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо, из любого города"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:54": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Программист (вайбкодер / AI-разработчик)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Ключевые навыки: ... TypeScript, React, Docker, Node.js, PostgreSQL"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 3–6 лет"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо (Казань)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:55": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI Product Engineer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Опыт коммерческой разработки на TypeScript: Node.js или React... Сервер: Node.js и NestJS. Кабинет: React."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо (Алматы)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:56": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": ""
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Ченнелить фичи из информационного поля через Cursor и Claude Code"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Полную удалёнку"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:57": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI Automation Engineer (Инженер по AI-автоматизации)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Опыт использования LLM, AI-инструментов Claude Code, Codex"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удаленная работа из любой точки мира"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:58": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI-разработчик (автоматизация бизнес-процессов)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Большую часть разработки ведём с помощью AI."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённая работа из любой точки мира."
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:59": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Python-разработчик (fullstack, Junior+/Middle)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо, ТК РБ (адрес — Минск, Вязынская улица, 10)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "читаете техническую документацию на английском"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:60": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Ведущий разработчик (AI-проекты)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Python, FastAPI, ... Интеграция LLM: API моделей"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "офис в Минске"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:9#ai": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack",
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер (AI)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": "от Python-бэкен..."
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "Senior Fullstack инженер"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Location: 🇷🇺 Remote (Russia)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:10#ai": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer (AI): Building and enhancing web applications"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Location: 🌍 Remote (United Kingdom)"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:13#ai": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Full-stack AI Engineer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "современный прикладной AI-стек без воды"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ }
+}

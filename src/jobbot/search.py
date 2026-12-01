@@ -3,12 +3,16 @@ the freshness window, and the search memory `search/seen.yaml`. Keys are built b
 `dedup_keys`, so a vacancy the bot saw, the owner applied to, or an earlier search found is skipped.
 
   python -m jobbot.search since                  freshness window since the last search (<= 7 days)
-  python -m jobbot.search check <cards.json>     NEW / KNOWN for each card [{url, company, title}]
+  python -m jobbot.search check <cards.json>     NEW / KNOWN for each card [{url, company, title, track}]
   python -m jobbot.search remember <cards.json>  add cards (+ verdict, other fields) to seen.yaml, set last_run
   python -m jobbot.search text <url>             saved vacancy text for this link (exit 1 if none)
   python -m jobbot.search board [--days 21]      every ✅/🤔 of the last N days as Markdown, by category
 
   --dir search/rabota (before the command): separate memory for the `rabota` skill (default: search).
+
+Two tracks (skill poisk): Angular — `verdict` (config/profile.md), AI — `verdict_ai` (config/ai-profile.md).
+A card with `"track": "ai"` or `"both"` is checked only against what was judged for the AI track: the bot and
+searches before the AI track (entries without `verdict_ai`) judged for Angular only.
 """
 
 import argparse
@@ -73,9 +77,12 @@ def load_seen(path: Path) -> dict:
     return {"last_run": data.get("last_run"), "vacancies": data.get("vacancies") or {}}
 
 
-def known_index(seen: dict, applications: list, bot_state: dict | None) -> dict[str, str]:
-    """key -> where it is known from (shown to the owner)."""
+def known_index(seen: dict, applications: list, bot_state: dict | None, track: str | None = None) -> dict[str, str]:
+    """key -> where it is known from (shown to the owner). `track="ai"`: only what was judged for the AI track —
+    applications and searches with `verdict_ai`; the bot (Angular profile only) does not count."""
     index: dict[str, str] = {}
+    if track == "ai":
+        bot_state = None
     for key in (bot_state or {}).get("seen", {}):
         index.setdefault(key, "бот")
     for key in (bot_state or {}).get("dups", {}):
@@ -85,7 +92,10 @@ def known_index(seen: dict, applications: list, bot_state: dict | None) -> dict[
         for key in [*a.keys, *card_keys(a.url, a.company, a.title)]:
             index.setdefault(key, f"отклик {a.date}")
     for vid, entry in seen["vacancies"].items():
-        where = f"поиск {entry.get('date')} {entry.get('verdict', '')}".rstrip()
+        if track == "ai" and "verdict_ai" not in entry:
+            continue
+        verdict = entry.get("verdict_ai" if track == "ai" else "verdict", "")
+        where = f"поиск {entry.get('date')} {verdict}".rstrip()
         for key in [vid, *card_keys(entry.get("url", ""), entry.get("company"), entry.get("title", ""))]:
             index.setdefault(key, where)
     return index
@@ -119,9 +129,11 @@ def remember(seen: dict, cards: list[dict], now: datetime) -> dict:
                  if today - _as_date(v.get("date", today)) <= FORGET}
     for c in cards:
         vid = card_id(c["url"])
+        old = vacancies.get(vid, {})
         vacancies[vid] = {
-            "date": vacancies.get(vid, {}).get("date", today.isoformat()),  # first seen: the board's 🆕 and age
-            "verdict": c.get("verdict", "skip"), "title": c.get("title", ""),
+            **old,  # the other track's verdict and reason stay
+            "date": old.get("date", today.isoformat()),  # first seen: the board's 🆕 and age
+            "verdict": c.get("verdict", old.get("verdict", "skip")), "title": c.get("title", ""),
             "company": c.get("company") or "", "url": c["url"],
             **{k: v for k, v in c.items() if k not in RESERVED and v not in (None, "")},
         }
@@ -200,14 +212,18 @@ def _check(args) -> None:
     state = bot_state()
     if state is None:
         print("WARNING: нет origin/state:state.json (git fetch origin state) — дубли бота не проверены")
-    index = known_index(load_seen(SEARCH / "seen.yaml"),
-                        load_applications(ROOT / "config" / "applications.yaml"), state)
+    seen, apps = load_seen(SEARCH / "seen.yaml"), load_applications(ROOT / "config" / "applications.yaml")
+    index, ai_index = known_index(seen, apps, state), known_index(seen, apps, state, track="ai")
     new = 0
     for c in cards:
         where = known(c, index)
+        note = where
+        if c.get("track") in ("ai", "both"):
+            where = known(c, ai_index)
+            note = where or (f"{note} — только Angular" if note else None)
         new += where is None
         print(f"{'NEW  ' if where is None else 'KNOWN'} {c['url']}  {c.get('company') or ''} — {c.get('title', '')}"
-              + (f"  [{where}]" if where else ""))
+              + (f"  [{note}]" if note else ""))
     print(f"new={new} known={len(cards) - new}")
 
 
@@ -220,9 +236,10 @@ def _remember(args) -> None:
     path.write_text(head + yaml.safe_dump(seen, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")
     print(f"{path}: {len(seen['vacancies'])} записей, last_run {seen['last_run']}")
     for c in cards:
-        if c.get("verdict") in ("✅", "🤔"):
+        best = min((v for v in (c.get("verdict"), c.get("verdict_ai")) if v in ("✅", "🤔")), default=None)
+        if best:
             p = text_path(c["url"])
-            print(f"{c['verdict']} {c['url']} -> {p.relative_to(ROOT)}{'' if p.exists() else '  (НЕТ ТЕКСТА)'}")
+            print(f"{best} {c['url']} -> {p.relative_to(ROOT)}{'' if p.exists() else '  (НЕТ ТЕКСТА)'}")
 
 
 def _board(args) -> None:

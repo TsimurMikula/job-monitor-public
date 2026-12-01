@@ -4,6 +4,7 @@ import random
 import re
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
+from itertools import dropwhile, takewhile
 
 from jobbot.http import SourceRefused
 from jobbot.state import ChannelState, State
@@ -15,7 +16,11 @@ VISIT_EVERY = {"high": timedelta(hours=6), "normal": timedelta(hours=20), "rare"
 
 RESUME_TAG = re.compile(r"#резюме|\A\W*резюме\b", re.IGNORECASE)  # tag, or "🔥 Резюме ..." first word
 HASHTAGS_ONLY = re.compile(r"\W*#\S+(?:[\s,]+[#$]\S+)*\W*")
-ROLE = re.compile(r"develop|разработ|engineer|инженер|программист|architect|архитект|lead|лид", re.IGNORECASE)
+ROLE = re.compile(r"develop|разработ|engineer|инженер|программист|architect|архитект|lead|лид"
+                  r"|кодер|\b(?:vibe)?coder|programmer|product\s+builder|автоматизатор", re.IGNORECASE)
+# AI-track roles in words that companies and headings use too: only for the second line of a card.
+CARD_ROLE = re.compile(r"автоматизаци|интегратор|builder|в(?:а|е)?йб[- ]?код|vibe[- ]?cod|claude\s+code",
+                       re.IGNORECASE)
 
 
 PAGE_URL = "https://t.me/s/{handle}"
@@ -118,13 +123,23 @@ def _vacancy(handle: str, post: dict, text: str) -> Vacancy:
 def _title_and_company(text: str) -> tuple[str, str | None]:
     """Post title is its first meaningful line; posts often start with a hashtag line,
     and some channels put the company on the line right above the role."""
-    lines = [_strip_decor(line) for line in text.splitlines() if not HASHTAGS_ONLY.fullmatch(line)]
-    lines = [line for line in lines if line]
+    stripped = [_strip_decor(line) for line in text.splitlines() if not HASHTAGS_ONLY.fullmatch(line)]
+    lines = [line for line in stripped if line]
     if not lines:
         return text[:120], None
-    if len(lines) > 1 and not ROLE.search(lines[0]) and ROLE.search(lines[1]) and len(lines[0]) <= 40:
-        return lines[1][:120], lines[0]
+    if len(lines) > 1 and not ROLE.search(lines[0]):
+        card = _is_card(stripped)
+        role = ROLE.search(lines[1]) or card and CARD_ROLE.search(lines[1])
+        if role and (card or len(lines[0]) <= 40):
+            return lines[1][:120], lines[0]
     return lines[0][:120], None
+
+
+def _is_card(stripped: list[str]) -> bool:
+    """An hh-style card: company, role, maybe salary, "Опыт работы: ..." with no blank lines in between.
+    There the first line is a company however long; elsewhere a long one is an opening phrase."""
+    head = list(takewhile(bool, dropwhile(lambda line: not line, stripped)))
+    return any(line.startswith("Опыт работы:") for line in head[2:4])
 
 
 def _strip_decor(line: str) -> str:

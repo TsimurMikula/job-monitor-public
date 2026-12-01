@@ -17,10 +17,11 @@ from pathlib import Path
 
 import yaml
 
+from jobbot.applications import load_applications
 from jobbot.apply.check import check_application
 from jobbot.apply.fetch import Unsupported, application_id, fetch_vacancy, tracker_keys
 from jobbot.apply.master import load_master
-from jobbot.apply.render import build_html, render_pdf
+from jobbot.apply.render import build_html, fit_pdf, render_pdf
 from jobbot.http import PoliteSession
 from jobbot.vacancy import Vacancy
 
@@ -84,23 +85,24 @@ def render(args) -> None:
             cv = json.loads((args.folder / f"cv-{lang}.json").read_text(encoding="utf-8"))
             html = Path(tmp) / f"cv-{lang}.html"
             pdf = args.folder / f"{master.variant(cv.get('variant')).file_stem}_{lang.upper()}.pdf"
-            html.write_text(build_html(cv, master, contacts, photo_uri), encoding="utf-8")
-            pages, note = render_pdf(html, pdf), ""
-            if pages > 1:  # a few lines over: try the compact layout, keep it if it fits on one page
-                html.write_text(build_html(cv, master, contacts, photo_uri, compact=True), encoding="utf-8")
-                if render_pdf(html, pdf) == 1:
-                    pages, note = 1, " (компактная вёрстка)"
-                else:
-                    html.write_text(build_html(cv, master, contacts, photo_uri), encoding="utf-8")
-                    render_pdf(html, pdf)
-            print(f"{pdf}: {pages} стр.{note}")
+
+            def print_pdf(compact: bool) -> int:
+                html.write_text(build_html(cv, master, contacts, photo_uri, compact), encoding="utf-8")
+                return render_pdf(html, pdf)
+
+            pages, compact = fit_pdf(print_pdf)
+            print(f"{pdf}: {pages} стр.{' (компактная вёрстка)' if compact else ''}")
 
 
 def check(args) -> None:
     master = load_master(APPLY / "master.yaml")
     vocab = yaml.safe_load((APPLY / "tech_vocab.yaml").read_text(encoding="utf-8"))["terms"]
     stamps = yaml.safe_load((APPLY / "stamps.yaml").read_text(encoding="utf-8"))
-    issues = check_application(args.folder, master, vocab, stamps, _contacts(), date.today())
+    sent_ids = {a.id for a in load_applications(ROOT / "config" / "applications.yaml")}
+    sent = args.folder.resolve().name in sent_ids
+    if sent:
+        print("Отправленный отклик: факты, которых в нём нет, не требуются")
+    issues = check_application(args.folder, master, vocab, stamps, _contacts(), date.today(), sent=sent)
     for issue in issues:
         print(f"{issue.level.upper()}: {issue.message}")
     errors = sum(i.level == "error" for i in issues)

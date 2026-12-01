@@ -103,13 +103,14 @@ channels:
     checked: 2026-10-23
 
   - handle: getitrussia
-    status: active
-    tier: normal
+    status: removed
+    reason: "Ничего не отправлено; на странице 30.11 AI-вакансий нет (0 из 19), много повторов"
+    stats_at_removal: {posts: 177, passed: 1, sent: 0}  # с 2026-10-23 по 2026-11-30
     topic: Все IT, СНГ
     posts_per_day: 5
     angular: unknown
     notes: "Полный текст с хэштегами"
-    checked: 2026-10-23
+    checked: 2026-11-30
 
   - handle: geekjobs
     status: active
@@ -130,13 +131,14 @@ channels:
     checked: 2026-10-23
 
   - handle: remocate
-    status: active
-    tier: normal
+    status: removed
+    reason: "Ни один пост не прошёл префильтр; на странице 30.11 AI-вакансий нет (0 из 20)"
+    stats_at_removal: {posts: 192, passed: 0, sent: 0}  # с 2026-10-23 по 2026-11-30
     topic: Удалёнка, все роли
     posts_per_day: 5
     angular: unknown
     notes: "Одна строка + remocate.app"
-    checked: 2026-10-23
+    checked: 2026-11-30
 
   # --- unreadable (группы/чаты без веб-превью) ---
   - handle: angular_jobs
@@ -249,26 +251,28 @@ channels:
     topic: Fullstack / Software, агрегатор Runello
     posts_per_day: 17
     angular: rare
-    notes: "Формат как runello_rus_frontend, без внешних ссылок; много нерелевантного (.NET, Go, Java)"
-    checked: 2026-10-23
+    notes: "Формат как runello_rus_frontend, без внешних ссылок; много нерелевантного (.NET, Go, Java). AI-трек 30.11: прошли 2 из 20 за 1,7 дня (сб–пн), подходит 1 🤔 (Python); текст обрезан"
+    checked: 2026-11-30
 
   - handle: runello_rus_javascript
-    status: active
-    tier: normal
+    status: removed
+    reason: "Ни один пост не прошёл префильтр"
+    stats_at_removal: {posts: 20, passed: 0, sent: 0}  # с 2026-10-23 по 2026-11-30
     topic: JavaScript, агрегатор Runello
     posts_per_day: 0.8
     angular: rare
     notes: "Формат Runello, без внешних ссылок; вероятны дубли с runello_rus_frontend"
-    checked: 2026-10-23
+    checked: 2026-11-30
 
   - handle: runello_rus_typescript
-    status: active
-    tier: normal
+    status: removed
+    reason: "Ни один пост не прошёл префильтр"
+    stats_at_removal: {posts: 23, passed: 0, sent: 0}  # с 2026-10-23 по 2026-11-30
     topic: Node.js / TypeScript backend, агрегатор Runello
     posts_per_day: 1.5
     angular: rare
     notes: "Формат Runello, без внешних ссылок; есть NestJS"
-    checked: 2026-10-23
+    checked: 2026-11-30
 
   - handle: JavaScript_Jobb
     status: active
@@ -312,8 +316,8 @@ channels:
     topic: Международная удалёнка, фронтенд (дайджест)
     posts_per_day: 1
     angular: true
-    notes: "Ежедневный англ. дайджест 5–7 вакансий, ссылки findmyremote.ai; локации часто US/EU/LatAm-only"
-    checked: 2026-10-23
+    notes: "Ежедневный англ. дайджест 5–7 вакансий, ссылки findmyremote.ai; локации часто US/EU/LatAm-only. AI-трек 30.11: прошли 2 из 20 за 24 дня (дайджесты), подходит 0"
+    checked: 2026-11-30
 
   - handle: remote_job_frontend
     status: reserve  # только ссылки на telegra.ph, текста вакансий в посте нет
@@ -321,8 +325,8 @@ channels:
     topic: Удалёнка React/Vue/Angular (дайджест)
     posts_per_day: 0.8
     angular: unknown
-    notes: "Раз в день список «React, Vue.js, Angular: Remote» со ссылками telegra.ph; Angular в заголовке шаблона, а не в вакансиях"
-    checked: 2026-10-23
+    notes: "Раз в день список «React, Vue.js, Angular: Remote» со ссылками telegra.ph; Angular в заголовке шаблона, а не в вакансиях. AI-трек 30.11: прошли 0 из 20 за 39 дней"
+    checked: 2026-11-30
 
   - handle: opento_dev
     status: reserve  # вакансии вне РФ и РБ — неясно, можно ли работать из Беларуси
@@ -330,8 +334,8 @@ channels:
     topic: Dev вакансии за рубежом / remote (вне РФ и РБ)
     posts_per_day: 1.2
     angular: rare
-    notes: "Хэштег стека + текст; ссылки wantapply.com. Позиции «строго вне РФ, РБ» — проверять, можно ли работать из Беларуси"
-    checked: 2026-10-23
+    notes: "Хэштег стека + текст; ссылки wantapply.com. Позиции «строго вне РФ, РБ» — проверять, можно ли работать из Беларуси. AI-трек 30.11: прошли 3 из 20 за 16 дней, подходит 0 — в описании канала «Строго вне РФ, РБ»"
+    checked: 2026-11-30
 
   - handle: node_js_jobs_vakansii
     status: active
@@ -348,8 +352,8 @@ channels:
     topic: IT и digital (сеть vseti)
     posts_per_day: 1.2
     angular: unknown
-    notes: "Карточки и подборки, ссылки vseti.app; много маркетинга/HR, фронтенда мало"
-    checked: 2026-10-23
+    notes: "Карточки и подборки, ссылки vseti.app; много маркетинга/HR, фронтенда мало. AI-трек 30.11: прошёл 1 из 20 за 18 дней (дайджест), подходит 0"
+    checked: 2026-11-30
 
   - handle: Remoteit
     status: reserve  # фронтенда мало, ссылки teletype.in
@@ -357,8 +361,8 @@ channels:
     topic: Удалёнка IT
     posts_per_day: 2.5
     angular: unknown
-    notes: "Одна строка CAPS + ссылка teletype.in; в основном backend/AI/Java, фронтенда мало; продвигает платный закрытый канал"
-    checked: 2026-10-23
+    notes: "Одна строка CAPS + ссылка teletype.in; в основном backend/AI/Java, фронтенда мало; продвигает платный закрытый канал. AI-трек 30.11: прошёл 1 из 19 за 5 дней, подходит 0 (только KZ/PL/AM/RS/GE)"
+    checked: 2026-11-30
 
   # unreadable
   - handle: javascript_jobs
@@ -779,8 +783,8 @@ channels:
     topic: Вакансии Workaem по направлениям (ежедневные дайджесты)
     posts_per_day: 0.9
     angular: rare
-    notes: "Дайджесты: название, зарплата, теги и ссылка workaem.com; описания за регистрацией (3 бесплатно за 30 дней). Angular: GO Digital 09.11, фулстек Angular + React (гибрид) 14.11. 16 подписчиков"
-    checked: 2026-11-26
+    notes: "Дайджесты: название, зарплата, теги и ссылка workaem.com; описания за регистрацией (3 бесплатно за 30 дней). Angular: GO Digital 09.11, фулстек Angular + React (гибрид) 14.11. 16 подписчиков. AI-трек 30.11: прошли 0 из 20 за 17 дней"
+    checked: 2026-11-30
 
   - handle: Gamedevjobs
     status: reserve
@@ -788,8 +792,8 @@ channels:
     topic: Геймдев (Inflow)
     posts_per_day: 2.5
     angular: rare
-    notes: "Одна строка CAPS + ссылка teletype.in. За 03–26.11 один фронтенд: Angular, remote RU, 09.11"
-    checked: 2026-11-26
+    notes: "Одна строка CAPS + ссылка teletype.in. За 03–26.11 один фронтенд: Angular, remote RU, 09.11. AI-трек 30.11: прошли 0 из 20 за 6 дней"
+    checked: 2026-11-30
 
   # unreadable
   - handle: taksa_offer
@@ -909,3 +913,84 @@ channels:
     angular: false
     notes: "Полный текст"
     checked: 2026-11-26
+
+  # --- проверка каналов для AI-трека, 2026-11-30 (по одной странице t.me/s) ---
+  - handle: itjobs_nocode
+    status: active
+    tier: normal
+    topic: Вайб-кодинг, no-code, AI-автоматизация
+    posts_per_day: 2
+    angular: unknown
+    notes: "AI-трек 30.11: прошли 7 из 20 за 9,7 дня, подходят 4 (2 ✅, 2 🤔). Полный текст, контакты или ссылка hh.ru; есть 1С, аналитика, менеджеры"
+    checked: 2026-11-30
+
+  - handle: ai_rabota
+    status: reserve  # тот же автор, что у itjobs_nocode; почти всё ML / DS
+    tier: normal
+    topic: AI, Data Science, ML
+    posts_per_day: 1.2
+    angular: false
+    notes: "AI-трек 30.11: прошли 5 из 20 за 16 дней, подходят 3 🤔 (основной язык — Python или Java/Python). Полный текст"
+    checked: 2026-11-30
+
+  - handle: vibejobsru
+    status: reserve  # текст обрезан, много маркетинга и ML; выборка — одни сутки (вс–пн)
+    tier: high
+    topic: Вакансии с ИИ, агрегатор vibejobs.ru
+    posts_per_day: 20
+    angular: unknown
+    notes: "AI-трек 30.11: прошёл 1 из 20 за сутки, подходит 0. Краткое описание + ссылка vibejobs.ru"
+    checked: 2026-11-30
+
+  - handle: workayte
+    status: reserve  # AI-разработчиков почти нет
+    tier: normal
+    topic: Все IT, в основном РФ
+    posts_per_day: 2.4
+    angular: rare
+    notes: "AI-трек 30.11: прошёл 1 из 20 за 8 дней, подходит 0. Полный текст; много аналитиков и 1С. Был один пост про Angular JS"
+    checked: 2026-11-30
+
+  - handle: it_vacancer
+    status: reserve  # почти всё — дайджесты из одних названий
+    tier: rare
+    topic: Все IT, дайджесты
+    posts_per_day: 0.5
+    angular: rare
+    notes: "AI-трек 30.11: прошли 0 из 20 за 38 дней. AI и Angular бывают строкой в дайджесте, текста вакансии нет"
+    checked: 2026-11-30
+
+  - handle: zerocode_jobs
+    status: rejected
+    reason: "Нерелевантен: заказы, маркетинг и вебинары; за 116 дней в AI-трек прошёл 1 из 20 (офис в Казани)"
+    topic: Зерокод и AI, заказы и вакансии
+    posts_per_day: 0.16
+    angular: false
+    checked: 2026-11-30
+
+  - handle: love_it_hate
+    status: rejected
+    reason: "Нерелевантен: блог про ИИ, вакансий на странице нет (0 из 17)"
+    checked: 2026-11-30
+
+  - handle: backend_job_geeklink
+    status: rejected
+    reason: "Неактивен: последний пост 2026-06-01"
+    checked: 2026-11-30
+
+  - handle: ai_engineer_jobs
+    status: unreadable
+    reason: "Веб-просмотр есть, но текст всех 20 постов скрыт («Please open Telegram to view this post»); ~38 постов в день"
+    topic: AI-инженеры, вайбкодеры, AI-автоматизаторы
+    checked: 2026-11-30
+
+  - handle: vakansii_ai
+    status: unreadable
+    reason: "t.me/s перенаправил на t.me/<name> (один запрос); канал, не группа, причина неизвестна"
+    topic: AI-вакансии, 14 тыс. подписчиков
+    checked: 2026-11-30
+
+  - handle: aiml_jobs
+    status: unreadable
+    reason: "Группа: t.me/s редиректит на t.me/<name>, без входа не прочитать"
+    checked: 2026-11-30

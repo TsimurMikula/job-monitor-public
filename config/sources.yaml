@@ -3,14 +3,15 @@
 habr:
   enabled: true
   # Поиск Хабра широкий (по «Angular» приходят и .NET, и QA) — лишнее отсекает префильтр.
-  queries: [Angular, NestJS]
+  # AI — для AI-трека: ~50 вакансий в выдаче, AI-фильтр проходят ~7 за 3 недели («вайбкодер» даёт 1 из них).
+  queries: [Angular, NestJS, AI]
   pause_seconds: [10, 40]
 
 telegram:
   enabled: true
   # Какие каналы читать и как часто (tier) — config/telegram_channels.yaml, только status: active.
   registry: config/telegram_channels.yaml
-  max_channels_per_run: 5
+  max_channels_per_run: 7
   pause_seconds: [15, 60]
 
 linkedin:

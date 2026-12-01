@@ -1,304 +1,264 @@
 [
  {
-  "key": "telegram:angular_jobs_feed/2150",
+  "key": "telegram:1",
   "expected": "no",
   "why": "Angular, удалёнка, но опыт 8+ лет",
   "vacancy": {
    "source": "telegram",
-   "source_id": "angular_jobs_feed/2150",
-   "url": "https://t.me/angular_jobs_feed/2150",
+   "source_id": "1",
+   "url": "https://example.com/vacancy/1",
    "title": "Senior Frontend Developer — Angular & TypeScript",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "#вакансия #Frontend #Angular #удаленка\n\nSenior Frontend Developer — Angular & TypeScript\n\nНазвание компании: NDLabs.dev\nФормат работы: удалёнка\nЗанятость: полная\nЗарплатная вилка: от 4k до 5k USD gross\n\nПривет!\nИщем опытного frontend-разработчика для создания и развития веб-приложений. Предстоит работать над архитектурой, удобством интерфейсов и производительностью вместе с командой.\n\nСтек: Angular 20+, TypeScript, RxJS, HTML5, CSS3/SCSS, Next.js.\n\nЧем предстоит заниматься:\n• Разрабатывать адаптивные интерфейсы и переиспользуемые UI-компоненты.\n• Интегрировать REST API, работать с авторизацией и состоянием приложения.\n• Участвовать в архитектурных решениях и оптимизировать производительность.\n• Писать unit- и интеграционные тесты, участвовать в code review.\n• Взаимодействовать с командой при планировании и реализации новых функций.\n\nЧто ожидаем:\n• От 8+ лет коммерческого опыта frontend-разработки на Angular.\n• Уверенное владение TypeScript, HTML5, CSS3/SCSS.\n• Хорошее знание RxJS, Observables и асинхронного программирования.\n• Опыт управления состоянием приложения и интеграции REST API.\n• Навыки написания тестов на Jasmine, Jest или аналогичных инструментах.\n• Опыт работы с Git, понимание CI/CD, принципов чистого кода и frontend-архитектуры.\nОпыт работы с NgRx, Auth0 / OAuth 2.0 / OIDC, Docker, Playwright или Cypress, опыт разработки enterprise SaaS.\n\nОбязательно минимум 4 часа пересечения с рабочим временем команды в США ежедневно. Часовой пояс команды — Eastern time. Коммуникация на проекте на русском языке.\n!! Не рассматриваем ребят с локацией РФ.\n\nрезюме + ссылка на линкедин в л.с.",
+   "text": "#вакансия #Frontend #Angular #удаленка\n\nSenior Frontend Developer — Angular & TypeScript\n\nНазвание компании: [скрыто]\nФормат работы: удалёнка\nЗанятость: полная\nЗарплатная вилка: от 4k до 5k USD gross\n\nПривет!\nИщем опытного frontend-разработчика для создания и развития веб-приложений. Предстоит работать над архитектурой, удобством интерфейсов и производительностью вместе с командой.\n\nСтек: Angular 20+, TypeScript, RxJS, HTML5, CSS3/SCSS, Next.js.\n\nЧем предстоит заниматься:\n• Разрабатывать адаптивные интерфейсы и переиспользуемые UI-компоненты.\n• Интегрировать REST API, работать с авторизацией и состоянием приложения.\n• Участвовать в архитектурных решениях и оптимизировать производительность.\n• Писать unit- и интеграционные тесты, участвовать в code review.\n• Взаимодействовать с командой при планировании и реализации новых функций.\n\nЧто ожидаем:\n• От 8+ лет коммерческого опыта frontend-разработки на Angular.\n• Уверенное владение TypeScript, HTML5, CSS3/SCSS.\n• Хорошее знание RxJS, Observables и асинхронного программирования.\n• Опыт управления состоянием приложения и интеграции REST API.\n• Навыки написания тестов на Jasmine, Jest или аналогичных инструментах.\n• Опыт работы с Git, понимание CI/CD, принципов чистого кода и frontend-архитектуры.\nОпыт работы с NgRx, Auth0 / OAuth 2.0 / OIDC, Docker, Playwright или Cypress, опыт разработки enterprise SaaS.\n\nОбязательно минимум 4 часа пересечения с рабочим временем команды в США ежедневно. Часовой пояс команды — Eastern time. Коммуникация на проекте на русском языке.\n!! Не рассматриваем ребят с локацией РФ.\n\nрезюме + ссылка на линкедин в л.с.",
    "posted_at": "2026-10-22T12:51:48+00:00",
    "skills": [],
-   "links": [
-    "http://NDLabs.dev/"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:angular_jobs_feed/2151",
+  "key": "telegram:2",
   "expected": "no",
   "why": "фулстек Angular + C# (бэкенд не из профиля), локация РФ, опыт от 5 лет",
   "vacancy": {
    "source": "telegram",
-   "source_id": "angular_jobs_feed/2151",
-   "url": "https://t.me/angular_jobs_feed/2151",
+   "source_id": "2",
+   "url": "https://example.com/vacancy/2",
    "title": "Fullstack-разработчик (Angular + C#)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "#вакансия #Fullstack #Angular #CSharp #Remote #Senior #РФ\n\nFullstack-разработчик (Angular + C#)\n\nОплата: 215-235К\nОпыт: от 5 лет опыта\nЗанятость: Full time\nЛокация: РФ\nФормат работы: удалённо\nКомпания: Codex-IT\nБыстрый выход на проект\n\nО проекте: Развитие виджета чата на WebView, интегрируемого на несколько поверхностей. Frontend — Angular, backend — C#.\n\nЗадачи:\n\n• Разработка frontend-части виджета чата на Angular и backend-части на C#\n• Реализация отправки файлов большого объёма (100 МБ+) напрямую в систему хранения\n• Интеграция виджета на несколько поверхностей через WebView\n• Проектирование взаимодействия frontend и backend через API\n• Оптимизация производительности и надёжности решений\n• Взаимодействие с командой разработки и тимлидом\n\nТребования:\n\n• Законченное высшее образование, опыт коммерческой разработки от 5 лет (в ПО/ИТ-продуктах — от 3 лет)\n• Angular — от 2 лет, C# — от 3 лет, fullstack-опыт (Angular + C#) — от 1 года\n• Понимание WebView и интеграции виджетов на несколько поверхностей\n• Опыт загрузки/отправки файлов большого объёма и работы с системами хранения\n• Понимание интеграции frontend и backend через API\n• Готовность к быстрому выходу (ASAP), отпуск не планируется ближайшие 3 месяца\n\nКонтакт: @recruiter",
+   "text": "#вакансия #Fullstack #Angular #CSharp #Remote #Senior #РФ\n\nFullstack-разработчик (Angular + C#)\n\nОплата: 215-235К\nОпыт: от 5 лет опыта\nЗанятость: Full time\nЛокация: РФ\nФормат работы: удалённо\nКомпания: [скрыто]\nБыстрый выход на проект\n\nО проекте: Развитие виджета чата на WebView, интегрируемого на несколько поверхностей. Frontend — Angular, backend — C#.\n\nЗадачи:\n\n• Разработка frontend-части виджета чата на Angular и backend-части на C#\n• Реализация отправки файлов большого объёма (100 МБ+) напрямую в систему хранения\n• Интеграция виджета на несколько поверхностей через WebView\n• Проектирование взаимодействия frontend и backend через API\n• Оптимизация производительности и надёжности решений\n• Взаимодействие с командой разработки и тимлидом\n\nТребования:\n\n• Законченное высшее образование, опыт коммерческой разработки от 5 лет (в ПО/ИТ-продуктах — от 3 лет)\n• Angular — от 2 лет, C# — от 3 лет, fullstack-опыт (Angular + C#) — от 1 года\n• Понимание WebView и интеграции виджетов на несколько поверхностей\n• Опыт загрузки/отправки файлов большого объёма и работы с системами хранения\n• Понимание интеграции frontend и backend через API\n• Готовность к быстрому выходу (ASAP), отпуск не планируется ближайшие 3 месяца\n\nКонтакт: @recruiter",
    "posted_at": "2026-10-22T13:28:57+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:forfrontend/7428",
+  "key": "telegram:3",
   "expected": "no",
   "why": "чистый бэкенд, офис/гибрид в Варшаве",
   "vacancy": {
    "source": "telegram",
-   "source_id": "forfrontend/7428",
-   "url": "https://t.me/forfrontend/7428",
+   "source_id": "3",
+   "url": "https://example.com/vacancy/3",
    "title": "Senior Backend Developer (Node.js)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Senior Backend Developer (Node.js)\nGB2B is an international technology company that develops software and digital infrastructure for the online gaming and iGaming industry.\nOn-site / hybrid (Warsaw, Poland).\nMore details in Ira Sakovich's post on LinkedIn.",
+   "text": "Senior Backend Developer (Node.js)\n[скрыто] is an international technology company that develops software and digital infrastructure for the online gaming and iGaming industry.\nOn-site / hybrid (Warsaw, Poland).\nMore details in Ira Sakovich's post on LinkedIn.",
    "posted_at": "2026-10-19T15:41:57+00:00",
    "skills": [],
-   "links": [
-    "https://lnkd.in/p/eXwUDYqB"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:forfrontend/7436",
+  "key": "telegram:4",
   "expected": "no",
   "why": "инженер данных, офис в Петербурге",
   "vacancy": {
    "source": "telegram",
-   "source_id": "forfrontend/7436",
-   "url": "https://t.me/forfrontend/7436",
+   "source_id": "4",
+   "url": "https://example.com/vacancy/4",
    "title": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)\nв Смарт Геймс Девелопмент — разработчик мобильных игр и приложений, включая жанры «три-в-ряд», головоломки и симуляторы.\nОфис (Санкт-Петербург). Гибкое начало рабочего дня.\nОписание вакансии на GeekJob.ru",
+   "text": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)\nв [скрыто] — разработчик мобильных игр и приложений, включая жанры «три-в-ряд», головоломки и симуляторы.\nОфис (Санкт-Петербург). Гибкое начало рабочего дня.\nОписание вакансии на GeekJob.ru",
    "posted_at": "2026-10-21T17:58:58+00:00",
    "skills": [],
-   "links": [
-    "https://geekjob.ru/vacancy/6ad8a20f4e10b221c2017dc1"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:forfrontend/7437",
+  "key": "telegram:5",
   "expected": "pass",
   "why": "Middle Frontend, удалёнка; фреймворк и английский не указаны",
   "vacancy": {
    "source": "telegram",
-   "source_id": "forfrontend/7437",
-   "url": "https://t.me/forfrontend/7437",
+   "source_id": "5",
+   "url": "https://example.com/vacancy/5",
    "title": "Middle Frontend Engineer",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Middle Frontend Engineer\nMad Devs is a full-stack team specializing in developing and administering large-scale IT products across diverse industries.\nRemote work. Flexible working hours.\nJob description.\nCompany's post on LinkedIn.",
+   "text": "Middle Frontend Engineer\n[скрыто] is a full-stack team specializing in developing and administering large-scale IT products across diverse industries.\nRemote work. Flexible working hours.\nJob description.\nCompany's post on LinkedIn.",
    "posted_at": "2026-10-22T16:07:58+00:00",
    "skills": [],
-   "links": [
-    "https://maddevs.io/careers/middle-frontend-engineer/",
-    "https://lnkd.in/p/em9fWCpf"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_remote/25172",
+  "key": "telegram:6",
   "expected": "pass",
   "why": "JS-разработчик, указан только город Никосия, формат и фреймворк не указаны (решение пользователя: только город -> Возможно)",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_remote/25172",
-   "url": "https://t.me/frontend_remote/25172",
+   "source_id": "6",
+   "url": "https://example.com/vacancy/6",
    "title": "JavaScript Software Developer II",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "🏢 JavaScript Software Developer II\n📍 Location: 🌍 Nicosia, Cyprus\n\n📅 Published: 23 October 2026\n\n🏢 Company: Aylo Careers\n📝 Description: Established in 2004, we are a tech pioneer offering world-class adult entertainment and games on some of the internet’s safest and most popular platforms. With the support of an international team of dynamic and collaborative innovators, we are on a mission to enable safe user experiences and empowe…\n\n💵 Salary: Not specified\n\n🌐 Source: Greenhouse/Aylo\n\n👉 APPLY NOW",
+   "text": "🏢 JavaScript Software Developer II\n📍 Location: 🌍 Nicosia, Cyprus\n\n📅 Published: 23 October 2026\n\n🏢 Company: [скрыто]\n📝 Description: Established in 2004, we are a tech pioneer offering world-class adult entertainment and games on some of the internet’s safest and most popular platforms. With the support of an international team of dynamic and collaborative innovators, we are on a mission to enable safe user experiences and empowe…\n\n💵 Salary: Not specified\n\n🌐 Source: Greenhouse/[скрыто]\n\n👉 APPLY NOW",
    "posted_at": "2026-10-23T12:28:25+00:00",
    "skills": [],
-   "links": [
-    "https://job-boards.greenhouse.io/aylo/jobs/8908971002"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_remote/25176",
+  "key": "telegram:7",
   "expected": "no",
   "why": "Salesforce/AWS, нет фреймворка из стека",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_remote/25176",
-   "url": "https://t.me/frontend_remote/25176",
+   "source_id": "7",
+   "url": "https://example.com/vacancy/7",
    "title": "Sr. Developer, AI and Agentforce",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "💼 Sr. Developer, AI and Agentforce\n\n📝 Job Details:\n💼 Position: Sr. Developer, AI and Agentforce\n🏢 Company: NeuraFlash\n🌍 Location: Remote\n📁 Category: Software Engineer\n🛠️ Skills: JAVASCRIPT, AWS, GCP, SALESFORCE\nApply now: https://www.remoteitjobs.app/job/neuraflash-sr-developer-ai-and-agentforce-remote\n\n👉 APPLY via Telegram",
+   "text": "💼 Sr. Developer, AI and Agentforce\n\n📝 Job Details:\n💼 Position: Sr. Developer, AI and Agentforce\n🏢 Company: [скрыто]\n🌍 Location: Remote\n📁 Category: Software Engineer\n🛠️ Skills: JAVASCRIPT, AWS, GCP, SALESFORCE\nApply now: [скрыто]\n\n👉 APPLY via Telegram",
    "posted_at": "2026-10-23T12:41:59+00:00",
    "skills": [],
-   "links": [
-    "https://www.remoteitjobs.app/job/neuraflash-sr-developer-ai-and-agentforce-remote",
-    "https://t.me/remoteitjobs_app/8756"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_remote/25185",
+  "key": "telegram:8",
   "expected": "pass",
   "why": "AI fullstack, указан только город Москва, стек и формат не указаны (решение пользователя: только город -> Возможно)",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_remote/25185",
-   "url": "https://t.me/frontend_remote/25185",
+   "source_id": "8",
+   "url": "https://example.com/vacancy/8",
    "title": "AI-разработчик (fullstack, Claude Code / Cursor)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "💼 AI-разработчик (fullstack, Claude Code / Cursor)\n📍 Location: 🇷🇺 Москва\n\n📅 Published: 23 October 2026\n\n⌛️ Experience: От 1 года до 3 лет\n\n🏢 Company: Сайбертех\n📝 Description: Реализация функциональности по бизнес-задачам: от постановки до вывода в production.  Разработка  с ...\n\n💵 Salary: from 100000 RUR\n\n👉 APPLY NOW",
+   "text": "💼 AI-разработчик (fullstack, Claude Code / Cursor)\n📍 Location: 🇷🇺 Москва\n\n📅 Published: 23 October 2026\n\n⌛️ Experience: От 1 года до 3 лет\n\n🏢 Company: [скрыто]\n📝 Description: Реализация функциональности по бизнес-задачам: от постановки до вывода в production.  Разработка  с ...\n\n💵 Salary: from 100000 RUR\n\n👉 APPLY NOW",
    "posted_at": "2026-10-23T14:21:51+00:00",
    "skills": [],
-   "links": [
-    "https://hh.ru/vacancy/138797900"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_remote/25186",
+  "key": "telegram:9",
   "expected": "no",
   "why": "фулстек с Python-бэкендом, удалёнка только из РФ",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_remote/25186",
-   "url": "https://t.me/frontend_remote/25186",
+   "source_id": "9",
+   "url": "https://example.com/vacancy/9",
    "title": "Senior Fullstack инженер (AI)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "🎯 Senior Fullstack инженер (AI)\n📍 Location: 🇷🇺 Remote (Russia)\n\n📅 Published: 23 October 2026\n\n🏢 Company: Lucky Hunter\n📝 Description: Senior Fullstack инженер (AI): Развитие продукта в сфере ортодонтии по всему стеку — от Python-бэкен...\n\n💵 Salary: 250 000 – 350 000 ₽\n\n👉 APPLY NOW",
+   "text": "🎯 Senior Fullstack инженер (AI)\n📍 Location: 🇷🇺 Remote (Russia)\n\n📅 Published: 23 October 2026\n\n🏢 Company: [скрыто]\n📝 Description: Senior Fullstack инженер (AI): Развитие продукта в сфере ортодонтии по всему стеку — от Python-бэкен...\n\n💵 Salary: 250 000 – 350 000 ₽\n\n👉 APPLY NOW",
    "posted_at": "2026-10-23T14:35:46+00:00",
    "skills": [],
-   "links": [
-    "https://hirify.me/jobs/1308369-1308369-senior-fullstack-inzener-ai"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_remote/25187",
+  "key": "telegram:10",
   "expected": "no",
   "why": "фулстек, удалёнка только из Великобритании",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_remote/25187",
-   "url": "https://t.me/frontend_remote/25187",
+   "source_id": "10",
+   "url": "https://example.com/vacancy/10",
    "title": "Senior Fullstack Developer (AI)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "🎯 Senior Fullstack Developer (AI)\n📍 Location: 🌍 Remote (United Kingdom)\n\n📅 Published: 23 October 2026\n\n🏢 Company: Pearson Carter\n📝 Description: Senior Fullstack Developer (AI): Building and enhancing web applications, desktop software, and clou...\n\n💵 Salary: 70 000 – 85 000 £\n\n💡 Don't want to pay Hirify? Search this job on the company's LinkedIn job board\n\n👉 APPLY NOW",
+   "text": "🎯 Senior Fullstack Developer (AI)\n📍 Location: 🌍 Remote (United Kingdom)\n\n📅 Published: 23 October 2026\n\n🏢 Company: [скрыто]\n📝 Description: Senior Fullstack Developer (AI): Building and enhancing web applications, desktop software, and clou...\n\n💵 Salary: 70 000 – 85 000 £\n\n💡 Don't want to pay Hirify? Search this job on the company's LinkedIn job board\n\n👉 APPLY NOW",
    "posted_at": "2026-10-23T14:52:14+00:00",
    "skills": [],
-   "links": [
-    "https://www.linkedin.com/company/pearson-carter/people/",
-    "https://www.linkedin.com/company/pearson-carter/jobs/",
-    "https://hirify.me/jobs/1308425-1308425-senior-fullstack-developer-ai"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:habr_career/76201",
+  "key": "telegram:11",
   "expected": "no",
   "why": "подборка ссылок, не вакансия",
   "vacancy": {
    "source": "telegram",
-   "source_id": "habr_career/76201",
-   "url": "https://t.me/habr_career/76201",
+   "source_id": "11",
+   "url": "https://example.com/vacancy/11",
    "title": "Вакансии в разработке на Хабр Карьере.",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Вакансии в разработке на Хабр Карьере.\n\nАрхитектор-аналитик КХД в Top Selection. Можно удаленно. 320 000 — 340 000 ₽.\n\nМладший программист 1С в Первый Бит. Санкт-Петербург.\n\nAI-инженер / Fullstack-разработчик AI-решений в SM Lab. Можно удаленно. Москва.\n\nСистемный архитектор в группу Астра. Можно удаленно. Москва.\n\nSoftware engineer (Go\\Python) в МТС Web Services. Можно удаленно.\n\nБольше вакансий\n\n#development",
+   "text": "Вакансии в разработке на Хабр Карьере.\n\nАрхитектор-аналитик КХД в [скрыто]. Можно удаленно. 320 000 — 340 000 ₽.\n\nМладший программист 1С в [скрыто]. Санкт-Петербург.\n\nAI-инженер / Fullstack-разработчик AI-решений в [скрыто]. Можно удаленно. Москва.\n\nСистемный архитектор в [скрыто]. Можно удаленно. Москва.\n\nSoftware engineer (Go\\Python) в [скрыто]. Можно удаленно.\n\nБольше вакансий\n\n#development",
    "posted_at": "2026-10-23T08:19:58+00:00",
    "skills": [],
-   "links": [
-    "https://u.habr.com/5tzMH",
-    "https://u.habr.com/sGR8B",
-    "https://u.habr.com/pajet",
-    "https://u.habr.com/RMwFR",
-    "https://u.habr.com/KYxsJ",
-    "https://u.habr.com/e4HXw"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:javascript_jobs_feed/44428",
+  "key": "telegram:12",
   "expected": "pass",
   "why": "Middle/Senior JS, удалёнка; одна строка, остального не видно",
   "vacancy": {
    "source": "telegram",
-   "source_id": "javascript_jobs_feed/44428",
-   "url": "https://t.me/javascript_jobs_feed/44428",
-   "title": "Вакансия Middle/Senior JavaScript Developer в It-bench, от $2 000 до $3 500, удаленка, фуллтайм",
-   "company": "Вакансии за 22 октября",
+   "source_id": "12",
+   "url": "https://example.com/vacancy/12",
+   "title": "Вакансия Middle/Senior JavaScript Developer в [скрыто], от $2 000 до $3 500, удаленка, фуллтайм",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "☀️ Вакансии за 22 октября\n\n💼 Вакансия Middle/Senior JavaScript Developer в It-bench, от $2 000 до $3 500, удаленка, фуллтайм",
+   "text": "☀️ [скрыто]\n\n💼 Вакансия Middle/Senior JavaScript Developer в [скрыто], от $2 000 до $3 500, удаленка, фуллтайм",
    "posted_at": "2026-10-23T05:01:33+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/javascript_jobs/909227"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:javascript_jobs_feed/44446",
+  "key": "telegram:13",
   "expected": "no",
   "why": "офис на Кипре, релокация",
   "vacancy": {
    "source": "telegram",
-   "source_id": "javascript_jobs_feed/44446",
-   "url": "https://t.me/javascript_jobs_feed/44446",
-   "title": "Вакансия Full-stack AI Engineer в TrafficStars, от 5 000 до 6 000 €, г. Лимасол, Кипр, релокейт, офис, фуллтайм",
+   "source_id": "13",
+   "url": "https://example.com/vacancy/13",
+   "title": "Вакансия Full-stack AI Engineer в [скрыто], от 5 000 до 6 000 €, г. Лимасол, Кипр, релокейт, офис, фуллтайм",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "🔥 Вакансия Full-stack AI Engineer в TrafficStars, от 5 000 до 6 000 €, г. Лимасол, Кипр, релокейт, офис, фуллтайм\n\n⭐ Современный прикладной AI-стек без воды: MCP-серверы, OpenRouter, Trigger.dev и evaluation\n⭐ Необычная задача: ревьюить код и проверять PR не только живых людей, но и самих AI-агентов\n⭐ Прозрачные условия: внятная зарплатная вилка (5000-6000 € на руки) и понятная роль внутреннего IDP-продукта",
+   "text": "🔥 Вакансия Full-stack AI Engineer в [скрыто], от 5 000 до 6 000 €, г. Лимасол, Кипр, релокейт, офис, фуллтайм\n\n⭐ Современный прикладной AI-стек без воды: MCP-серверы, OpenRouter, Trigger.dev и evaluation\n⭐ Необычная задача: ревьюить код и проверять PR не только живых людей, но и самих AI-агентов\n⭐ Прозрачные условия: внятная зарплатная вилка (5000-6000 € на руки) и понятная роль внутреннего IDP-продукта",
    "posted_at": "2026-10-23T13:32:07+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/javascript_jobs/909457",
-    "http://Trigger.dev/"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:job_react/5867",
+  "key": "telegram:14",
   "expected": "pass",
   "why": "фронтенд JS+PHP, упомянут Angular, удалёнка, 3–6 лет; спорно (PHP, «ведущий»), но лучше лишняя",
   "vacancy": {
    "source": "telegram",
-   "source_id": "job_react/5867",
-   "url": "https://t.me/job_react/5867",
+   "source_id": "14",
+   "url": "https://example.com/vacancy/14",
    "title": "Ведущий фронтенд (frontend) разработчик/программист (JS, PHP, web)",
-   "company": "СевенТест, НТЦ",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#senior #300k #удаленка #гибрид #офис\n\nСевенТест, НТЦ\nВедущий фронтенд (frontend) разработчик/программист (JS, PHP, web)\nот 264 500 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Разработка Web-frontend с использованием JS и PHP\n-Поддержка текущих версий ПО\n-Участие (и руководство) в тестировании и сопровождении ПО\n\n☑️ Наши пожелания к кандидатам\n-Знание PHP\n-Знание всех современных технологий разработки web приложений (React, Angular)\n-Опыт работы с SQL\n-Высшее техническое образование\n-Знание систем контроля версий\n-ответственность и порядочность\n-стремление развиваться и развивать\n-умение решать задачи быстро и без потери качества\n-умение четко аргументировать свою позицию и готовность нести ответственность за результат\n\nБудет плюсом:\n-Знакомство с TypeScript или ECMAScript\n-Опыт работы с CMS Drupal\n\nКонтакты: hr@example.com\n\nReact Job  в Telegram | в VK | в Max",
+   "text": "#senior #300k #удаленка #гибрид #офис\n\n[скрыто]\nВедущий фронтенд (frontend) разработчик/программист (JS, PHP, web)\nот 264 500 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Разработка Web-frontend с использованием JS и PHP\n-Поддержка текущих версий ПО\n-Участие (и руководство) в тестировании и сопровождении ПО\n\n☑️ Наши пожелания к кандидатам\n-Знание PHP\n-Знание всех современных технологий разработки web приложений (React, Angular)\n-Опыт работы с SQL\n-Высшее техническое образование\n-Знание систем контроля версий\n-ответственность и порядочность\n-стремление развиваться и развивать\n-умение решать задачи быстро и без потери качества\n-умение четко аргументировать свою позицию и готовность нести ответственность за результат\n\nБудет плюсом:\n-Знакомство с TypeScript или ECMAScript\n-Опыт работы с CMS Drupal\n\nКонтакты: hr@example.com\n\nReact Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-18T15:10:15+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/job_react",
-    "https://vk.com/react_job",
-    "https://max.ru/job_react"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:job_react/5878",
+  "key": "telegram:15",
   "expected": "no",
   "why": "реклама мок-собеседований",
   "vacancy": {
    "source": "telegram",
-   "source_id": "job_react/5878",
-   "url": "https://t.me/job_react/5878",
+   "source_id": "15",
+   "url": "https://example.com/vacancy/15",
    "title": "Мок-собеседование с Senior Frontend из бигтеха за 2000 ₽ вместо 7900 ₽",
    "company": null,
    "location": null,
@@ -306,261 +266,197 @@
    "text": "🚀 Мок-собеседование с Senior Frontend из бигтеха за 2000 ₽ вместо 7900 ₽\n\nДа, это не просто еще один созвон, где тебе задают вопросы. Это возможность проверить себя до реального собеса и понять, что мешает выйти на следующий грейд 😎\n\nМок пригодится, если ты ищешь работу, хочешь вырасти в грейде или проверить свои знания перед техническим интервью\n\nЧто внутри:\n📂 60 минут технических вопросов и задач, которые встречаются на собеседованиях\n📂 Подробный фидбек: что получилось хорошо, где потерял баллы и что стоит подтянуть\n\nПосле мока сможешь самостоятельно разобрать обратную связь или проработать слабые места с ментором. Так будет проще закрыть пробелы и подготовиться к следующему грейду и росту зарплаты.\n\nМок проходит в рамках менторской программы Шортката. У нас 150+ менторов из Авито, Сбера, VK, WB, Uber и Booking, а наши менти получили уже 500+ офферов\n\n🔥 Открыли всего 50 мест по специальной цене 2000 ₽ вместо 7900 ₽\n\nДля записи переходи в бота → @recruiter\n\nРеклама.\nО рекламодателе.",
    "posted_at": "2026-10-23T07:10:10+00:00",
    "skills": [],
-   "links": [
-    "https://shortcut.education/?utm_source=telegram&amp;utm_medium=influence&amp;utm_campaign=mock2000_frontend_10_23_2026&amp;utm_content=job_react",
-    "https://t.me/recruiter?start=mock2000_frontend_job_react_10_23_2026",
-    "https://ord.vk.com/adv_info?erid=2VtzqvTPAeH"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6088",
+  "key": "telegram:16",
   "expected": "no",
   "why": "фулстек ASP.NET + Angular: бэкенд не из профиля",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6088",
-   "url": "https://t.me/JScript_jobs/6088",
-   "title": "FullStack-разработчик (ASP.NET, Angular 17, TypeScript) (проект Лоцман: PLM)",
-   "company": "АСКОН",
+   "source_id": "16",
+   "url": "https://example.com/vacancy/16",
+   "title": "FullStack-разработчик (ASP.NET, Angular 17, TypeScript) (проект [скрыто])",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#middle #удаленка\n\nАСКОН\nFullStack-разработчик (ASP.NET, Angular 17, TypeScript) (проект Лоцман: PLM)\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-разработка прикладных веб-приложений для ЛОЦМАН:PLM с использованием ASP.NET, Angular 17 и TypeScript\n-написание чистого, поддерживаемого кода в соответствии с техническими заданиями\n-покрытие кода модульными тестами для обеспечения качества\n-участие в code review и работа в команде\n\n☑️ Наши пожелания к кандидатам\n-опыт коммерческой разработки в стеке ASP.NET, Angular 2+ (от 3 лет)\n-уверенное владение C#, TypeScript, RxJS\n-понимание принципов модульного тестирования\n-высшее профильное образование\n\nКонтакты: hr@example.com / Telegram @recruiter\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#middle #удаленка\n\n[скрыто]\nFullStack-разработчик (ASP.NET, Angular 17, TypeScript) (проект [скрыто])\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-разработка прикладных веб-приложений для [скрыто] с использованием ASP.NET, Angular 17 и TypeScript\n-написание чистого, поддерживаемого кода в соответствии с техническими заданиями\n-покрытие кода модульными тестами для обеспечения качества\n-участие в code review и работа в команде\n\n☑️ Наши пожелания к кандидатам\n-опыт коммерческой разработки в стеке ASP.NET, Angular 2+ (от 3 лет)\n-уверенное владение C#, TypeScript, RxJS\n-понимание принципов модульного тестирования\n-высшее профильное образование\n\nКонтакты: hr@example.com / Telegram @recruiter\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-17T07:10:05+00:00",
    "skills": [],
-   "links": [
-    "http://ASP.NET/",
-    "http://ASP.NET/",
-    "http://ASP.NET/",
-    "https://t.me/recruiter",
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6089",
+  "key": "telegram:17",
   "expected": "pass",
-  "why": "Альфа-Банк, фронтенд, «React, Vue.js или Angular», удалёнка, 3–6 лет",
+  "why": "[скрыто], фронтенд, «React, Vue.js или Angular», удалёнка, 3–6 лет",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6089",
-   "url": "https://t.me/JScript_jobs/6089",
+   "source_id": "17",
+   "url": "https://example.com/vacancy/17",
    "title": "Frontend-разработчик (процессы обработки и защиты ПДн)",
-   "company": "Альфа-Банк. ИТ-специалисты",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#middle #удаленка\n\nАльфа-Банк. ИТ-специалисты\nFrontend-разработчик (процессы обработки и защиты ПДн)\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разрабатывать пользовательские интерфейсы и веб-приложения\n-Проектировать архитектуру клиентской части приложений\n-Обеспечивать безопасность клиентских приложений (Secure Coding)\n-Интегрировать фронтенд с backend-сервисами и API\n-Оптимизировать производительность и доступность интерфейсов\n-Сопровождать и развивать существующие фронтенд-решения\n-Разрабатывать комплексные технические задания, спецификации оборудования, требования к системам автоматизации\n-Участвовать в полном цикле внедрения автоматизированных решений: от тестирования до ввода в эксплуатацию\n-Обеспечивать поддержку и развитие внедренных автоматизированных систем\n-Готовить отчетность по эффективности автоматизации и планам развития\n\n☑️ Наши пожелания к кандидатам\n-Языки программирования: Продвинутый уровень JavaScript (ES6+), TypeScript (строгая типизация). Понимание/event loop, асинхронности\n-Фреймворки и библиотеки: Глубокое знание React, Vue.js или Angular. Опыт работы с Next.js/Nuxt.js (SSR/SSG)\n-Управление состоянием: Redux (Toolkit), MobX, Pinia, Vuex или Zustand. Понимание потоков данных в приложении\n-Верстка и UI: HTML5, CSS3 (SCSS/LESS/SASS). CSS-in-JS (Styled Components, Emotion) или Tailwind CSS. Адаптивность, Grid/Flexbox\n-Инструменты сборки: Webpack, Vite, Babel, ESLint, Prettier. Настройка оптимизации сборки и код-сплиттинга\n-Тестирование: Unit-тесты (Jest, Vitest). E2E тесты (Cypress, Playwright, Selenium). Snapshot тестирование\n-Безопасность и Сеть: Знание OWASP Top 10 (клиентская часть). HTTP/HTTPS, REST, GraphQL, WebSockets. Работа с Cookies, LocalStorage, SessionStorage\n-Инфраструктура: Git (flow, rebase). CI/CD пайплайны для фронтенда. Docker (базовое понимание для локальной среды)\n-Методологии: Agile/Scrum, Kanban. Работа в Jira/Confluence. Взаимодействие с дизайнерами (Figma) и аналитиками\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#middle #удаленка\n\n[скрыто]\nFrontend-разработчик (процессы обработки и защиты ПДн)\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разрабатывать пользовательские интерфейсы и веб-приложения\n-Проектировать архитектуру клиентской части приложений\n-Обеспечивать безопасность клиентских приложений (Secure Coding)\n-Интегрировать фронтенд с backend-сервисами и API\n-Оптимизировать производительность и доступность интерфейсов\n-Сопровождать и развивать существующие фронтенд-решения\n-Разрабатывать комплексные технические задания, спецификации оборудования, требования к системам автоматизации\n-Участвовать в полном цикле внедрения автоматизированных решений: от тестирования до ввода в эксплуатацию\n-Обеспечивать поддержку и развитие внедренных автоматизированных систем\n-Готовить отчетность по эффективности автоматизации и планам развития\n\n☑️ Наши пожелания к кандидатам\n-Языки программирования: Продвинутый уровень JavaScript (ES6+), TypeScript (строгая типизация). Понимание/event loop, асинхронности\n-Фреймворки и библиотеки: Глубокое знание React, Vue.js или Angular. Опыт работы с Next.js/Nuxt.js (SSR/SSG)\n-Управление состоянием: Redux (Toolkit), MobX, Pinia, Vuex или Zustand. Понимание потоков данных в приложении\n-Верстка и UI: HTML5, CSS3 (SCSS/LESS/SASS). CSS-in-JS (Styled Components, Emotion) или Tailwind CSS. Адаптивность, Grid/Flexbox\n-Инструменты сборки: Webpack, Vite, Babel, ESLint, Prettier. Настройка оптимизации сборки и код-сплиттинга\n-Тестирование: Unit-тесты (Jest, Vitest). E2E тесты (Cypress, Playwright, Selenium). Snapshot тестирование\n-Безопасность и Сеть: Знание OWASP Top 10 (клиентская часть). HTTP/HTTPS, REST, GraphQL, WebSockets. Работа с Cookies, LocalStorage, SessionStorage\n-Инфраструктура: Git (flow, rebase). CI/CD пайплайны для фронтенда. Docker (базовое понимание для локальной среды)\n-Методологии: Agile/Scrum, Kanban. Работа в Jira/Confluence. Взаимодействие с дизайнерами (Figma) и аналитиками\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-17T15:10:05+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6095",
+  "key": "telegram:18",
   "expected": "no",
   "why": "бэкенд Java/Node, junior, офис Москва/СПб",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6095",
-   "url": "https://t.me/JScript_jobs/6095",
+   "source_id": "18",
+   "url": "https://example.com/vacancy/18",
    "title": "Backend-разработчик (Java Spring / Node.js)",
-   "company": "HeadStart",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#junior #300k #офис\n\nHeadStart\nBackend-разработчик (Java Spring / Node.js)\nот 3000 до 3500 $\nПолная занятость\nФормат работы: офис (Москва, Санкт-Петербург)\n\n☑️ Чем предстоит заниматься\n-Разрабатывать и поддерживать серверную логику на Java Spring и Node.js\n-Проектировать схемы БД, оптимизировать запросы, работать с транзакциями, индексами и масштабируемостью (PostgreSQL, ClickHouse)\n-Строить ETL/ELT-пайплайны, писать аналитические запросы, агрегации и материализованные представления в Data Warehouse\n-Проектировать highload-архитектуры, подбирая оптимальные решения под конкретную нагрузку и объём данных\n-Ускорять разработку с помощью AI-IDE и ассистентов (Cursor, Codex, Claude Code), контролируя качество результата\n\n☑️ Наши пожелания к кандидатам\n-Уверенное владение Java Spring и Node.js\n-Практический опыт работы с PostgreSQL и ClickHouse\n-Хорошее знание структур данных и алгоритмов, умение выбирать решения под нагрузку\n-Практический опыт с ORM, понимание их ограничений при высоких нагрузках и умение писать raw SQL при необходимости\n-Опыт работы с очередями (RabbitMQ, Bull, Kafka) и кешированием (Redis), включая стратегии инвалидации кеша\n-Опыт использования AI-инструментов в разработке (Cursor, Codex, Claude Code)\n-Не боитесь ответственности и нетривиальных задач, доводите работу до результата\n\nБудет плюсом:\n-понимание context engineering и умение грамотно формулировать промты\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#junior #300k #офис\n\n[скрыто]\nBackend-разработчик (Java Spring / Node.js)\nот 3000 до 3500 $\nПолная занятость\nФормат работы: офис (Москва, Санкт-Петербург)\n\n☑️ Чем предстоит заниматься\n-Разрабатывать и поддерживать серверную логику на Java Spring и Node.js\n-Проектировать схемы БД, оптимизировать запросы, работать с транзакциями, индексами и масштабируемостью (PostgreSQL, ClickHouse)\n-Строить ETL/ELT-пайплайны, писать аналитические запросы, агрегации и материализованные представления в Data Warehouse\n-Проектировать highload-архитектуры, подбирая оптимальные решения под конкретную нагрузку и объём данных\n-Ускорять разработку с помощью AI-IDE и ассистентов (Cursor, Codex, Claude Code), контролируя качество результата\n\n☑️ Наши пожелания к кандидатам\n-Уверенное владение Java Spring и Node.js\n-Практический опыт работы с PostgreSQL и ClickHouse\n-Хорошее знание структур данных и алгоритмов, умение выбирать решения под нагрузку\n-Практический опыт с ORM, понимание их ограничений при высоких нагрузках и умение писать raw SQL при необходимости\n-Опыт работы с очередями (RabbitMQ, Bull, Kafka) и кешированием (Redis), включая стратегии инвалидации кеша\n-Опыт использования AI-инструментов в разработке (Cursor, Codex, Claude Code)\n-Не боитесь ответственности и нетривиальных задач, доводите работу до результата\n\nБудет плюсом:\n-понимание context engineering и умение грамотно формулировать промты\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-19T15:10:06+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6097",
+  "key": "telegram:19",
   "expected": "no",
   "why": "React",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6097",
-   "url": "https://t.me/JScript_jobs/6097",
+   "source_id": "19",
+   "url": "https://example.com/vacancy/19",
    "title": "Frontend-разработчик (React)",
-   "company": "WILIX",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#middle #200k #удаленка\n\nWILIX\nFrontend-разработчик (React)\nдо 220 000 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разработка клиентской части сложных корпоративных и продуктовых систем на React\n-Участие в проектировании архитектуры и реализации новых модулей\n-Оптимизация производительности существующих систем\n-Написание unit, integration и e2e тестов\n\n☑️ Наши пожелания к кандидатам\n-Уверенное знание React (от 3 лет коммерческого опыта)\n-TypeScript, ES6+\n-Git\n-Redux, MobX или другие state-менеджеры\n-Опыт работы с REST API\n-HTML5, CSS и препроцессоры (LESS / SASS / Stylus)\n-Опыт работы с Webpack, Babel, Yarn/Npm\n-Навыки работы с CI/CD (понимание процессов сборки и деплоя, умение самостоятельно исправить упавший пайплайн в GitLab CI / Jenkins)\n-Использование ИИ-инструментов в разработке (Cline, Kilo, Copilot и аналоги) для ускорения работы, генерации шаблонного кода, тестов и рефакторинга\n-Нахождение на территории РФ\n-Высшее профильное (техническое) образование\n\nБудет плюсом:\n-Опыт работы в микрофронтовой архитектуре\n-Опыт работы с другими фреймворками (React Native, Angular, Vue)\n-Опыт работы с UI-библиотеками (например, Ant Design)\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#middle #200k #удаленка\n\n[скрыто]\nFrontend-разработчик (React)\nдо 220 000 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разработка клиентской части сложных корпоративных и продуктовых систем на React\n-Участие в проектировании архитектуры и реализации новых модулей\n-Оптимизация производительности существующих систем\n-Написание unit, integration и e2e тестов\n\n☑️ Наши пожелания к кандидатам\n-Уверенное знание React (от 3 лет коммерческого опыта)\n-TypeScript, ES6+\n-Git\n-Redux, MobX или другие state-менеджеры\n-Опыт работы с REST API\n-HTML5, CSS и препроцессоры (LESS / SASS / Stylus)\n-Опыт работы с Webpack, Babel, Yarn/Npm\n-Навыки работы с CI/CD (понимание процессов сборки и деплоя, умение самостоятельно исправить упавший пайплайн в GitLab CI / Jenkins)\n-Использование ИИ-инструментов в разработке (Cline, Kilo, Copilot и аналоги) для ускорения работы, генерации шаблонного кода, тестов и рефакторинга\n-Нахождение на территории РФ\n-Высшее профильное (техническое) образование\n\nБудет плюсом:\n-Опыт работы в микрофронтовой архитектуре\n-Опыт работы с другими фреймворками (React Native, Angular, Vue)\n-Опыт работы с UI-библиотеками (например, Ant Design)\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-20T07:10:04+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6098",
+  "key": "telegram:20",
   "expected": "no",
   "why": "Qt/C++, руководство группой",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6098",
-   "url": "https://t.me/JScript_jobs/6098",
+   "source_id": "20",
+   "url": "https://example.com/vacancy/20",
    "title": "Старший разработчик frontend, Qt",
-   "company": "СевенТест, НТЦ",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#senior #200k #удаленка #гибрид #офис\n\nСевенТест, НТЦ\nСтарший разработчик frontend, Qt\nот 224 900 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Разработка frontend с использованием Qt\n-Поддержка текущих версий ПО\n-Участие в тестировании и сопровождении ПО\n-Руководство небольшой группой разработчиков\n\n☑️ Наши пожелания к кандидатам\n-Отличное знание С++, включая последние изменения стандарта\n-Отличное владение алгоритмами и структурами данных\n-Понимание MVC\n-Английский на уровне чтения технической документации\n-Опыт работы с Git\n-Опыт работы в Linux\n-Опыт работы в MSVS\n-Понимание принципов CI / CD\n-Опыт руководства группой разработчиков от 2-х человек\n-Высшее техническое образование\n-ответственность и порядочность\n-стремление развиваться и развивать\n-умение решать задачи быстро и без потери качества\n-умение четко аргументировать свою позицию и готовность нести ответственность за результат\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#senior #200k #удаленка #гибрид #офис\n\n[скрыто]\nСтарший разработчик frontend, Qt\nот 224 900 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Разработка frontend с использованием Qt\n-Поддержка текущих версий ПО\n-Участие в тестировании и сопровождении ПО\n-Руководство небольшой группой разработчиков\n\n☑️ Наши пожелания к кандидатам\n-Отличное знание С++, включая последние изменения стандарта\n-Отличное владение алгоритмами и структурами данных\n-Понимание MVC\n-Английский на уровне чтения технической документации\n-Опыт работы с Git\n-Опыт работы в Linux\n-Опыт работы в MSVS\n-Понимание принципов CI / CD\n-Опыт руководства группой разработчиков от 2-х человек\n-Высшее техническое образование\n-ответственность и порядочность\n-стремление развиваться и развивать\n-умение решать задачи быстро и без потери качества\n-умение четко аргументировать свою позицию и готовность нести ответственность за результат\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-20T15:10:11+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6105",
+  "key": "telegram:21",
   "expected": "no",
   "why": "чистый бэкенд на Node.js",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6105",
-   "url": "https://t.me/JScript_jobs/6105",
+   "source_id": "21",
+   "url": "https://example.com/vacancy/21",
    "title": "Backend-разработчик (TypeScript/Node.js)",
-   "company": "AYA Group",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#middle #удаленка\n\nAYA Group\nBackend-разработчик (TypeScript/Node.js)\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разрабатывать сервисы карт, счетов, операций, подписок, реферальной системы и комиссий — от схемы данных до API и фоновых обработчиков\n-Работать с денежной логикой в PostgreSQL: разбираться в функциях и триггерах, сохранять инварианты балансов, проектировать транзакции, блокировки, индексы и безопасные миграции\n-Развивать обработчики Kafka и Pub/Sub: обеспечивать идемпотентность, дедупликацию, корректные повторы и восстановление после частичных сбоев\n-Поддерживать общий Kafka controller и прикладные событийные потоки\n-Развивать GraphQL и REST API, а также события WebSocket. Сохранять обратную совместимость с независимо выпускаемыми клиентскими приложениями\n-Интегрироваться с карточными, KYC, крипто- и почтовыми провайдерами, обрабатывать вебхуки и корректно разбирать случаи, когда результат внешнего вызова неизвестен\n-Вести подсистему целиком: уточнять бизнес-правила, проектировать решение, выпускать его, проверять результат и документировать важные сценарии\n-Планировать изменения схемы и данных без остановки критичных production-сценариев\n-Разбирать инциденты на уровне приложения по цепочке API → БД → очередь → провайдер и безопасно восстанавливать незавершённые операции\n-Участвовать в code review и технических решениях; вместе с QA улучшать проверки, с frontend и mobile согласовывать контракты\n\n☑️ Наши пожелания к кандидатам\n-От 4 лет коммерческой backend-разработки на TypeScript/Node.js. Опыт Bun полезен, но не обязателен\n-Сильный PostgreSQL: SQL руками, планы запросов, индексы, транзакции, блокировки и уровни изоляции; умение разбираться в большой существующей схеме\n-Опыт с PL/pgSQL, триггерами и хранимыми функциями либо готовность быстро освоить этот слой. База данных здесь не только хранит данные: в ней реализована часть денежных правил\n-Понимание систем с денежным состоянием: проводки и двойная запись, удержания, статусы операций, мультивалютность, конвертации, точность округлений, сверка и компенсация\n-Опыт с Kafka, Pub/Sub или RabbitMQ: at-least-once доставка, повторная обработка, дедупликация и понимание границ между очередью, БД и внешним сервисом\n-Опыт GraphQL и/или REST. Плюсом будет schema-first подход и кодогенерация типов\n-Умение безопасно менять живую систему: сохранять обратную совместимость, планировать порядок миграции и деплоя, ограничивать rollout и проверять результат после выпуска\n-Самостоятельность: способность получить задачу в бизнес-терминах, уточнить недостающие правила, спроектировать решение и довести его до production\n-Инженерная аккуратность: строгая типизация, статический анализ, тесты в наиболее рискованных местах, понятные сценарии проверки и актуальная документация\n-Умение расследовать сбои по конкретным идентификаторам и данным, отделять факт от гипотезы и не повторять денежную или внешнюю операцию без сверки результата\n\nБудет плюсом:\n-ClickHouse, GCP Cloud Run, Pub/Sub и Cloud Functions, Docker, GitLab CI, Redis, WebSocket, Sentry, опыт в финтехе или криптопродуктах\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#middle #удаленка\n\n[скрыто]\nBackend-разработчик (TypeScript/Node.js)\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разрабатывать сервисы карт, счетов, операций, подписок, реферальной системы и комиссий — от схемы данных до API и фоновых обработчиков\n-Работать с денежной логикой в PostgreSQL: разбираться в функциях и триггерах, сохранять инварианты балансов, проектировать транзакции, блокировки, индексы и безопасные миграции\n-Развивать обработчики Kafka и Pub/Sub: обеспечивать идемпотентность, дедупликацию, корректные повторы и восстановление после частичных сбоев\n-Поддерживать общий Kafka controller и прикладные событийные потоки\n-Развивать GraphQL и REST API, а также события WebSocket. Сохранять обратную совместимость с независимо выпускаемыми клиентскими приложениями\n-Интегрироваться с карточными, KYC, крипто- и почтовыми провайдерами, обрабатывать вебхуки и корректно разбирать случаи, когда результат внешнего вызова неизвестен\n-Вести подсистему целиком: уточнять бизнес-правила, проектировать решение, выпускать его, проверять результат и документировать важные сценарии\n-Планировать изменения схемы и данных без остановки критичных production-сценариев\n-Разбирать инциденты на уровне приложения по цепочке API → БД → очередь → провайдер и безопасно восстанавливать незавершённые операции\n-Участвовать в code review и технических решениях; вместе с QA улучшать проверки, с frontend и mobile согласовывать контракты\n\n☑️ Наши пожелания к кандидатам\n-От 4 лет коммерческой backend-разработки на TypeScript/Node.js. Опыт Bun полезен, но не обязателен\n-Сильный PostgreSQL: SQL руками, планы запросов, индексы, транзакции, блокировки и уровни изоляции; умение разбираться в большой существующей схеме\n-Опыт с PL/pgSQL, триггерами и хранимыми функциями либо готовность быстро освоить этот слой. База данных здесь не только хранит данные: в ней реализована часть денежных правил\n-Понимание систем с денежным состоянием: проводки и двойная запись, удержания, статусы операций, мультивалютность, конвертации, точность округлений, сверка и компенсация\n-Опыт с Kafka, Pub/Sub или RabbitMQ: at-least-once доставка, повторная обработка, дедупликация и понимание границ между очередью, БД и внешним сервисом\n-Опыт GraphQL и/или REST. Плюсом будет schema-first подход и кодогенерация типов\n-Умение безопасно менять живую систему: сохранять обратную совместимость, планировать порядок миграции и деплоя, ограничивать rollout и проверять результат после выпуска\n-Самостоятельность: способность получить задачу в бизнес-терминах, уточнить недостающие правила, спроектировать решение и довести его до production\n-Инженерная аккуратность: строгая типизация, статический анализ, тесты в наиболее рискованных местах, понятные сценарии проверки и актуальная документация\n-Умение расследовать сбои по конкретным идентификаторам и данным, отделять факт от гипотезы и не повторять денежную или внешнюю операцию без сверки результата\n\nБудет плюсом:\n-ClickHouse, GCP Cloud Run, Pub/Sub и Cloud Functions, Docker, GitLab CI, Redis, WebSocket, Sentry, опыт в финтехе или криптопродуктах\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-22T07:10:10+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JScript_jobs/6110",
+  "key": "telegram:22",
   "expected": "no",
   "why": "QA-автоматизация, не разработка",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JScript_jobs/6110",
-   "url": "https://t.me/JScript_jobs/6110",
+   "source_id": "22",
+   "url": "https://example.com/vacancy/22",
    "title": "Middle Automation QA Engineer (JS/TS)",
-   "company": "Научсофт",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#middle #удаленка #гибрид #офис\n\nНаучсофт\nMiddle Automation QA Engineer (JS/TS)\nОпыт работы: 1–3 года\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Develop, maintain, and improve automated tests using Playwright and TypeScript\n-Extend and improve the existing test automation framework\n-Create and maintain automated UI, API, and end-to-end tests\n-Analyze requirements and identify scenarios suitable for automation\n-Prepare and maintain test data\n-Investigate failed automated tests and identify root causes\n-Improve automation coverage, stability, and maintainability\n-Participate in code reviews and follow established automation standards and best practices\n-Integrate and maintain automated tests within CI/CD pipelines\n-Use AI-powered tools to support test development, debugging, analysis, and maintenance\n-Collaborate closely with manual QA engineers, developers, Product Managers, and other team members\n-Participate in technical discussions and contribute ideas for improving QA automation processes\n\n☑️ Наши пожелания к кандидатам\n-2+ years of practical experience in test automation\n-Strong hands-on experience with TypeScript / JavaScript\n-Practical experience with Playwright or strong experience with another modern web automation framework and willingness to work with Playwright\n-Good understanding of web services and API principles REST / SOAP + practical experience with them\n-Practical experience with OpenAPI / Swagger documentation and Postman or similar tools\n-Good understanding of test automation principles and framework structure\n-Experience with API testing\n-Experience with end-to-end testing of web applications\n-Understanding of CI/CD principles and experience running automated tests in CI/CD pipelines\n-Good knowledge of software testing principles, techniques, and methodologies\n-Ability to analyze automated test failures and troubleshoot issues independently\n-Experience working with Git and code review processes\n-Practical experience using AI tools such as Claude, ChatGPT, Copilot, or similar as part of daily engineering activities\n-Proactive approach, attention to quality, and willingness to improve existing automation solutions\n-English level B2 or higher\n\nБудет плюсом:\n-Experience with WireMock or similar mocking tools\n-Experience with Docker and Kubernetes\n-Experience with AWS / EKS\n-Experience with Bitbucket Pipelines\n-Understanding of PHP-based applications\n-Experience testing microservice-based systems and complex integrations\n-Experience working with relational databases such as MySQL or PostgreSQL\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
+   "text": "#middle #удаленка #гибрид #офис\n\n[скрыто]\nMiddle Automation QA Engineer (JS/TS)\nОпыт работы: 1–3 года\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Develop, maintain, and improve automated tests using Playwright and TypeScript\n-Extend and improve the existing test automation framework\n-Create and maintain automated UI, API, and end-to-end tests\n-Analyze requirements and identify scenarios suitable for automation\n-Prepare and maintain test data\n-Investigate failed automated tests and identify root causes\n-Improve automation coverage, stability, and maintainability\n-Participate in code reviews and follow established automation standards and best practices\n-Integrate and maintain automated tests within CI/CD pipelines\n-Use AI-powered tools to support test development, debugging, analysis, and maintenance\n-Collaborate closely with manual QA engineers, developers, Product Managers, and other team members\n-Participate in technical discussions and contribute ideas for improving QA automation processes\n\n☑️ Наши пожелания к кандидатам\n-2+ years of practical experience in test automation\n-Strong hands-on experience with TypeScript / JavaScript\n-Practical experience with Playwright or strong experience with another modern web automation framework and willingness to work with Playwright\n-Good understanding of web services and API principles REST / SOAP + practical experience with them\n-Practical experience with OpenAPI / Swagger documentation and Postman or similar tools\n-Good understanding of test automation principles and framework structure\n-Experience with API testing\n-Experience with end-to-end testing of web applications\n-Understanding of CI/CD principles and experience running automated tests in CI/CD pipelines\n-Good knowledge of software testing principles, techniques, and methodologies\n-Ability to analyze automated test failures and troubleshoot issues independently\n-Experience working with Git and code review processes\n-Practical experience using AI tools such as Claude, ChatGPT, Copilot, or similar as part of daily engineering activities\n-Proactive approach, attention to quality, and willingness to improve existing automation solutions\n-English level B2 or higher\n\nБудет плюсом:\n-Experience with WireMock or similar mocking tools\n-Experience with Docker and Kubernetes\n-Experience with AWS / EKS\n-Experience with Bitbucket Pipelines\n-Understanding of PHP-based applications\n-Experience testing microservice-based systems and complex integrations\n-Experience working with relational databases such as MySQL or PostgreSQL\n\nКонтакты: hr@example.com\n\nJavaScript Job  в Telegram | в VK | в Max",
    "posted_at": "2026-10-23T10:10:05+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JScript_jobs",
-    "https://vk.com/javascript_job",
-    "https://max.ru/JScript_jobs"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jsdevjob/2485",
+  "key": "telegram:23",
   "expected": "no",
   "why": "реклама менторства",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jsdevjob/2485",
-   "url": "https://t.me/jsdevjob/2485",
+   "source_id": "23",
+   "url": "https://example.com/vacancy/23",
    "title": "711 собесдований и 51 оффер получили наши ученики за лето",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "711 собесдований и 51 оффер получили наши ученики за лето\n\n- 370k -> Инфра, облачный провайдер\n- 235k -> Крупный банк\n- 220k -> Fullstack в офис, в регионе\n- 371k + премии ->  бигтех e-commerce, удаленка\n- 250k ->  Vue удаленка\n- 200k ->  Angular удаленка\n- 160k ->  React удаленка\n- 240k ->  Vue, удаленка\n\nи другие.... + 11 оффер за сентябрь за сентябрь\n\n👋 Привет, я Тихон — действующий Frontend-разработчик и ментор. За руку довожу до оффера в Big Tech и не бросаю на испытательном сроке. Вокруг меня собралось целое комьюнити из фронтендеров.\n\nВ нашем канале много ценного для разработчиков по подготовке к собесам👇\n\nПолные разборы реальных собеседований: Сбер, VK, OZON, M-Video, Evrone, еще раз OZON, IT One, Trading View, МТС, Лантан, ДОМ.РФ\n\nСборники вопросов по темам:\nКибербезопасность на собеседовании\nВсе вопросы по React на собеседовании\nВсе вопросы по TypeScript на собеседовании\nКак решать задачи двумя указателями\nВопросы с Vue собеседований\nВопросы по сетям и методологиям с 200 собесов\nВопросы по JS с 200 собесов\nКакие задачи спрашивают на livecoding чаще\n\nПолезные посты:\nJob-борды для поиска работы\nЗапись нашего самого кринжового собеса\nНовый HTTP метод QUERY\n\nКак я прохожу собесы:\nОффер 260к на Go в Empoycity\nОффер 300к на Go в \"Системная интеграция\"\nОтжал 390 gross + 25% премии в Иннотех\nОффер на лида 415 gross + 20% премии в ПСБ\n\n🏆Статистика по рынку:\nИюль, Июнь, Май, Апрель, Март\n\nА еще каждый четверг у нас проходят полезные стримы с решениями задач и разборами резюме)\n\nПодписывайся 👇\nfrontend_punks\n\nРеклама, erid: 2W5zFHdHWKT ИП Галактионов Тихон Витальевич, ИНН 771618975809",
+   "text": "711 собесдований и 51 оффер получили наши ученики за лето\n\n- 370k -> Инфра, облачный провайдер\n- 235k -> Крупный банк\n- 220k -> Fullstack в офис, в регионе\n- 371k + премии ->  бигтех e-commerce, удаленка\n- 250k ->  Vue удаленка\n- 200k ->  Angular удаленка\n- 160k ->  React удаленка\n- 240k ->  Vue, удаленка\n\nи другие.... + 11 оффер за сентябрь за сентябрь\n\n👋 Привет, я Тихон — действующий Frontend-разработчик и ментор. За руку довожу до оффера в Big Tech и не бросаю на испытательном сроке. Вокруг меня собралось целое комьюнити из фронтендеров.\n\nВ нашем канале много ценного для разработчиков по подготовке к собесам👇\n\nПолные разборы реальных собеседований: Сбер, VK, OZON, M-Video, [скрыто], еще раз OZON, IT One, Trading View, МТС, Лантан, ДОМ.РФ\n\nСборники вопросов по темам:\nКибербезопасность на собеседовании\nВсе вопросы по React на собеседовании\nВсе вопросы по TypeScript на собеседовании\nКак решать задачи двумя указателями\nВопросы с Vue собеседований\nВопросы по сетям и методологиям с 200 собесов\nВопросы по JS с 200 собесов\nКакие задачи спрашивают на livecoding чаще\n\nПолезные посты:\nJob-борды для поиска работы\nЗапись нашего самого кринжового собеса\nНовый HTTP метод QUERY\n\nКак я прохожу собесы:\nОффер 260к на Go в Empoycity\nОффер 300к на Go в \"Системная интеграция\"\nОтжал 390 gross + 25% премии в Иннотех\nОффер на лида 415 gross + 20% премии в [скрыто]\n\n🏆Статистика по рынку:\nИюль, Июнь, Май, Апрель, Март\n\nА еще каждый четверг у нас проходят полезные стримы с решениями задач и разборами резюме)\n\nПодписывайся 👇\nfrontend_punks\n\nРеклама, erid: 2W5zFHdHWKT ИП Галактионов Тихон Витальевич, ИНН [скрыто]",
    "posted_at": "2026-09-29T06:03:02+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jsdevjob/2499",
+  "key": "telegram:24",
   "expected": "pass",
   "why": "фулстек Node.js + Angular (бэкенд из профиля), удалёнка",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jsdevjob/2499",
-   "url": "https://t.me/jsdevjob/2499",
-   "title": "Selectel ищет fullstack-разработчика на Node.js и Angular для ИИ-роутера",
+   "source_id": "24",
+   "url": "https://example.com/vacancy/24",
+   "title": "[скрыто] ищет fullstack-разработчика на Node.js и Angular для ИИ-роутера",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Selectel ищет fullstack-разработчика на Node.js и Angular для ИИ-роутера\nЗарплата не указана\nУдалённо · география работы не уточнена\n\nИИ-роутер объединяет доступ к разным поставщикам языковых моделей. В задачах — подключать новых провайдеров, приводить запросы и ответы к общему формату, переключать трафик при сбоях и учитывать расход токенов.\n\nСерверная часть написана на TypeScript и Node.js, интерфейсы — на Angular. Предстоит развивать публичное API, работать с ключами и доступами клиентов, создавать экраны аналитики расходов и статистики запросов.\n\nТребования:\n— опыт серверной разработки на TypeScript и Node.js;\n— знание асинхронного JavaScript и обработки ошибок;\n— опыт проектирования REST API и интеграции внешних HTTP API;\n— понимание потоковой передачи данных через SSE или чанки;\n— работа с базами данных и разработка SPA на Angular.\n\nОпыт с Docker, Kubernetes и бессерверными платформами будет плюсом.\n\nКомпания предлагает гибкое начало дня до 12:00, ДМС со стоматологией с первого дня и годовую премию до 15% суммарного оклада за год. Указан релокационный бонус, но направление переезда и доступные страны удалённой работы нужно уточнять.\n\nПодробнее и откликнуться на Хабр Карьере\n\nА избранные IT-вакансии вы найдёте в нашем канале IT Job Hub\n\nГлубокие разборы и практика по фронтенду @recruiter",
+   "text": "[скрыто] ищет fullstack-разработчика на Node.js и Angular для ИИ-роутера\nЗарплата не указана\nУдалённо · география работы не уточнена\n\nИИ-роутер объединяет доступ к разным поставщикам языковых моделей. В задачах — подключать новых провайдеров, приводить запросы и ответы к общему формату, переключать трафик при сбоях и учитывать расход токенов.\n\nСерверная часть написана на TypeScript и Node.js, интерфейсы — на Angular. Предстоит развивать публичное API, работать с ключами и доступами клиентов, создавать экраны аналитики расходов и статистики запросов.\n\nТребования:\n— опыт серверной разработки на TypeScript и Node.js;\n— знание асинхронного JavaScript и обработки ошибок;\n— опыт проектирования REST API и интеграции внешних HTTP API;\n— понимание потоковой передачи данных через SSE или чанки;\n— работа с базами данных и разработка SPA на Angular.\n\nОпыт с Docker, Kubernetes и бессерверными платформами будет плюсом.\n\nКомпания предлагает гибкое начало дня до 12:00, ДМС со стоматологией с первого дня и годовую премию до 15% суммарного оклада за год. Указан релокационный бонус, но направление переезда и доступные страны удалённой работы нужно уточнять.\n\nПодробнее и откликнуться на Хабр Карьере\n\nА избранные IT-вакансии вы найдёте в нашем канале IT Job Hub\n\nГлубокие разборы и практика по фронтенду @recruiter",
    "posted_at": "2026-10-22T09:00:33+00:00",
    "skills": [],
-   "links": [
-    "https://career.habr.com/vacancies/1000168967",
-    "https://t.me/recruiter",
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:rabotafrontend/560",
+  "key": "telegram:25",
   "expected": "no",
   "why": "Junior",
   "vacancy": {
    "source": "telegram",
-   "source_id": "rabotafrontend/560",
-   "url": "https://t.me/rabotafrontend/560",
+   "source_id": "25",
+   "url": "https://example.com/vacancy/25",
    "title": "Junior Frontend Developer (Angular)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Junior Frontend Developer (Angular)\n\nФормат: гибрид, удалённо по договорённости\nКомпания: Т-Банк\nЗП: от 160 000 ₽\nПолная занятость\n\n#hybrid #junior #fulltime #job\n\nОткликнуться: https://talanto.work/jobs/f0867996-e512-4cf1-8c6e-ba1cb6f255ab\n\nА перед отправкой резюме - проверьте его на ATS совместимость на updatecv.me",
+   "text": "Junior Frontend Developer (Angular)\n\nФормат: гибрид, удалённо по договорённости\nКомпания: [скрыто]\nЗП: от 160 000 ₽\nПолная занятость\n\n#hybrid #junior #fulltime #job\n\nОткликнуться: [скрыто]\n\nА перед отправкой резюме - проверьте его на ATS совместимость на updatecv.me",
    "posted_at": "2026-10-08T07:05:07+00:00",
    "skills": [],
-   "links": [
-    "https://talanto.work/jobs/f0867996-e512-4cf1-8c6e-ba1cb6f255ab",
-    "http://updatecv.me/"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:rabotafrontend/563",
+  "key": "telegram:26",
   "expected": "pass",
   "why": "Middle/Senior Full-Stack JS, удалёнка; стек не указан",
   "vacancy": {
    "source": "telegram",
-   "source_id": "rabotafrontend/563",
-   "url": "https://t.me/rabotafrontend/563",
+   "source_id": "26",
+   "url": "https://example.com/vacancy/26",
    "title": "Middle/Senior Full-Stack / AI JavaScript Developer",
    "company": null,
    "location": null,
@@ -568,145 +464,125 @@
    "text": "Middle/Senior Full-Stack / AI JavaScript Developer\n\n💰 $2 500 – 5 500\n\nMid · #remote",
    "posted_at": "2026-10-12T08:29:58+00:00",
    "skills": [],
-   "links": [
-    "https://talanto.work/jobs/c7ee1264-610f-41f3-827d-c31318e58348"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:rabotafrontend/573",
+  "key": "telegram:27",
   "expected": "pass",
   "why": "Senior JS, удалёнка; фреймворк не указан",
   "vacancy": {
    "source": "telegram",
-   "source_id": "rabotafrontend/573",
-   "url": "https://t.me/rabotafrontend/573",
+   "source_id": "27",
+   "url": "https://example.com/vacancy/27",
    "title": "Senior JavaScript разработчик",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Senior JavaScript разработчик\n\nФормат: удаленно\nЗарплата: от 500 000 до 750 000 ₽\nКомпания: United Developers\nПолная занятость\n\n#remote #fulltime\n\nОткликнуться: https://talanto.work/jobs/5bbdf629-7dac-486e-a2ec-ed72074c6e02\n\nА перед отправкой резюме - проверьте его на ATS совместимость на updatecv.me",
+   "text": "Senior JavaScript разработчик\n\nФормат: удаленно\nЗарплата: от 500 000 до 750 000 ₽\nКомпания: [скрыто]\nПолная занятость\n\n#remote #fulltime\n\nОткликнуться: [скрыто]\n\nА перед отправкой резюме - проверьте его на ATS совместимость на updatecv.me",
    "posted_at": "2026-10-13T13:04:56+00:00",
    "skills": [],
-   "links": [
-    "https://talanto.work/jobs/5bbdf629-7dac-486e-a2ec-ed72074c6e02",
-    "https://updatecv.me/?utm_source=tgbtm"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:rabotafrontend/575",
+  "key": "telegram:28",
   "expected": "pass",
-  "why": "Frontend, Касперский, удалёнка, middle; фреймворк не указан",
+  "why": "Frontend, [скрыто], удалёнка, middle; фреймворк не указан",
   "vacancy": {
    "source": "telegram",
-   "source_id": "rabotafrontend/575",
-   "url": "https://t.me/rabotafrontend/575",
+   "source_id": "28",
+   "url": "https://example.com/vacancy/28",
    "title": "Frontend Developer",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Frontend Developer\n\nФормат: удалённо\nКомпания: Касперский\nПолная занятость\n\n#remote #middle #fulltime\n\nОткликнуться: https://talanto.work/jobs/0d2a0185-582d-4216-8b1a-42a24f668d9f\n\nА перед отправкой резюме - проверьте его на ATS совместимость на updatecv.me",
+   "text": "Frontend Developer\n\nФормат: удалённо\nКомпания: [скрыто]\nПолная занятость\n\n#remote #middle #fulltime\n\nОткликнуться: [скрыто]\n\nА перед отправкой резюме - проверьте его на ATS совместимость на updatecv.me",
    "posted_at": "2026-10-19T15:08:01+00:00",
    "skills": [],
-   "links": [
-    "https://talanto.work/jobs/0d2a0185-582d-4216-8b1a-42a24f668d9f",
-    "https://updatecv.me/?utm_source=tgbtm"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:rabotafrontend/576",
+  "key": "telegram:29",
   "expected": "no",
   "why": "реклама подготовки к собеседованиям",
   "vacancy": {
    "source": "telegram",
-   "source_id": "rabotafrontend/576",
-   "url": "https://t.me/rabotafrontend/576",
+   "source_id": "29",
+   "url": "https://example.com/vacancy/29",
    "title": "FrontendOffer поможет пройти техсобесы",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "FrontendOffer поможет пройти техсобесы\n\nВы сейчас готовитесь к собеседованиям или уже проходите? Не чувствуете себя уверенно со всеми этими километровыми задачами на \"что выведет консоль\"? Давно не практиковались в лайвкодинге и боитесь налажать?\n\nПоиск работы - дело одинокое и неприятное, но мы справимся вместе.\n\n⚡ FrontendOffer - это:\n\n⚫бот со 100+ вопросами, консольными задачами и лайвкодингами с реальных собеседований от джуновского до сеньорного уровня;\n\n⚫эталонные ответы, подробные объяснения и дополнительные ресурсы для всех задач - можно выучить, что от тебя ждут или понять тему вглубь ;\n\n⚫коммьюнити, в котором проводят воркшопы и созвоны 3-4 раза в месяц, вместе тренируют решения задач, прожаривают резюме и помогают проходить собесы уверенно;\n\n📍Ближайшие ивенты коммьюнити:\n\n22 октября - прожарка технического опыта в резюме. Обсудим, как работают алгоритмы аггрегаторов в 26-м году, как собирать опыт, чтобы пройти ИИ-фильтры и как подать потом на собесах;\n\n28 октября - консольный блиц. Будем публично решать и разбирать сложные консольные задачи и нарабатывать уверенность с ними;\n\n🖤Почему мы:\n\nАвтор проекта, Наташа Давыдова, фронтенд-разработчик с 6+ годами коммерческого опыта, включая бигтехи.\n\nЯ расскажу и покажу, как расщелкивать хардовые и софтовые собесы, чтобы получать офферы с максимальным КПД.\n\n➡ Приходи к нам, решай задачи, вступай в коммьюнити. Тебе больше не придется бороться с рынком в одиночку.\n\nРеклама. ИП РАЙГОРОДСКИЙ Д.В. ИНН: 645395014681 erid:2W5zFGs63Bo",
+   "text": "FrontendOffer поможет пройти техсобесы\n\nВы сейчас готовитесь к собеседованиям или уже проходите? Не чувствуете себя уверенно со всеми этими километровыми задачами на \"что выведет консоль\"? Давно не практиковались в лайвкодинге и боитесь налажать?\n\nПоиск работы - дело одинокое и неприятное, но мы справимся вместе.\n\n⚡ FrontendOffer - это:\n\n⚫бот со 100+ вопросами, консольными задачами и лайвкодингами с реальных собеседований от джуновского до сеньорного уровня;\n\n⚫эталонные ответы, подробные объяснения и дополнительные ресурсы для всех задач - можно выучить, что от тебя ждут или понять тему вглубь ;\n\n⚫коммьюнити, в котором проводят воркшопы и созвоны 3-4 раза в месяц, вместе тренируют решения задач, прожаривают резюме и помогают проходить собесы уверенно;\n\n📍Ближайшие ивенты коммьюнити:\n\n22 октября - прожарка технического опыта в резюме. Обсудим, как работают алгоритмы аггрегаторов в 26-м году, как собирать опыт, чтобы пройти ИИ-фильтры и как подать потом на собесах;\n\n28 октября - консольный блиц. Будем публично решать и разбирать сложные консольные задачи и нарабатывать уверенность с ними;\n\n🖤Почему мы:\n\nАвтор проекта, Наташа Давыдова, фронтенд-разработчик с 6+ годами коммерческого опыта, включая бигтехи.\n\nЯ расскажу и покажу, как расщелкивать хардовые и софтовые собесы, чтобы получать офферы с максимальным КПД.\n\n➡ Приходи к нам, решай задачи, вступай в коммьюнити. Тебе больше не придется бороться с рынком в одиночку.\n\nРеклама. ИП РАЙГОРОДСКИЙ Д.В. ИНН: [скрыто] erid:2W5zFGs63Bo",
    "posted_at": "2026-10-21T12:02:22+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter",
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:rabotafrontend/577",
+  "key": "telegram:30",
   "expected": "pass",
   "why": "Frontend, удалёнка, middle; фреймворк не указан",
   "vacancy": {
    "source": "telegram",
-   "source_id": "rabotafrontend/577",
-   "url": "https://t.me/rabotafrontend/577",
+   "source_id": "30",
+   "url": "https://example.com/vacancy/30",
    "title": "Frontend-разработчик",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Frontend-разработчик\n\nФормат: удалённо\nЗарплата: 208 000 ₽\nКомпания: ГК Орбита\nПолная занятость\n\n#remote #middle #fulltime\n\nОткликнуться: https://talanto.work/jobs/05ddb296-6360-44ae-a4a6-6307d810443f\n\nПроверить резюме на прохождение ИИ фильтров можно тут: @recruiter",
+   "text": "Frontend-разработчик\n\nФормат: удалённо\nЗарплата: 208 000 ₽\nКомпания: [скрыто]\nПолная занятость\n\n#remote #middle #fulltime\n\nОткликнуться: [скрыто]\n\nПроверить резюме на прохождение ИИ фильтров можно тут: @recruiter",
    "posted_at": "2026-10-21T16:00:42+00:00",
    "skills": [],
-   "links": [
-    "https://talanto.work/jobs/05ddb296-6360-44ae-a4a6-6307d810443f",
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:YotolabFrontend/1291",
+  "key": "telegram:31",
   "expected": "no",
   "why": "Junior бэкенд",
   "vacancy": {
    "source": "telegram",
-   "source_id": "YotolabFrontend/1291",
-   "url": "https://t.me/YotolabFrontend/1291",
+   "source_id": "31",
+   "url": "https://example.com/vacancy/31",
    "title": "Junior Backend-разработчик",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Junior Backend-разработчик\nУдалённый формат 📍\nКомпания: Evrone\n\nEvrone - engineering-команда, которая разрабатывает backend-системы, AI-сервисы и web-продукты для стартапов и бизнеса из разных стран. Работаем с современным стеком и реальными коммерческими проектами.\n\nЗадачи:\nРазрабатывать и дорабатывать backend-логику\nРаботать с API и базами данных\nПоддерживать существующие сервисы\nРаботать в команде с разработчиками и DevOps\n\nСтек:\nPython / Node.js / Go\nPostgreSQL, REST API, Docker\n\nУсловия:\nЗарплата: 80 000 – 130 000₽\nНаставничество от senior-разработчиков на первых этапах\nРеальные проекты вместо “учебных задач”\nРост до Middle внутри команды\n\nТребования:\nБазовые знания backend-разработки\nПонимание API и работы БД\nБудет плюсом: GitHub, pet-проекты или стажировки и знание английского языка\n\nЕсли вы уже писали backend “для себя”, но хотите перейти на проекты с настоящими пользователями - отправляйте отклик и GitHub в личные сообщения Telegram:\n@recruiter",
+   "text": "Junior Backend-разработчик\nУдалённый формат 📍\nКомпания: [скрыто]\n\n[скрыто] - engineering-команда, которая разрабатывает backend-системы, AI-сервисы и web-продукты для стартапов и бизнеса из разных стран. Работаем с современным стеком и реальными коммерческими проектами.\n\nЗадачи:\nРазрабатывать и дорабатывать backend-логику\nРаботать с API и базами данных\nПоддерживать существующие сервисы\nРаботать в команде с разработчиками и DevOps\n\nСтек:\nPython / Node.js / Go\nPostgreSQL, REST API, Docker\n\nУсловия:\nЗарплата: 80 000 – 130 000₽\nНаставничество от senior-разработчиков на первых этапах\nРеальные проекты вместо “учебных задач”\nРост до Middle внутри команды\n\nТребования:\nБазовые знания backend-разработки\nПонимание API и работы БД\nБудет плюсом: GitHub, pet-проекты или стажировки и знание английского языка\n\nЕсли вы уже писали backend “для себя”, но хотите перейти на проекты с настоящими пользователями - отправляйте отклик и GitHub в личные сообщения Telegram:\n@recruiter",
    "posted_at": "2026-05-15T06:26:59+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:YotolabFrontend/1302",
+  "key": "telegram:32",
   "expected": "no",
   "why": "не вакансия: тестирование игры",
   "vacancy": {
    "source": "telegram",
-   "source_id": "YotolabFrontend/1302",
-   "url": "https://t.me/YotolabFrontend/1302",
+   "source_id": "32",
+   "url": "https://example.com/vacancy/32",
    "title": "Frontend-разработчики, нужен ваш профессиональный взгляд!",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "👨‍💻 Frontend-разработчики, нужен ваш профессиональный взгляд!\n\nМы только запустили Racing Rodeo — автомобильную карточную игру внутри Telegram Mini App.\n\nСейчас хотим проверить игру на реальных пользователях, найти ошибки и получить честную обратную связь.\n\nОсобенно интересно мнение frontend-разработчиков по таким пунктам:\n📱 адаптивность на разных устройствах;\n⚡️ скорость загрузки и производительность;\n🎨 интерфейс, анимации и удобство управления;\n🧩 корректность отображения внутри Telegram;\n🐞 баги, зависания и другие странности.\nТакже будем рады мнению об игре в целом: понятны ли механики, удобно ли играть и хочется ли возвращаться.\n\nЭто не вакансия и не тестовое задание — открытое тестирование игры.\n👉 Играть\n👉 Канал игры\n👉 Пост для обратной связи\n\nБудем рады любой обратной связи — даже если после неё разработчикам придётся переделывать половину интерфейса 😄",
+   "text": "👨‍💻 Frontend-разработчики, нужен ваш профессиональный взгляд!\n\nМы только запустили [скрыто] — автомобильную карточную игру внутри Telegram Mini App.\n\nСейчас хотим проверить игру на реальных пользователях, найти ошибки и получить честную обратную связь.\n\nОсобенно интересно мнение frontend-разработчиков по таким пунктам:\n📱 адаптивность на разных устройствах;\n⚡️ скорость загрузки и производительность;\n🎨 интерфейс, анимации и удобство управления;\n🧩 корректность отображения внутри Telegram;\n🐞 баги, зависания и другие странности.\nТакже будем рады мнению об игре в целом: понятны ли механики, удобно ли играть и хочется ли возвращаться.\n\nЭто не вакансия и не тестовое задание — открытое тестирование игры.\n👉 Играть\n👉 Канал игры\n👉 Пост для обратной связи\n\nБудем рады любой обратной связи — даже если после неё разработчикам придётся переделывать половину интерфейса 😄",
    "posted_at": "2026-07-14T19:30:53+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter",
-    "https://t.me/recruiter",
-    "https://t.me/RodeoRacing/8"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:YotolabFrontend/1313",
+  "key": "telegram:33",
   "expected": "pass",
   "why": "Angular Middle, удалёнка, от 3 лет",
   "vacancy": {
    "source": "telegram",
-   "source_id": "YotolabFrontend/1313",
-   "url": "https://t.me/YotolabFrontend/1313",
+   "source_id": "33",
+   "url": "https://example.com/vacancy/33",
    "title": "Frontend Angular Middle в международную IT-компанию",
    "company": null,
    "location": null,
@@ -714,24 +590,22 @@
    "text": "Frontend Angular Middle в международную IT-компанию\n\nКрупная международная IT-компания с интересными проектами.\n\n🔍 Требования\n- Коммерческий опыт разработки на Angular от 3 лет;\n- Опыт руководства задачами или небольшими командами;\n- Знание Angular 14–17, архитектуры, изменений между версиями и опыт миграции проектов;\n- Продвинутое владение TypeScript, включая utility types, метапрограммирование и оптимизацию типов;\n- Глубокое знание архитектурных паттернов Clean Architecture, FSM, CQRS;\n- Опыт проектирования крупных приложений и оптимизации структуры проекта;\n- Опыт работы с NgRx: эффекты, селекторы, store, оптимизация производительности и работа с большими объёмами данных;\n- Опыт интеграции с GraphQL и Apollo Client, WebSocket, SSR с Angular Universal и микросервисами;\n- Продвинутая работа с REST/GraphQL API, оптимизация запросов, кэширование, ретраи, пагинация и стриминг;\n- Опыт настройки сложных CI/CD с GitHub Actions и Jenkins, деплоя в облака и мониторинга.\n\n🕹 Условия\n- Зарплата: 100–160 тыс. рублей;\n- Удалённая работа;\n- Полная занятость;\n- График 5/2;\n- IT-аккредитация;\n- Возможность участвовать в интересном проекте и последующих проектах компании.\n\n📞 Контакты\n- Telegram: @recruiter",
    "posted_at": "2026-10-21T08:06:21+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "habr:1000168612",
+  "key": "habr:34",
   "expected": "pass",
   "why": "Angular Senior, удалёнка, опыт не менее 5 лет (5 — не больше 5)",
   "vacancy": {
    "source": "habr",
-   "source_id": "1000168612",
-   "url": "https://career.habr.com/vacancies/1000168612",
+   "source_id": "34",
+   "url": "https://example.com/vacancy/34",
    "title": "Angular-разработчик",
-   "company": "Top Selection",
+   "company": "[скрыто]",
    "location": null,
    "remote": true,
-   "text": "Компания «Top Selection» ищет хорошего специалиста на вакансию «Angular-разработчик». Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #JavaScript.\n\nНавыки: JavaScript. Квалификация: Senior. Специализации: Фулстек разработчик.\n🛠Требования:\nОпыт работы не менее 5 лет;\nВысокий уровень владения языком JavaScript;\nПрактический опыт разработки на Angular с использованием TypeScript;\nНавыки написания тестовых сценариев и реализации тестирования решений;\nОпыт работы с микросервисной архитектурой и подходами к построению микрофронтендов;\nУмение настраивать CI‑процессы; дополнительные преимущества — опыт работы с Nginx.",
+   "text": "Компания «[скрыто]» ищет хорошего специалиста на вакансию «Angular-разработчик». Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #JavaScript.\n\nНавыки: JavaScript. Квалификация: Senior. Специализации: Фулстек разработчик.\n🛠Требования:\nОпыт работы не менее 5 лет;\nВысокий уровень владения языком JavaScript;\nПрактический опыт разработки на Angular с использованием TypeScript;\nНавыки написания тестовых сценариев и реализации тестирования решений;\nОпыт работы с микросервисной архитектурой и подходами к построению микрофронтендов;\nУмение настраивать CI‑процессы; дополнительные преимущества — опыт работы с Nginx.",
    "posted_at": "2026-10-23T10:44:40+03:00",
    "skills": [
     "senior",
@@ -741,18 +615,18 @@
   }
  },
  {
-  "key": "habr:1000168967",
+  "key": "habr:35",
   "expected": "pass",
   "why": "фулстек Node.js + Angular (бэкенд из профиля), можно удалённо",
   "vacancy": {
    "source": "habr",
-   "source_id": "1000168967",
-   "url": "https://career.habr.com/vacancies/1000168967",
+   "source_id": "35",
+   "url": "https://example.com/vacancy/35",
    "title": "Fullstack-разработчик",
-   "company": "Selectel",
+   "company": "[скрыто]",
    "location": "Санкт-Петербург",
    "remote": true,
-   "text": "Компания «Selectel» ищет хорошего специалиста на вакансию «Fullstack-разработчик». Санкт-Петербург (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #Node.js, #TypeScript, #RESTfulAPI, #Angular.\n\nНавыки: Node.js, TypeScript, RESTful API, Angular. Специализации: Бэкенд разработчик.\nОсновные задачи\nПокрывать код тестами и участвовать в code review коллег\nВести техническую документацию: API-справки, схемы взаимодействия, инструкции по подключению новых провайдеров\nДекомпозировать и оценивать задачи, участвовать в планировании\nРазбирать баги и инциденты в своей зоне ответственности\nРазрабатывать и поддерживать backend продукта ИИ-роутер на TypeScript\nИнтегрировать новые LLM-провайдеры: унифицировать форматы запросов/ответов, поддерживать streaming, обрабатывать ошибки и лимиты\nРеализовывать маршрутизацию запросов между провайдерами: fallback, балансировку, обработку деградации\nУчитывать потребление: подсчёт токенов, квоты, лимиты, данные для биллинга\nПроектировать и развивать публичное API шлюза, поддерживать обратную совместимость\nУправлять ключами и доступами клиентов\nНастраивать логирование и метрики запросов, использовать инструменты для разбора инцидентов\nСоздавать интерфейсы аналитики: потребление токенов, расходы, статистику запросов\nСобирать экраны на базе внутреннего дизайн-бука\nРаботать с real-time обновлением данных\nМы ожидаем\nОпыт разработки backend на TypeScript\nОпыт работы с асинхронным JavaScript: event loop, promise chains, обработка ошибок в async-коде, отмена операций\nУмение работать с Git, code review, CI/CD\nОпыт разработки серверной части на Node.js\nОпыт проектирования REST API: версионирование, коды ответов, обратная совместимость, валидация входных данных\nОпыт работы с внешними HTTP API: ретраи, таймауты, идемпотентность, обработка нестабильных ответов\nПонимание работы со стримингом: SSE или чанки\nОпыт работы с базами данных: моделирование данных, понимание индексов и денормализации\nОпыт разработки SPA на Angular\nОпыт работы с состоянием приложения и асинхронными данными: загрузка, ошибки, гонки запросов, отмена\nПонимание вёрстки на уровне, достаточном для сборки экранов\nБудет плюсом\nОпыт работы с serverless / Backend as a Service: Firebase, Supabase, Cloudflare Workers, Vercel Functions, AWS Lambda\nОпыт работы с Docker, Kubernetes\nПро условия\nОформление в официально аккредитованную IT-компанию\nБелая заработная плата\nГодовая премия по результатам работы до 15% от суммарного оклада за 12 месяцев\n50 000 бонусных рублей на услуги компании ежегодно\nРелокационный бонус при переезде\nБесплатные обеды и кофе-брейки\nГибкое начало рабочего дня (до 12:00), удаленный формат работы\nПро здоровье и спорт\nЕжемесячная надбавка за некурение\nДМС + стоматология + офисный врач* (с первого дня работы)\nКомпенсация психологических консультаций: онлайн или в кабинете психолога\n50% оплата абонемента в фитнес-клуб и спортивный зал в офисе*\nВнутренние спортивные турниры, корпоративные тренировки и участие в спортивных мероприятиях (забеги, велозаезды, заплывы, «Гонка героев», кибертурниры)\nОфисный душ*\nПро досуг\nОбразовательные мероприятия (мастер-классы, лекции, квизы, экскурсии)\nТематические киновечера и регулярные вечера настолок (обожаем DnD и спортивную мафию!)\nPlayStation zone*, кикер и настольный теннис\nНесколько крупных тусовок в году, а также зимой ездим гонять на сноубордах и лыжах, а осенью в пейнтбол\nПро развитие\nОт 50% до 100% оплаты обучения английскому и еженедельные бесплатные разговорные клубы с носителями\nВнутренние обмены знаниями: lightning & thunder talks, Selectel MasterClass\nВнутренняя база знаний и курсов\nРекомендации по обучению и развитию\nПерсонализированный подход к обучению, возможность участия в конференциях по всему миру\nОнлайн-библиотека Alpina Digital\n*пока что только для питерского офиса",
+   "text": "Компания «[скрыто]» ищет хорошего специалиста на вакансию «Fullstack-разработчик». Санкт-Петербург (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #Node.js, #TypeScript, #RESTfulAPI, #Angular.\n\nНавыки: Node.js, TypeScript, RESTful API, Angular. Специализации: Бэкенд разработчик.\nОсновные задачи\nПокрывать код тестами и участвовать в code review коллег\nВести техническую документацию: API-справки, схемы взаимодействия, инструкции по подключению новых провайдеров\nДекомпозировать и оценивать задачи, участвовать в планировании\nРазбирать баги и инциденты в своей зоне ответственности\nРазрабатывать и поддерживать backend продукта ИИ-роутер на TypeScript\nИнтегрировать новые LLM-провайдеры: унифицировать форматы запросов/ответов, поддерживать streaming, обрабатывать ошибки и лимиты\nРеализовывать маршрутизацию запросов между провайдерами: fallback, балансировку, обработку деградации\nУчитывать потребление: подсчёт токенов, квоты, лимиты, данные для биллинга\nПроектировать и развивать публичное API шлюза, поддерживать обратную совместимость\nУправлять ключами и доступами клиентов\nНастраивать логирование и метрики запросов, использовать инструменты для разбора инцидентов\nСоздавать интерфейсы аналитики: потребление токенов, расходы, статистику запросов\nСобирать экраны на базе внутреннего дизайн-бука\nРаботать с real-time обновлением данных\nМы ожидаем\nОпыт разработки backend на TypeScript\nОпыт работы с асинхронным JavaScript: event loop, promise chains, обработка ошибок в async-коде, отмена операций\nУмение работать с Git, code review, CI/CD\nОпыт разработки серверной части на Node.js\nОпыт проектирования REST API: версионирование, коды ответов, обратная совместимость, валидация входных данных\nОпыт работы с внешними HTTP API: ретраи, таймауты, идемпотентность, обработка нестабильных ответов\nПонимание работы со стримингом: SSE или чанки\nОпыт работы с базами данных: моделирование данных, понимание индексов и денормализации\nОпыт разработки SPA на Angular\nОпыт работы с состоянием приложения и асинхронными данными: загрузка, ошибки, гонки запросов, отмена\nПонимание вёрстки на уровне, достаточном для сборки экранов\nБудет плюсом\nОпыт работы с serverless / Backend as a Service: Firebase, Supabase, Cloudflare Workers, Vercel Functions, AWS Lambda\nОпыт работы с Docker, Kubernetes\nПро условия\nОформление в официально аккредитованную IT-компанию\nБелая заработная плата\nГодовая премия по результатам работы до 15% от суммарного оклада за 12 месяцев\n50 000 бонусных рублей на услуги компании ежегодно\nРелокационный бонус при переезде\nБесплатные обеды и кофе-брейки\nГибкое начало рабочего дня (до 12:00), удаленный формат работы\nПро здоровье и спорт\nЕжемесячная надбавка за некурение\nДМС + стоматология + офисный врач* (с первого дня работы)\nКомпенсация психологических консультаций: онлайн или в кабинете психолога\n50% оплата абонемента в фитнес-клуб и спортивный зал в офисе*\nВнутренние спортивные турниры, корпоративные тренировки и участие в спортивных мероприятиях (забеги, велозаезды, заплывы, «Гонка героев», кибертурниры)\nОфисный душ*\nПро досуг\nОбразовательные мероприятия (мастер-классы, лекции, квизы, экскурсии)\nТематические киновечера и регулярные вечера настолок (обожаем DnD и спортивную мафию!)\nPlayStation zone*, кикер и настольный теннис\nНесколько крупных тусовок в году, а также зимой ездим гонять на сноубордах и лыжах, а осенью в пейнтбол\nПро развитие\nОт 50% до 100% оплаты обучения английскому и еженедельные бесплатные разговорные клубы с носителями\nВнутренние обмены знаниями: lightning & thunder talks, [скрыто] MasterClass\nВнутренняя база знаний и курсов\nРекомендации по обучению и развитию\nПерсонализированный подход к обучению, возможность участия в конференциях по всему миру\nОнлайн-библиотека Alpina Digital\n*пока что только для питерского офиса",
    "posted_at": "2026-10-21T17:08:33+03:00",
    "skills": [
     "Node.js",
@@ -764,159 +638,139 @@
   }
  },
  {
-  "key": "telegram:jsjobru/2075",
+  "key": "telegram:36",
   "expected": "pass",
-  "why": "Angular middle, ПСБ, удалённая",
+  "why": "Angular middle, [скрыто], удалённая",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jsjobru/2075",
-   "url": "https://t.me/jsjobru/2075",
+   "source_id": "36",
+   "url": "https://example.com/vacancy/36",
    "title": "Frontend-разработчик",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Frontend-разработчик\nБанк ПСБ, Москва\n\nПолный рабочий день - Удаленная\nз\\п: по договоренности\n\nО компании:\nВ ИТ‑командах банка ПСБ и дочерней ИТ‑компании ПСБ Лаб уже более 4000 сотрудников. Мы разрабатываем и внедряем финтех продукты и приложения для клиентов, сопровождаем сложные ИТ‑системы банка.\n\nЧто делать:\nРазработка на Angular SPA Web-приложения, компонентов UI-Kit, внутренних frontend-библиотек для ДБО и инфраструктуры разработки. Покрытие unit-тестами кода. Проработка архитектуры при решении задачи.\n\nРассматривают кандидатов уровня middle\n\njsJob.ru | #middle #Angular #JavaScript #TypeScript #Figma #Jest #SPA",
+   "text": "Frontend-разработчик\nБанк [скрыто], Москва\n\nПолный рабочий день - Удаленная\nз\\п: по договоренности\n\nО компании:\nВ ИТ‑командах банка [скрыто] и дочерней ИТ‑компании [скрыто] уже более 4000 сотрудников. Мы разрабатываем и внедряем финтех продукты и приложения для клиентов, сопровождаем сложные ИТ‑системы банка.\n\nЧто делать:\nРазработка на Angular SPA Web-приложения, компонентов UI-Kit, внутренних frontend-библиотек для ДБО и инфраструктуры разработки. Покрытие unit-тестами кода. Проработка архитектуры при решении задачи.\n\nРассматривают кандидатов уровня middle\n\njsJob.ru | #middle #Angular #JavaScript #TypeScript #Figma #Jest #SPA",
    "posted_at": "2026-09-30T07:28:21+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/jsjobru"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jsjobru/2082",
+  "key": "telegram:37",
   "expected": "no",
-  "why": "Winline, офис в Москве",
+  "why": "[скрыто], офис в Москве",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jsjobru/2082",
-   "url": "https://t.me/jsjobru/2082",
+   "source_id": "37",
+   "url": "https://example.com/vacancy/37",
    "title": "Frontend Developer",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Frontend Developer\nWinline, Москва\n\nПолный рабочий день - В офисе\nз\\п: по договоренности\n\nО компании:\nWINLINE является официальным спонсором ведущих спортивных профессиональных клубов, турнирных операторов киберспорта, и многих других сообществ.\n\nЧто делать:\nПоддержка существующих клиентских программных продуктов компании. Участие в проектировании новых модулей продуктов, расширению их функциональности. Выполнение код-ревью, рефакторинга, документации.\n\nРассматривают кандидатов уровня middle\n\njsJob.ru | #middle #TypeScript #JavaScript #Nodejs #Jest #RESTAPI #Angular #WebSockets",
+   "text": "Frontend Developer\n[скрыто], Москва\n\nПолный рабочий день - В офисе\nз\\п: по договоренности\n\nО компании:\n[скрыто] является официальным спонсором ведущих спортивных профессиональных клубов, турнирных операторов киберспорта, и многих других сообществ.\n\nЧто делать:\nПоддержка существующих клиентских программных продуктов компании. Участие в проектировании новых модулей продуктов, расширению их функциональности. Выполнение код-ревью, рефакторинга, документации.\n\nРассматривают кандидатов уровня middle\n\njsJob.ru | #middle #TypeScript #JavaScript #Nodejs #Jest #RESTAPI #Angular #WebSockets",
    "posted_at": "2026-10-09T09:05:34+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/jsjobru"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jsjobru/2086",
+  "key": "telegram:38",
   "expected": "no",
   "why": "подборка ссылок за неделю",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jsjobru/2086",
-   "url": "https://t.me/jsjobru/2086",
+   "source_id": "38",
+   "url": "https://example.com/vacancy/38",
    "title": "Новое за неделю",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Новое за неделю\n\nС другими вакансиями можете ознакомиться на сайте.\n\n⚡ Middle\n\nFrontend-разработчик\nRambler&Co, Москва\nОфис + удаленная; з\\п: по договоренности\n◾  Подробнее\n\nFrontend-разработчик\nООО \"Аптека-риэлти\", Москва\nВ офисе; з\\п: по договоренности\n◾  Подробнее\n\nFrontend разработчик\nCloud, Москва\nУдаленная; з\\п: по договоренности\n◾  Подробнее",
+   "text": "Новое за неделю\n\nС другими вакансиями можете ознакомиться на сайте.\n\n⚡ Middle\n\nFrontend-разработчик\n[скрыто], Москва\nОфис + удаленная; з\\п: по договоренности\n◾  Подробнее\n\nFrontend-разработчик\nООО \"[скрыто]\", Москва\nВ офисе; з\\п: по договоренности\n◾  Подробнее\n\nFrontend разработчик\nCloud, Москва\nУдаленная; з\\п: по договоренности\n◾  Подробнее",
    "posted_at": "2026-10-18T16:01:02+00:00",
    "skills": [],
-   "links": [
-    "https://jsjob.ru/?utm_source=telegram&amp;utm_medium=post&amp;utm_campaign=weekly",
-    "https://jsjob.ru/job-dc24eb96f90a?utm_source=telegram&amp;utm_medium=offer&amp;utm_campaign=weekly",
-    "https://jsjob.ru/job-0e802a09c9a0?utm_source=telegram&amp;utm_medium=offer&amp;utm_campaign=weekly",
-    "https://jsjob.ru/job-ce1a2ec4ff67?utm_source=telegram&amp;utm_medium=offer&amp;utm_campaign=weekly"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jsjobru/2089",
+  "key": "telegram:39",
   "expected": "pass",
-  "why": "Angular middle, РТЛабс, «Офис + удаленная» (решение пользователя: может значить на выбор -> Возможно)",
+  "why": "Angular middle, [скрыто], «Офис + удаленная» (решение пользователя: может значить на выбор -> Возможно)",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jsjobru/2089",
-   "url": "https://t.me/jsjobru/2089",
+   "source_id": "39",
+   "url": "https://example.com/vacancy/39",
    "title": "Frontend-разработчик",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Frontend-разработчик\nРТЛабс, Москва\n\nПолный рабочий день - Офис + удаленная\nз\\п: от 180 000 ₽\n\nО компании:\nРТЛабс создаёт и развивает масштабные цифровые сервисы Госуслуг —\nпортал, мобильные приложения, социально значимые услуги, системы\nэлектронного правительства. Наша команда делает жизнь миллионов\nпользователей проще и позволяет решать жизненные вопросы в несколько\nкликов.\n\nЧто делать:\nРазрабатывать сервисы и frontend-компоненты портала Госуслуг. Проводить код-ревью, давать конструктивную обратную связь. Разрабатывать сложные, нагруженные пользовательские интерфейсы.\n\n🌟 Оформление в аккредитованную IT компанию\n\nРассматривают кандидатов уровня middle\n\njsJob.ru | #middle #Angular #JavaScript #Jest #TypeScript #Webpack",
+   "text": "Frontend-разработчик\n[скрыто], Москва\n\nПолный рабочий день - Офис + удаленная\nз\\п: от 180 000 ₽\n\nО компании:\n[скрыто] создаёт и развивает масштабные цифровые сервисы Госуслуг —\nпортал, мобильные приложения, социально значимые услуги, системы\nэлектронного правительства. Наша команда делает жизнь миллионов\nпользователей проще и позволяет решать жизненные вопросы в несколько\nкликов.\n\nЧто делать:\nРазрабатывать сервисы и frontend-компоненты портала Госуслуг. Проводить код-ревью, давать конструктивную обратную связь. Разрабатывать сложные, нагруженные пользовательские интерфейсы.\n\n🌟 Оформление в аккредитованную IT компанию\n\nРассматривают кандидатов уровня middle\n\njsJob.ru | #middle #Angular #JavaScript #Jest #TypeScript #Webpack",
    "posted_at": "2026-10-22T07:06:55+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/jsjobru"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JavaScript_Jobb/4334",
+  "key": "telegram:40",
   "expected": "no",
   "why": "TypeScript-бэкенд",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JavaScript_Jobb/4334",
-   "url": "https://t.me/JavaScript_Jobb/4334",
-   "title": "IT Solutions Management International Pte. Ltd.",
+   "source_id": "40",
+   "url": "https://example.com/vacancy/40",
+   "title": "[скрыто]",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "#middle #200k #удаленка\n\nIT Solutions Management International Pte. Ltd.\nTypeScript-разработчик (backend)\nот 210 000 ₽ за месяц, на руки\nОпыт работы: 1–3 года\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-разработка и поддержка проекта (благотворительный фонд)\n\n☑️ Наши пожелания к кандидатам\n-без вайб-кодинга\n-возможность обеспечить качественную видеосвязь\n\nКонтакты: hr@example.com (mailto:hr@example.com)\n\n|   |  ()\n\n@JavaScript_Jobb",
+   "text": "#middle #200k #удаленка\n\n[скрыто]\nTypeScript-разработчик (backend)\nот 210 000 ₽ за месяц, на руки\nОпыт работы: 1–3 года\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-разработка и поддержка проекта (благотворительный фонд)\n\n☑️ Наши пожелания к кандидатам\n-без вайб-кодинга\n-возможность обеспечить качественную видеосвязь\n\nКонтакты: hr@example.com (mailto:hr@example.com)\n\n|   |  ()\n\n@JavaScript_Jobb",
    "posted_at": "2026-10-13T17:27:02+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/JavaScript_Jobb"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:JavaScript_Jobb/4335",
+  "key": "telegram:41",
   "expected": "no",
   "why": ".NET-бэкенд",
   "vacancy": {
    "source": "telegram",
-   "source_id": "JavaScript_Jobb/4335",
-   "url": "https://t.me/JavaScript_Jobb/4335",
+   "source_id": "41",
+   "url": "https://example.com/vacancy/41",
    "title": "Senior .NET-разработчик",
-   "company": "СмартПро",
+   "company": "[скрыто]",
    "location": null,
    "remote": null,
-   "text": "#senior #200k #удаленка\n\nСмартПро\nSenior .NET-разработчик\nот 200 000 ₽\nПолная занятость\nФормат работы: можно удалённо\n\n☑️ Чем предстоит заниматься\n-Развивать серверную часть на C# / .NET 8: ASP.NET Core Web API, доменные сервисы, объектная модель\n-Проектировать и поддерживать REST API, интеграции и сценарии работы с документами (WebDAV, онлайн-редактирование)\n-Работать параллельно с MS SQL и PostgreSQL: запросы, скрипты, миграции, производительность\n-Поддерживать инфраструктурную обвязку: кэш (Redis), полнотекстовый поиск (Elasticsearch), real-time (SignalR), логирование\n-Собирать и разворачивать приложение в Docker (multi-stage, nginx), в том числе под Astra Linux и офлайн-контур с приватным репозиторием пакетов\n-Разбираться в требованиях, делать код-ревью и отвечать за то, что уходит в прод — от локального запуска до работающего релиза\n\n☑️ Наши пожелания к кандидатам\n-Опыт коммерческой разработки на .NET / C# от 5 лет\n-Уверенное владение .NET 8 и ASP.NET Core Web API\n-Опыт работы с Docker от 3 лет: multi-stage сборки, docker compose, отладка и запуск сервисов в контейнерах\n-Хороший SQL и практика с MS SQL и/или PostgreSQL: планы запросов, скрипты, оптимизация\n-DI/IoC-контейнеры, асинхронность, структурное логирование, Swagger/OpenAPI\n-Понимание аутентификации и безопасности: JWT, Kerberos/NTLM, LDAP / Active Directory\n-Умение работать самостоятельно в удалённом формате и держать прозрачную коммуникацию\n\nБудет плюсом:\n-Фронтенд: TypeScript и Angular (RxJS, PrimeNG / Angular Material) — хотя бы на уровне «могу разобраться, поправить и собрать»\n-Электронная подпись и криптография (КриптоПро, PKCS/CMS)\n-CI/CD в GitLab, скрипты сборки и деплоя (bash / PowerShell), приватные реестры пакетов (Nexus, NuGet, npm)\n\nКонтакты: hr@example.com (mailto:hr@example.com)\n\n|   |  ()\n\n@JavaScript_Jobb",
+   "text": "#senior #200k #удаленка\n\n[скрыто]\nSenior .NET-разработчик\nот 200 000 ₽\nПолная занятость\nФормат работы: можно удалённо\n\n☑️ Чем предстоит заниматься\n-Развивать серверную часть на C# / .NET 8: ASP.NET Core Web API, доменные сервисы, объектная модель\n-Проектировать и поддерживать REST API, интеграции и сценарии работы с документами (WebDAV, онлайн-редактирование)\n-Работать параллельно с MS SQL и PostgreSQL: запросы, скрипты, миграции, производительность\n-Поддерживать инфраструктурную обвязку: кэш (Redis), полнотекстовый поиск (Elasticsearch), real-time (SignalR), логирование\n-Собирать и разворачивать приложение в Docker (multi-stage, nginx), в том числе под Astra Linux и офлайн-контур с приватным репозиторием пакетов\n-Разбираться в требованиях, делать код-ревью и отвечать за то, что уходит в прод — от локального запуска до работающего релиза\n\n☑️ Наши пожелания к кандидатам\n-Опыт коммерческой разработки на .NET / C# от 5 лет\n-Уверенное владение .NET 8 и ASP.NET Core Web API\n-Опыт работы с Docker от 3 лет: multi-stage сборки, docker compose, отладка и запуск сервисов в контейнерах\n-Хороший SQL и практика с MS SQL и/или PostgreSQL: планы запросов, скрипты, оптимизация\n-DI/IoC-контейнеры, асинхронность, структурное логирование, Swagger/OpenAPI\n-Понимание аутентификации и безопасности: JWT, Kerberos/NTLM, LDAP / Active Directory\n-Умение работать самостоятельно в удалённом формате и держать прозрачную коммуникацию\n\nБудет плюсом:\n-Фронтенд: TypeScript и Angular (RxJS, PrimeNG / Angular Material) — хотя бы на уровне «могу разобраться, поправить и собрать»\n-Электронная подпись и криптография (КриптоПро, PKCS/CMS)\n-CI/CD в GitLab, скрипты сборки и деплоя (bash / PowerShell), приватные реестры пакетов (Nexus, NuGet, npm)\n\nКонтакты: hr@example.com (mailto:hr@example.com)\n\n|   |  ()\n\n@JavaScript_Jobb",
    "posted_at": "2026-10-14T09:25:02+00:00",
    "skills": [],
-   "links": [
-    "http://ASP.NET/",
-    "http://ASP.NET/",
-    "https://t.me/JavaScript_Jobb"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_rabota/3231",
+  "key": "telegram:42",
   "expected": "no",
   "why": "международная команда, English B2 (решение пользователя: B2 в межд. команде = разговорный)",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_rabota/3231",
-   "url": "https://t.me/frontend_rabota/3231",
+   "source_id": "42",
+   "url": "https://example.com/vacancy/42",
    "title": "Middle/Senior Javascript Developer",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Middle/Senior Javascript Developer\nIt-bench · подписка: Digital Nomads\nhttps://it-bench.work/\nНавыки: React, React Native, Vue.js, Angular\nPosition: Middle/Senior JavaScript Developer\nSalary: $2,000 – $3,500 (Based on experience)\nLocation: Worldwide (Remote)\nFormat: Full-time\n\nWe are looking for an experienced JavaScript Developer to join our international team. If you love building scalable web applications and working with a modern tech stack, let’s talk!\n\nWhat we expect:\n✅ 3+ years of experience with JavaScript/TypeScript.\n✅ Deep knowledge of React (or Vue/Angular).\n✅ Experience with state management (Redux, MobX, etc.).\n✅ Familiarity with Docker and CI/CD.\n✅ English level: B2 (Upper-Intermediate) or higher.\n\nWhat you will do:\n• Develop and maintain high-performance web applications.\n• Participate in architectural decisions.\n• Conduct code reviews and ensure high code quality.\n• Collaborate with a distributed global team.\n\nWhat we offer:\n🌍 100% remote work from any part of the world.\n💸 Competitive salary in USD.\n🚀 Fast-paced environment with no bureaucracy.\n⏰ Flexible working hours.\nApply link: https://t.me/recruiter?start=apply_7953f16d-4dbf-4dfc-855a-8678d9828e92",
+   "text": "Middle/Senior Javascript Developer\n[скрыто] · подписка: Digital Nomads\n[скрыто]\nНавыки: React, React Native, Vue.js, Angular\nPosition: Middle/Senior JavaScript Developer\nSalary: $2,000 – $3,500 (Based on experience)\nLocation: Worldwide (Remote)\nFormat: Full-time\n\nWe are looking for an experienced JavaScript Developer to join our international team. If you love building scalable web applications and working with a modern tech stack, let’s talk!\n\nWhat we expect:\n✅ 3+ years of experience with JavaScript/TypeScript.\n✅ Deep knowledge of React (or Vue/Angular).\n✅ Experience with state management (Redux, MobX, etc.).\n✅ Familiarity with Docker and CI/CD.\n✅ English level: B2 (Upper-Intermediate) or higher.\n\nWhat you will do:\n• Develop and maintain high-performance web applications.\n• Participate in architectural decisions.\n• Conduct code reviews and ensure high code quality.\n• Collaborate with a distributed global team.\n\nWhat we offer:\n🌍 100% remote work from any part of the world.\n💸 Competitive salary in USD.\n🚀 Fast-paced environment with no bureaucracy.\n⏰ Flexible working hours.\nApply link: [скрыто]",
    "posted_at": "2026-10-22T12:58:04+00:00",
    "skills": [],
-   "links": [
-    "https://it-bench.work/",
-    "https://t.me/recruiter?start=apply_7953f16d-4dbf-4dfc-855a-8678d9828e92"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jobhunter_frontend/49",
+  "key": "telegram:43",
   "expected": "no",
   "why": "совет к собеседованию, не вакансия",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jobhunter_frontend/49",
-   "url": "https://t.me/jobhunter_frontend/49",
+   "source_id": "43",
+   "url": "https://example.com/vacancy/43",
    "title": "Говори о производительности цифрами",
    "company": null,
    "location": null,
@@ -924,158 +778,380 @@
    "text": "Говори о производительности цифрами\n\n«Оптимизировал фронтенд» на собесе звучит пусто. «Сократил LCP главной с 4,1 до 2,2 секунды» — уже разговор.\n\nПеред интервью вспомни один-два случая и восстанови метрики:\n• LCP — когда отрисовался главный контент. Хорошо — до 2,5 с.\n• INP — как быстро страница реагирует на действия. Хорошо — до 200 мс.\n• CLS — насколько «прыгает» вёрстка. Хорошо — до 0,1.\n\nДальше расскажи, что именно сделал: разбил бандл и подгрузил тяжёлые модули лениво, перевёл картинки в AVIF или WebP с правильными размерами, убрал лишние ререндеры, вынес тяжёлые вычисления из главного потока. Если точных цифр не осталось, прогони сейчас Lighthouse на похожем пет-проекте и расскажи про него.\n\n#frontend #совет\n\n📢 Джоб Хантер • IT вакансии · Frontend",
    "posted_at": "2026-10-16T10:02:13+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter",
-    "https://t.me/jobhunter_frontend"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jobhunter_frontend/50",
+  "key": "telegram:44",
   "expected": "no",
   "why": "Shopify/PHP, нет фреймворка из стека",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jobhunter_frontend/50",
-   "url": "https://t.me/jobhunter_frontend/50",
-   "title": "Shopify Full Stack Developer — СпурАйТи, ЧУП",
+   "source_id": "44",
+   "url": "https://example.com/vacancy/44",
+   "title": "Shopify Full Stack Developer — [скрыто], ЧУП",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Shopify Full Stack Developer — СпурАйТи, ЧУП\n📍 Минск, удалённо\n🛠 Shopify / Liquid · HTML / CSS / JavaScript · PHP / Laravel · MySQL\nРазработка Shopify-тем с нуля и доработка существующих, интеграция сторонних API, развитие Laravel-приложений.\n👉 Откликнуться\n#frontend #вакансия\n\n📢 Джоб Хантер • IT вакансии · Frontend",
+   "text": "Shopify Full Stack Developer — [скрыто], ЧУП\n📍 Минск, удалённо\n🛠 Shopify / Liquid · HTML / CSS / JavaScript · PHP / Laravel · MySQL\nРазработка Shopify-тем с нуля и доработка существующих, интеграция сторонних API, развитие Laravel-приложений.\n👉 Откликнуться\n#frontend #вакансия\n\n📢 Джоб Хантер • IT вакансии · Frontend",
    "posted_at": "2026-10-16T15:01:20+00:00",
    "skills": [],
-   "links": [
-    "https://rabota.by/vacancy/138232001",
-    "https://t.me/recruiter",
-    "https://t.me/jobhunter_frontend"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jobhunter_frontend/55",
+  "key": "telegram:45",
   "expected": "no",
   "why": "Angular, но офис в Москве (гибрид после испытательного)",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jobhunter_frontend/55",
-   "url": "https://t.me/jobhunter_frontend/55",
-   "title": "Middle Frontend Developer Angular — Winline (ООО «Управляющая компания НКС»)",
+   "source_id": "45",
+   "url": "https://example.com/vacancy/45",
+   "title": "Middle Frontend Developer Angular — [скрыто] (ООО «[скрыто]»)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Middle Frontend Developer Angular — Winline (ООО «Управляющая компания НКС»)\n📍 Москва, офис (гибрид после испытательного срока)\n🛠 Angular 18+ · JavaScript / TypeScript · WebSocket, REST, HTTP · Плюс: WebRTC, автотесты\nПоддержка и развитие сайта и мобильной версии продукта, проектирование новых модулей, код-ревью, рефакторинг и аудит приложений для модернизации.\n👉 Откликнуться\n#frontend #вакансия\n\n📢 Джоб Хантер • IT вакансии · Frontend",
+   "text": "Middle Frontend Developer Angular — [скрыто] (ООО «[скрыто]»)\n📍 Москва, офис (гибрид после испытательного срока)\n🛠 Angular 18+ · JavaScript / TypeScript · WebSocket, REST, HTTP · Плюс: WebRTC, автотесты\nПоддержка и развитие сайта и мобильной версии продукта, проектирование новых модулей, код-ревью, рефакторинг и аудит приложений для модернизации.\n👉 Откликнуться\n#frontend #вакансия\n\n📢 Джоб Хантер • IT вакансии · Frontend",
    "posted_at": "2026-10-19T15:02:01+00:00",
    "skills": [],
-   "links": [
-    "https://hh.ru/vacancy/138529987",
-    "https://t.me/recruiter",
-    "https://t.me/jobhunter_frontend"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:jobhunter_frontend/65",
+  "key": "telegram:46",
   "expected": "no",
   "why": "Angular, офис в Ташкенте",
   "vacancy": {
    "source": "telegram",
-   "source_id": "jobhunter_frontend/65",
-   "url": "https://t.me/jobhunter_frontend/65",
-   "title": "Angular Frontend-разработчик — ООО INNASOFT DIGITAL SERVICE",
+   "source_id": "46",
+   "url": "https://example.com/vacancy/46",
+   "title": "Angular Frontend-разработчик — ООО [скрыто]",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "Angular Frontend-разработчик — ООО INNASOFT DIGITAL SERVICE\n📍 Ташкент, офис\n💰 от 8 000 000 so'm до вычета налогов\n🛠 Angular · TypeScript · JavaScript · HTML5/CSS3 · REST API\nРазработка и поддержка веб-интерфейсов на Angular, развитие компонентов и оптимизация скорости и масштабируемости приложений. Работа в связке с бэкендом и дизайнерами, отладка и участие в планировании.\n👉 Откликнуться\n#frontend #вакансия\n\n📢 Джоб Хантер • IT вакансии · Frontend",
+   "text": "Angular Frontend-разработчик — ООО [скрыто]\n📍 Ташкент, офис\n💰 от 8 000 000 so'm до вычета налогов\n🛠 Angular · TypeScript · JavaScript · HTML5/CSS3 · REST API\nРазработка и поддержка веб-интерфейсов на Angular, развитие компонентов и оптимизация скорости и масштабируемости приложений. Работа в связке с бэкендом и дизайнерами, отладка и участие в планировании.\n👉 Откликнуться\n#frontend #вакансия\n\n📢 Джоб Хантер • IT вакансии · Frontend",
    "posted_at": "2026-10-23T15:02:00+00:00",
    "skills": [],
-   "links": [
-    "https://hh.uz/vacancy/138345914",
-    "https://t.me/recruiter",
-    "https://t.me/jobhunter_frontend"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_jobs_vakansii/2390",
+  "key": "telegram:47",
   "expected": "no",
   "why": "английский B2 для собеседований и совещаний",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_jobs_vakansii/2390",
-   "url": "https://t.me/frontend_jobs_vakansii/2390",
+   "source_id": "47",
+   "url": "https://example.com/vacancy/47",
    "title": "Вакансия Angular Developer (Storage BU)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "👩‍💻 Вакансия Angular Developer (Storage BU)\n\n🟢Удаленно🟢Полная занятость\n🟢ЗП обсуждается на собеседовании\n🟢В компанию V4Scale\n\n🟦Описание вакансии\nV4Scale — это не просто компания; это инновационный центр, который расширяет возможности исследований и разработок ведущих израильских и американских технологических фирм, со штаб-квартирой в Тель-Авиве.\n\n🟦Требования\n– Опыт и понимание Angular/React, JavaScript, TypeScript, CSS.\n– Знание и понимание архитектуры фронтенда, а также опыт создания крупномасштабных веб-приложений.\n– Опыт разработки систем управления сетями, хранилищами данных, серверами или виртуализацией — преимущество.\n– Опыт разработки с использованием баз данных и протоколов (REST, SOAP и др.).\n– Уровень владения английским языком достаточен для прохождения собеседований и участия в совещаниях (B2).\n– Умение руководить разработкой пользовательского интерфейса и пользовательского опыта, предоставляя рекомендации дизайнерам UI/UX.\n\n🟦Мы предлагаем\n– Удалённая работа, смешанная международная команда, передовые технологии и гибкий график работы.\n– Проект, о котором вам не стыдно написать в резюме.\n– Высокие зарплаты и бонусы.\n– Деловые поездки в Израиль (отель на берегу моря, арендованный автомобиль).\n– Дружный коллектив с опытными наставниками вместо начальников.\n\n🌐 Откликнуться",
+   "text": "👩‍💻 Вакансия Angular Developer (Storage BU)\n\n🟢Удаленно🟢Полная занятость\n🟢ЗП обсуждается на собеседовании\n🟢В компанию [скрыто]\n\n🟦Описание вакансии\n[скрыто] — это не просто компания; это инновационный центр, который расширяет возможности исследований и разработок ведущих израильских и американских технологических фирм, со штаб-квартирой в Тель-Авиве.\n\n🟦Требования\n– Опыт и понимание Angular/React, JavaScript, TypeScript, CSS.\n– Знание и понимание архитектуры фронтенда, а также опыт создания крупномасштабных веб-приложений.\n– Опыт разработки систем управления сетями, хранилищами данных, серверами или виртуализацией — преимущество.\n– Опыт разработки с использованием баз данных и протоколов (REST, SOAP и др.).\n– Уровень владения английским языком достаточен для прохождения собеседований и участия в совещаниях (B2).\n– Умение руководить разработкой пользовательского интерфейса и пользовательского опыта, предоставляя рекомендации дизайнерам UI/UX.\n\n🟦Мы предлагаем\n– Удалённая работа, смешанная международная команда, передовые технологии и гибкий график работы.\n– Проект, о котором вам не стыдно написать в резюме.\n– Высокие зарплаты и бонусы.\n– Деловые поездки в Израиль (отель на берегу моря, арендованный автомобиль).\n– Дружный коллектив с опытными наставниками вместо начальников.\n\n🌐 Откликнуться",
    "posted_at": "2026-10-05T09:09:01+00:00",
    "skills": [],
-   "links": [
-    "https://v4scale.com/vacancies/angular"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_jobs_vakansii/2401",
+  "key": "telegram:48",
   "expected": "pass",
   "why": "Senior Angular, удалёнка, английский B1+ и свободный русский (решение пользователя: Возможно)",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_jobs_vakansii/2401",
-   "url": "https://t.me/frontend_jobs_vakansii/2401",
+   "source_id": "48",
+   "url": "https://example.com/vacancy/48",
    "title": "Вакансия Senior Frontend Developer (Angular)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "👩‍💻 Вакансия Senior Frontend Developer (Angular)\n\n🟢Удаленно (пересечение с CET)🟢Полная занятость, B2B\n🟢от 5 000 до 6 000 $ gross\n🟢В компанию MEDvidi (клиника ментального здоровья, США)\n\n🟦Задачи\n– Владеть фичами от идеи до прода в автономной продуктовой команде\n– Строить фронт для AI-продуктов: ассистент врача, AI-рецепционист, пациентские приложения\n– Принимать архитектурные решения: NX-монорепо, перформанс, CI/CD\n– Писать код с агентами (Claude Code, Cursor)\n– Не бояться залезть в бэкенд: SQL, API, трассировка багов через слои\n\n🟦Требования\n– 3+ лет на Angular актуальных версий: standalone components, signals, новый DI\n– Продвинутый RxJS + строгий TypeScript в бою\n– Опыт архитектуры Angular-приложений на масштабе\n– Ежедневная работа с AI-агентами в разработке must have\n– Тесты Vitest / Jest\n– Английский B1+, свободный русский\n\n🟦Будет плюсом\n– UI для AI/LLM-фич\n– Мобильный адаптив на уровне одержимости\n– Оптимизация тяжёлых интерфейсов: таблицы, списки, real-time\n\n🟦Мы предлагаем\n– Продукт, который реально влияет на доступ людей к психиатрической помощи\n– Полная удалёнка\n– ДМС + спорт после испытательного\n– 19 дней отпуска + 4 wellness-дня + 5 дней больничного\n– Уроки английского через Preply\n– Конкурентная компенсация с понятным ростом\n\n💬 Резюме отправлять: @recruiter",
+   "text": "👩‍💻 Вакансия Senior Frontend Developer (Angular)\n\n🟢Удаленно (пересечение с CET)🟢Полная занятость, B2B\n🟢от 5 000 до 6 000 $ gross\n🟢В компанию [скрыто] (клиника ментального здоровья, США)\n\n🟦Задачи\n– Владеть фичами от идеи до прода в автономной продуктовой команде\n– Строить фронт для AI-продуктов: ассистент врача, AI-рецепционист, пациентские приложения\n– Принимать архитектурные решения: NX-монорепо, перформанс, CI/CD\n– Писать код с агентами (Claude Code, Cursor)\n– Не бояться залезть в бэкенд: SQL, API, трассировка багов через слои\n\n🟦Требования\n– 3+ лет на Angular актуальных версий: standalone components, signals, новый DI\n– Продвинутый RxJS + строгий TypeScript в бою\n– Опыт архитектуры Angular-приложений на масштабе\n– Ежедневная работа с AI-агентами в разработке must have\n– Тесты Vitest / Jest\n– Английский B1+, свободный русский\n\n🟦Будет плюсом\n– UI для AI/LLM-фич\n– Мобильный адаптив на уровне одержимости\n– Оптимизация тяжёлых интерфейсов: таблицы, списки, real-time\n\n🟦Мы предлагаем\n– Продукт, который реально влияет на доступ людей к психиатрической помощи\n– Полная удалёнка\n– ДМС + спорт после испытательного\n– 19 дней отпуска + 4 wellness-дня + 5 дней больничного\n– Уроки английского через Preply\n– Конкурентная компенсация с понятным ростом\n\n💬 Резюме отправлять: @recruiter",
    "posted_at": "2026-10-08T09:09:00+00:00",
    "skills": [],
-   "links": [
-    "https://t.me/recruiter"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_jobs_vakansii/2410",
+  "key": "telegram:49",
   "expected": "no",
   "why": "опыт от 7 лет, английский B2",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_jobs_vakansii/2410",
-   "url": "https://t.me/frontend_jobs_vakansii/2410",
+   "source_id": "49",
+   "url": "https://example.com/vacancy/49",
    "title": "Вакансия Senior JS Developer",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "📑 Вакансия Senior JS Developer\n\nУдалённо · Полная занятость\n\n💎 CleverLabs ищет Senior JS Developer для разработки платформы организации благотворительных мероприятий: предстоит реализовывать функционал продажи билетов, управления гостями и интеграции инструментов сбора средств, используя стек JavaScript/TypeScript, NestJS (бэкенд и full‑stack), PostgreSQL, HTML/CSS и Tailwind CSS, применять AI‑ассистенты (Cursor или Claude Code), вести разработку от проектирования до поставки готовых фич.\n\n🧩 Требования: от 7 лет профессионального опыта в JavaScript‑фреймворках, уверенное владение JavaScript/TypeScript, коммерческий опыт работы с NestJS для бэкенда и full‑stack‑разработки, хорошее знание SQL, навыки фронтенд‑разработки с Tailwind CSS, практический опыт использования AI‑инструментов (Cursor, Claude Code), проактивность и развитые аналитические способности, умение эффективно взаимодействовать в удалённой команде, уровень английского B2 и выше, опыт самостоятельной реализации фич от начала до конца и работы в небольших командах.\n\n🌐 Откликнуться\n\n🔮 POSTER — бесплатно постим IT-вакансии",
+   "text": "📑 Вакансия Senior JS Developer\n\nУдалённо · Полная занятость\n\n💎 [скрыто] ищет Senior JS Developer для разработки платформы организации благотворительных мероприятий: предстоит реализовывать функционал продажи билетов, управления гостями и интеграции инструментов сбора средств, используя стек JavaScript/TypeScript, NestJS (бэкенд и full‑stack), PostgreSQL, HTML/CSS и Tailwind CSS, применять AI‑ассистенты (Cursor или Claude Code), вести разработку от проектирования до поставки готовых фич.\n\n🧩 Требования: от 7 лет профессионального опыта в JavaScript‑фреймворках, уверенное владение JavaScript/TypeScript, коммерческий опыт работы с NestJS для бэкенда и full‑stack‑разработки, хорошее знание SQL, навыки фронтенд‑разработки с Tailwind CSS, практический опыт использования AI‑инструментов (Cursor, Claude Code), проактивность и развитые аналитические способности, умение эффективно взаимодействовать в удалённой команде, уровень английского B2 и выше, опыт самостоятельной реализации фич от начала до конца и работы в небольших командах.\n\n🌐 Откликнуться\n\n🔮 POSTER — бесплатно постим IT-вакансии",
    "posted_at": "2026-10-17T16:05:32+00:00",
    "skills": [],
-   "links": [
-    "https://cleverlabs.peopleforce.io/careers/v/208444-senior-js-developer",
-    "https://t.me/recruiter?start=footer-python"
-   ]
+   "links": []
   }
  },
  {
-  "key": "telegram:frontend_jobs_vakansii/2416",
+  "key": "telegram:50",
   "expected": "pass",
   "why": "Angular Middle+/Senior, удалёнка, от 3 лет",
   "vacancy": {
    "source": "telegram",
-   "source_id": "frontend_jobs_vakansii/2416",
-   "url": "https://t.me/frontend_jobs_vakansii/2416",
+   "source_id": "50",
+   "url": "https://example.com/vacancy/50",
    "title": "Вакансия Frontend (Angular) разработчик (Middle+/Senior)",
    "company": null,
    "location": null,
    "remote": null,
-   "text": "📑 Вакансия Frontend (Angular) разработчик (Middle+/Senior)\n\nдо 330 000 р. на руки · Удалённо · Полная занятость\n\n💎 TIQUM ищет Frontend‑разработчика (Angular) для банковского проекта: в задачи входит разработка, поддержка и развитие клиентской части web‑приложений, доработка и поддержка существующего кода, участие в создании высоконагруженных проектов, анализ требований, планирование работ и формирование реалистичных оценок по задачам; предусмотрены оценка результатов каждые 6 месяцев с возможностью повышения зарплаты, компенсация 50 % стоимости обучения/курса, премии за привлечение сотрудников и клиентов, а также за интервьюирование и выступления на конференциях.\n\n🧩 Требования: опыт работы с Angular от 3 лет, глубокое знание Angular (4+), уверенное владение JavaScript (ES5 и выше) и TypeScript, HTML5 и CSS3 (SASS, LESS), опыт работы с Node.js, понимание принципов работы веб‑приложений (HTTP‑протокол, REST API).\n\n🌐 Откликнуться\n\n🔮 POSTER — бесплатно постим IT-вакансии",
+   "text": "📑 Вакансия Frontend (Angular) разработчик (Middle+/Senior)\n\nдо 330 000 р. на руки · Удалённо · Полная занятость\n\n💎 [скрыто] ищет Frontend‑разработчика (Angular) для банковского проекта: в задачи входит разработка, поддержка и развитие клиентской части web‑приложений, доработка и поддержка существующего кода, участие в создании высоконагруженных проектов, анализ требований, планирование работ и формирование реалистичных оценок по задачам; предусмотрены оценка результатов каждые 6 месяцев с возможностью повышения зарплаты, компенсация 50 % стоимости обучения/курса, премии за привлечение сотрудников и клиентов, а также за интервьюирование и выступления на конференциях.\n\n🧩 Требования: опыт работы с Angular от 3 лет, глубокое знание Angular (4+), уверенное владение JavaScript (ES5 и выше) и TypeScript, HTML5 и CSS3 (SASS, LESS), опыт работы с Node.js, понимание принципов работы веб‑приложений (HTTP‑протокол, REST API).\n\n🌐 Откликнуться\n\n🔮 POSTER — бесплатно постим IT-вакансии",
    "posted_at": "2026-10-23T16:04:58+00:00",
    "skills": [],
-   "links": [
-    "https://job.tiqum.ru/angular",
-    "https://t.me/recruiter?start=footer-python"
-   ]
+   "links": []
+  }
+ },
+ {
+  "key": "hh:51",
+  "track": "ai",
+  "expected": "pass",
+  "why": "Product Builder: вайбкодинг Claude Code/Codex, веб-основы, офис в Минске",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "51",
+   "url": "https://example.com/vacancy/51",
+   "title": "Product Builder (вйбкодер)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "Опыт 1–3 года; от 2 000 Br за месяц, на руки; Минск, улица Чапаева, 3 (офис)\n\nВ нашу команду требуется Product Builder для работы с использованием ИИ.\n\nВ компании ведётся разработка продуктов методом вайб-кодинга: программный код генерируется с помощью ИИ (Claude Code, OpenAI Codex), а специалист отвечает за постановку задач, контроль качества и результат в целом. В связи с этим обязательным требованием является опыт программирования.\n\nОбязанности:\nРазработка программных продуктов методом вайб-кодинга в Claude (claude.ai, Claude Code) и OpenAI Codex: постановка задач ИИ, управление контекстом, проверка и отладка сгенерированного кода;\nПринятие в работу текущих проектов: изучение архитектуры, программного кода, бизнес-логики и интеграций;\nСопровождение и развитие действующих продуктов: реализация нового функционала, доработка, устранение ошибок, оптимизация кода;\nОбеспечение стабильной работы продуктов: контроль процессов развертывания, работы инфраструктуры и мониторинга;\nРазработка новых продуктов полного цикла: от MVP до релизной версии, готовой к промышленной эксплуатации;\nИнтеграция внешних API, баз данных, платёжных и сторонних сервисов;\nВзаимодействие с руководством и сотрудниками компании: сбор требований, оценка сроков, представление результатов;\nВедение технической документации, описание архитектуры, промптов и рабочих процессов\n\nТребования:\nОпыт программирования (обязательно): умение читать, анализировать и исправлять программный код;\nПрактический опыт разработки с использованием ИИ-инструментов: Claude (claude.ai, Claude Code, API), OpenAI Codex, Cursor, Windsurf или аналогов;\nОпыт доведения продукта от MVP до релиза (наличие портфолио, ссылок на проекты или демонстрационных материалов);\nОпыт принятия в работу и дальнейшего развития проектов, разработанных другими специалистами;\nЗнание основ веб-разработки: HTML/CSS/JavaScript, REST API, базы данных, развёртывание приложений, работа с логами и мониторингом;\nПонимание полного жизненного цикла продукта: сбор требований, разработка, тестирование, релиз, сопровождение;\nСистемное мышление, умение оценивать влияние изменений на продукт в целом;\nСамостоятельность, ответственность, способность вести несколько проектов одновременно.\n\nУсловия:\nОфициальное трудоустройство;\nГрафик работы: 5/2, ПН-ПТ с 9:00 до 18:00;\nЗаработная плата: от 2000 BYN (чистыми на руки).\n\nКлючевые навыки: MVP, CSS, JavaScript, REST API",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:52",
+  "track": "ai",
+  "expected": "pass",
+  "why": "код пишут агенты, свой харнес, офис в Минске; нужен уверенный Python",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "52",
+   "url": "https://example.com/vacancy/52",
+   "title": "Python-разработчик (по работе с ИИ-агентами)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "Опыт 1–3 года; от 4 000 Br на руки; Минск, улица Франциска Скорины, 15 (только офис)\n\nРабота только в офисе в Минске. Удалённо и с переездом из другой страны не рассматриваем.\n\nЯ основатель небольшой IT-компании. У нас своя платформа: она принимает запросы от клиентов, за несколько секунд выбирает, у какого поставщика купить, и отдаёт результат. Сотни запросов в секунду, круглые сутки.\n\nКод мы почти не пишем руками. За последние полгода в репозитории больше двух тысяч коммитов, и большую часть сделали агенты, в основном Claude Code. Человек ставит задачу, следит, что агент понял её правильно, читает дифф, гоняет проверки и отвечает за то, что уехало в прод.\n\nВокруг агентов у нас свой харнес, и мы его постоянно дорабатываем.\n\nМне нужен ещё один человек, который будет так работать.\n\nЧто делать\nБрать задачи и доводить их до прода. Задач много, и они разные. Сегодня логика выбора поставщика, завтра интеграция с чужим API, потом экран в админке, медленный запрос в базе или алерт, который сработал ночью.\nЧитать то, что написал агент. Это главное умение в этой работе. Агент пишет быстро и уверенно, в том числе когда ошибается.\nУлучшать харнес. Заметил, что агент третий раз наступает на одно и то же, добавил правило или проверку, чтобы четвёртого раза не было.\nСейчас основной проект на Python. Дальше появятся другие проекты, возможно на другом стеке. Я хочу, чтобы ты за это время вырос и какой-то из них вёл уже сам.\n\nНа чём всё написано\nPython 3.13, FastAPI, asyncio. MySQL, RabbitMQ, Redis. Админка на React и TypeScript (Mantine, TanStack Query, Vite). Прод на обычных серверах: systemd, nginx, Prometheus и Grafana. GitLab.\nЗнать всё это заранее не надо. Python нужен уверенный, остальное подтянешь по ходу.\n\nКого ищу\nБольшой опыт мне не нужен. Год-два работы или свои проекты, которые ты довёл до рабочего состояния, меня устроят одинаково.\nТы понимаешь принципы DDD. Зачем отделять домен от инфраструктуры, что такое агрегат, почему слова из бизнеса должны совпадать с именами в коде. Цитировать Эванса не прошу, мне хватит того, что ты видишь, когда сущность размазана по пяти файлам, и тебя это раздражает.\nТы пишешь чистый код и знаешь, что за этими словами стоит: Clean Code, SOLID, чистая архитектура. Маленькие модули с одной ответственностью, понятные имена, зависимости в одну сторону, тест на каждое поведение. Рефакторинг для тебя обычная часть работы. Агент охотно напишет файл на тысячу строк, если его не остановить, и останавливать его будешь ты.\nИз остального нужны SQL на уровне «прочитать план запроса и понять, почему медленно», асинхронный код, git и привычка смотреть в логи раньше, чем строить догадки.\nТы уже работал с агентами всерьёз. Claude Code, Cursor, Codex, что угодно. Настраивал под себя правила, хуки, скиллы, субагентов, и понимаешь, зачем агенту ограничения.\nТебе нравится, когда задач много. Закрыл одну, взял следующую, и от этого хорошо.\nМного говорить не обязательно. Созвонов у нас почти нет, общаемся в телеграме, коротко. Сделал, написал «готово, вот что проверил», пошёл дальше. Меня это полностью устраивает.\nТебе интересно расти. Через год я хочу давать тебе задачи, которые сегодня дать не могу.\nОдно правило. Если застрял или что-то сломал, пиши сразу. Починим. Плохо будет только тогда, когда дело стоит, а я узнаю об этом через неделю.\n\nКому здесь будет плохо\nЕсли ты считаешь, что настоящий код пишется только руками, а агенты это игрушка. И если тебе нужны спринты, груминг и тимлид, который разложит задачу по шагам. У нас этого нет.\n\nУсловия\nПолный день, 5/2, в офисе в Минске. Удалёнки нет: мы сидим рядом, и так быстрее. Трудовой договор, испытательный срок три месяца, договор о неразглашении. Подписки на ИИ-инструменты оплачиваем мы. Зарплата от 4 000 Br на руки, после испытательного срока пересматриваем по результату.\n\nКак откликнуться\nРазвёрнутое резюме не нужно. Напиши, что ты закончил или где сейчас учишься. Пришли ссылку на свой GitHub или GitLab. Если репозитории закрытые, покажи что-нибудь, что ты сделал сам: бот, сервис, сайт, любую работающую штуку. Отклики без этого я не смотрю.\nИ напиши пару предложений о том, как у тебя устроена работа с агентами и что ты в ней последним поменял.\n\nКлючевые навыки: Python, FastAPI, DDD, Clean Code, SOLID, Рефакторинг кода, SQL, MySQL, Redis, RabbitMQ, Git, Claude Code, AI-агенты",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:53",
+  "track": "ai",
+  "expected": "pass",
+  "why": "Harness Engineer: TypeScript, Node.js, React, evals, удалённо из любого города, ГПХ",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "53",
+   "url": "https://example.com/vacancy/53",
+   "title": "Harness Engineer / ИИ-инженер",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "Опыт 3–6 лет; 2 000–3 000 USD до вычета налогов; удалённо (адрес — Минск). Та же вакансия на hh.ru: [скрыто], [скрыто], [скрыто], [скрыто] (разные города).\n\nДоход: 2 000–3 000 USD в месяц до вычета налогов, сумма по договору; выплаты дважды в месяц.\nФормат: удалённо, из любого города; полная занятость, без параллельных проектов.\nДоговор: с ИП или физическим лицом по договору ГПХ; это не трудовой договор.\n\nМы развиваем [скрыто] — платформу для работы ИИ-агентов и ищем инженера, который поможет довести agent harness до надёжной, проверяемой эксплуатации. Платформа связывает CLI-провайдеры, инструменты, плагины, память и историю событий. В работе важны самостоятельность агентов, наблюдаемость, безопасное восстановление и проверка результата человеком.\n\nПервые задачи\nСделать путь от первого запроса до работающего агента в нужном проекте и изолированном рабочем окружении надёжнее: создание окружения, запуск, понятные ошибки, повтор и восстановление.\nПовысить устойчивость CLI-провайдеров и инструментов к таймаутам и перезапускам, сохраняя контекст и понятную причину остановки.\nДорабатывать инфраструктуру параллельных запусков: историю событий и память, асинхронные гонки, миграции данных и измерение задержек под нагрузкой. Участвовать в переходе инфраструктуры хранения к PostgreSQL.\nПревращать сбои агентов, провайдеров и плагинов в воспроизводимые сценарии и регрессионные тесты; проверять изменения с помощью evals и CI.\nПрименять spec-driven development и OpenSpec: переводить требования в спецификации, задачи, реализацию и проверяемый результат.\n\nЧто важно\nПрактический опыт разработки и сопровождения систем с ИИ-агентами или CLI-инструментами, включая отладку длительных и параллельных запусков.\nУверенная работа с TypeScript и Node.js; опыт с React и базами данных, понимание миграций и конкурентного доступа к данным.\nОпыт проектирования проверок, воспроизводимых сценариев и диагностики ошибок интеграций; умение измерять задержки и проверять результат.\nЗнакомство со spec-driven development и готовность работать с OpenSpec; опыт изоляции рабочих окружений и координации нескольких агентов будет полезен.\n\nУсловия работы и этапы отбора\nРабочий график — 5/2–6/1. Время между контрольными встречами гибкое; контрольные встречи проходят с 12:00 до 19:00 по московскому времени. Во время работы используется общий рабочий экран. Предусмотрены утренние, ночные и выходные проверки агентов и их перезапуск при необходимости.\nОтбор включает одну 30-минутную демонстрацию реальной работы CLI-агентов и проверки их результатов. Затем команда принимает решение об оффере.\n\nКлючевые навыки: TypeScript, Node.js, React, PostgreSQL, Fullstack-разработка, LLM, AI-агенты, Prompt engineering, Claude Code, Codex, Интеграции API",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:54",
+  "track": "ai",
+  "expected": "pass",
+  "why": "вайбкодер: приложения и AI-сервисы до запуска, TypeScript/React/Node, удалённо, ГПХ",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "54",
+   "url": "https://example.com/vacancy/54",
+   "title": "Программист (вайбкодер / AI-разработчик)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "от 80 000 до 150 000 ₽ за месяц, на руки; опыт 3–6 лет; полная занятость; оформление: трудовой договор · ГПХ с самозанятым, с ИП; 5/2; удалённо (Казань)\n\nУ меня идей для приложений больше, чем рук, чтобы их сделать. Ищу человека, который поможет это исправить 🙂\nПривет! У меня [скрыто]. Мы уже 14 лет учим людей навыкам, для которых нужен ноутбук. У нас 20 000 выпускников платных программ и 2 000 активных учеников на платформе.\nХочу делать свои продукты. Приложение для создания видео, рилсов и каруселей. Удобную платформу с курсами и ИИ. Помощников, которые отвечают на вопросы учеников.\nЯ сильно заморачиваюсь над продуктом. Ищу разработчика, которому тоже хочется делать красиво, удобно и хорошо.\n\n🚀 Что предстоит делать\nДелать приложения и AI-сервисы от идеи до запуска.\nСобирать инструменты для обучения, маркетинга, продаж или поддержки. Направление выберем с учётом твоего опыта.\nСамому писать код с нейросетями, подключать сервисы и базы данных.\nПроверять свою работу, исправлять баги и доводить продукт до ума.\nЭто работа руками. Ты сам делаешь продукт с помощью ИИ. Отдела разработчиков, которому можно раздать задачи, здесь нет.\n\n✅ Тебе подойдёт эта роль, если…\nУ тебя есть опыт программирования. Понимаешь код нейросети и можешь сам найти и исправить ошибку.\nТы умеешь в вайбкодинг. Уже делал работающие проекты с Codex, Claude или похожими инструментами.\nТы понимаешь, как всё устроено. Git, API, MCP, базы данных и запуск приложений тебе знакомы.\nТы знаешь что-то помимо кода. Например, маркетинг, продажи, обучение или создание приложений для людей.\nТы самостоятельный. Берёшь большую задачу и двигаешь её сам. Тебя не нужно спрашивать «Ну что там?».\nТы конкретный. Говоришь по делу, опираешься на цифры и факты. Обещал, сделал. Застрял, предупредил.\nТы дотошный в хорошем смысле. Продумываешь, что может сломаться, и проверяешь до того, как это найдут пользователи.\n\n🔥 Что ты получишь\nФикс 80 000–150 000 ₽ в месяц в зависимости от навыков. Плюс премии за выполнение крупных проектов.\nСвободу действий. Можно предлагать свои идеи, выбирать решения и пробовать новое.\nВозможность сделать большой продукт. У нас есть аудитория, реклама и команда. Будет кому пользоваться твоей работой.\nСильный кейс. Можно стать одним из тех, кто придумал и сделал продукт с самого начала.\nРаботу напрямую со мной. Будем вместе придумывать и делать вещи, которыми хочется пользоваться.\nНейросети и обучение. Дадим рабочие инструменты, откроем курсы школы, поддержим внешнее обучение.\nПолную удалёнку и гибкий график 5/2. Ориентир 9–18 по Москве. Можно отойти по делам, главное быть на связи и выполнять задачи.\nКоманду, которая поможет на старте. И стабильную оплату без задержек за всю историю школы. Раз в год вместе выезжаем в Сочи за счёт компании.\n👉🏻 Хочешь в команду? Напиши отклик, и пообщаемся вместе с тобой (без всяких hr, нейро-проверок и прочего).\n\nКлючевые навыки: Git, Разработка ПО, TypeScript, React, Docker, Node.js, PostgreSQL, REST API",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:55",
+  "track": "ai",
+  "expected": "pass",
+  "why": "AI Product Engineer: TypeScript, NestJS, React, Claude Code, удалённо",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "55",
+   "url": "https://example.com/vacancy/55",
+   "title": "AI Product Engineer",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "Уровень дохода не указан; опыт 1–3 года; полная занятость; 5/2; удалённо (Алматы)\n\nО продукте\n[скрыто] - конструктор автоматизаций , полноценный аналог n8n\\zapier, плюс аналог amplitude (создание графиков, воронок, детальной аналитики и телеметрии айти продуктов) и инструмент автоматизации маркетплейсов\n\nКого ищем\nЧеловека, который помогает команде двигать продукт: с помощью ИИ быстро разбирается в задаче, проверяет идею и сам доводит небольшое изменение до релиза.\n\nЧем предстоит заниматься\nИдеи: собирать обратную связь пользователей, формулировать гипотезы и делать быстрые прототипы.\nАналитика: разбираться в данных, анализировать метрики и понимать, сработало ли изменение. Аналитика у нас своя, так что смотреть будете в собственный продукт.\nРазработка: самому делать небольшие функции, правки и автоматизации. Проверять код и результаты ИИ.\nОценка: прикидывать объём работы, сроки и риски. Отделять то, что можно сделать быстро, от того, что требует отдельного проекта.\nТехпланирование: разбивать задачу на шаги, отмечать зависимости и предлагать, что выпустить первым.\n\nПримеры задач\nДобавить блок нового сервиса и готовый шаблон схемы под задачу продавца на маркетплейсе.\nУлучшить сборку схемы по описанию: чтобы после ИИ оставалось меньше пустых полей.\nНайти в воронке шаг, на котором люди бросают первую схему, и предложить, как его упростить.\nДобавить инструмент в MCP-сервер и проверить, что помощник пользуется им без подсказок.\n\nЧто для нас важно\nОпыт коммерческой разработки на TypeScript: Node.js или React.\nПривычка работать с ИИ-помощниками вроде Claude Code и Cursor и проверять за ними результат.\nУмение самому заглянуть в данные и сделать вывод.\nСамостоятельность: вы сами доводите идею до выпущенного изменения, длинной цепочки согласований у нас нет.\n\nСтек\nЯзык: TypeScript.\nСервер: Node.js и NestJS.\nКабинет: React.\nДанные и очереди: MongoDB, PostgreSQL, Redis и RabbitMQ.\n\nГлавное\nИИ для нас инструмент, а не обязательная часть каждой задачи. Результат работы - проверенная гипотеза, понятный план или выпущенное улучшение.\n\nКлючевые навыки: TypeScript, Node.js, React",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:56",
+  "track": "ai",
+  "expected": "pass",
+  "why": "Python или TypeScript от 1,5 лет, Claude Code",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "56",
+   "url": "https://example.com/vacancy/56",
+   "title": "Маг-вайбкодер (Vibe Coding Shaman)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "от 160 000 ₽ за месяц, до вычета налогов; опыт 1–3 года; полная занятость; 5/2, 6 или 8 часов; удалённо (Иваново)\n\nО компании\n[скрыто] — AI-ассистент для поиска работы. Она подбирает вакансии, откликается от лица пользователя и ведёт его до оффера. Мы не просто компания, мы энергетическое поле, которое по случайному совпадению зарегистрировано как ООО.\nМы верим, что код не пишется, а ченнелится. Баги — это непроработанные травмы репозитория, а техдолг — родовая карма предыдущих разработчиков, которую нам предстоит отработать вместе.\nУ нас нет иерархии, есть вибрационные уровни. Нет дедлайнов, есть точки бифуркации. Нет «упал прод», есть «прод проходит через трансформацию».\n\nЧем предстоит заниматься:\n- Ченнелить фичи из информационного поля через Cursor и Claude Code. Вайбкодинг для нас не тренд, а древняя практика, которую мы бережно возрождаем.\n- Писать промпты из состояния наполненности. Промпт, написанный из дефицита, даёт галлюцинации. Это доказано на нашем опыте.\n- Проводить код-ревью по Таро. Башня — реверт. Колесо Фортуны — мержим в пятницу. Повешенный — MR висит с прошлого спринта, отпускаем его с любовью.\n- Планировать релизы по лунному календарю. В ретроградный Меркурий действует кармический код-фриз: деплоим только хотфиксы и только после окуривания сервера пало санто.\n- Чистить кодовую базу от застоявшейся энергии: удалять старые ветки с благодарностью, закрывать забытые TODO с прощальным ритуалом, освобождать utils.py, который давно перестал нас наполнять.\n- Держать пайплайн зелёным. Зелёный CI — признак открытой анахаты всей команды.\n- Вместо git blame практиковать git forgive.\n- Участвовать в утреннем энергетическом стендапе. Вместо «что сделал вчера» отвечаем на вопрос «каким ресурсом я пришёл в этот спринт».\n- Перед планированием спринта медитировать в команде и сонастраиваться с беклогом. Story points считаем в нумерологии.\n\nЧто для нас важно:\n- Коммерческий опыт разработки от 1,5 лет на Python или TypeScript (да, даже у шаманов бывают требования).\n- Уверенная работа с AI-инструментами: Cursor, Claude Code, Codex. Вы умеете попросить у нейросети правильно, и Вселенная (нейросеть) отвечает вам рабочим кодом.\n- Умение чувствовать продукт и пользователя на тонком плане.\n- Принятие того, что 500-я ошибка — это тоже ответ.\n- Осознанность: вы читаете логи не умом, а сердцем. Но Loki тоже открываете.\n\nБудет плюсом: (шуточные пункты — асцендент, расстановки, «Квантовый тимлид»…)\n\nЧто мы предлагаем:\n- Полную удалёнку и гибкий график, синхронизированный с вашим биоритмом, циркадными ритмами и фазами Луны.\n- Зарплату по итогам собеседования.\n- Задачи в области AI и автоматизации. Каждая из них — урок, который вам послан.\n- Влияние на процессы, продукт и эгрегор команды.\n\nКак откликнуться:\nВ сопроводительном письме укажите свой знак зодиака, любимую LLM и то, что вы чувствуете, глядя на node_modules. На отбор это не влияет, просто нам интересно.\nОтклики, отправленные через [скрыто], считаются кармически чистыми 🔮",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:57",
+  "track": "ai",
+  "expected": "pass",
+  "why": "AI-автоматизация: любой язык, Claude Code/Codex, удалённо из любой точки мира",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "57",
+   "url": "https://example.com/vacancy/57",
+   "title": "AI Automation Engineer (Инженер по AI-автоматизации)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "от 100 000 ₽ за месяц, на руки; опыт 1–3 года; полная занятость; 5/2; удалённо (офис — Новосибирск, Академгородок)\n\n[скрыто] — это команда из профессионалов, объединенных любовью к играм. Главный офис компании располагается в самом сердце Сибири, Новосибирском Академгородке, а издательский офис находится в США.\nОсновное направление деятельности [скрыто] — создание игр для мобильных телефонов. Ежемесячно в наши игры играет более 4 миллионов человек со всего мира, а общее количество установок игр компании превышает 120 миллионов.\nИщем инженера для развития направления AI-автоматизации в нашей компании.\nМы активно внедряем LLM, AI-агентов и современные AI-инструменты в процессы разработки и эксплуатации наших продуктов.\nИщем инициативного инженера, который будет заниматься созданием и внедрением таких решений: от автоматизации тестирования игр до разработки внутренних сервисов и различных продуктов компании.\nГрафик работы: полная занятость, удаленная работа из любой точки мира или в нашем комфортном офисе в Академгородке.\n\nЗадачи:\nИнтеграция AI-инструментов в процессы компании\nОрганизация тестирования игр с использованием LLM\nАвтоматизация сервисов поддержки и devops-задач\nРазвитие и улучшение процессов CI/CD\nВайбкодинг сервисов и агентов для различных задач компании\n\nТребования:\nВысшее образование в области информатики и вычислительной техники\nЗнание ООП, структур данных и алгоритмов\nПонимание принципов работы сетей, HTTP и API\nУверенное знание одного или нескольких языков программирования\nОпыт использования LLM, AI-инструментов Claude Code, Codex и других\nУмение быстро и качественно решать поставленные задачи\nУмение четко формулировать и выражать свои мысли\nВысшее образование\nЖелание решать интересные задачи современными инструментами\nЖелание учиться и развиваться как профессионал\nГотовность выполнить тестовое задание\n\nМы предлагаем:\nКонкурентную зарплату (определяется по результатам собеседования); интересные задачи и возможности роста; гибкий график работы; возможность работать удаленно; оплачиваемый отпуск и больничный; официальное трудоустройство и белая зарплата.\n\nМы ждём от Вас: Резюме; Готовность выполнить тестовое задание",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:58",
+  "track": "ai",
+  "expected": "pass",
+  "why": "внутренние системы «с помощью AI», стек не важен, удалённо из любой точки мира",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "58",
+   "url": "https://example.com/vacancy/58",
+   "title": "AI-разработчик (автоматизация бизнес-процессов)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "от 130 000 до 200 000 ₽ за месяц, на руки; опыт 1–3 года; полная занятость; 5/2; удалённо (Москва)\n\nО компании\n[скрыто] занимается гостиничными проектами и недвижимостью в России и на Бали. В Санкт-Петербурге у нас сеть мини-отелей [скрыто], на Бали бутик-отель и резиденции [скрыто] в Улувату.\nВнутренние системы мы делаем сами: CRM, учётные системы и сервисы вокруг них. Большую часть разработки ведём с помощью AI.\n\nКого мы ищем\nЧеловека в команду на постоянной основе, который возьмёт на себя развитие этих систем и автоматизацию наших процессов.\nРабота устроена так: разобраться, как процесс идёт в бизнесе, разложить его на шаги и собрать решение с помощью AI. Нам важно, чтобы вы вникали в то, как всё работает, а не просто выполняли ТЗ. И мы ценим скорость: с AI многое сейчас делается в разы быстрее, чем раньше, и нам хочется работать именно так.\n\nЧто предстоит делать\n• Развивать нашу CRM и внутренние учётные системы.\n• Делать новые внутренние сервисы.\n• Разбирать рабочие процессы компании и автоматизировать то, что можно автоматизировать.\n• Предлагать свои идеи, что ещё можно улучшить.\n\nВы нам подходите, если:\n• умеете описать бизнес-процесс и перевести его на технический язык;\n• у вас есть опыт выстраивания бизнес-процессов, бизнес-аналитики или разработки уровня senior (не только написание кода, но и архитектура). Инженерный опыт тоже подойдёт;\n• уже работаете с современными AI-инструментами и понимаете, как они устроены. Какими именно, не важно. Полгода практики достаточно, если за ними стоит сильная база;\n• быстро разбираетесь в новом и легко меняете привычные способы работы;\n• умеете работать самостоятельно и удалённо.\n\nБудет плюсом:\n• опыт разработки CRM, ERP или учётных систем.\n\nСкорее всего, не подойдёт, если:\n• вы начинающий разработчик;\n• предпочитаете работать по старинке и не хотите использовать AI;\n• вам комфортнее, когда задачу полностью продумали за вас;\n• вам некомфортно работать, когда вводные быстро меняются.\n\nУсловия\n• Удалённая работа из любой точки мира.\n• 130–200 тыс. руб. в месяц на руки. На старте договариваемся о фиксированном окладе, дальше доход растёт вместе с темпом и качеством вашей работы.\n• Постоянные задачи в команде, а не разовый проект.\n• Всё, что вы сделаете, сразу идёт в работу отелей, поэтому результат вашей работы и его качество видны мгновенно.\n\nКак проходит отбор\nСначала мы смотрим резюме и сопроводительное письмо. Подходящим кандидатам даём небольшое тестовое задание. В нём нам важнее не готовый результат, а ход мыслей: как вы подходите к задаче, какие AI-инструменты и промпты используете. После тестового - собеседование.\n\nКак откликнуться\nВ сопроводительном письме коротко расскажите:\n• какой у вас опыт: выстраивание процессов, аналитика, разработка или что-то другое;\n• какими AI-инструментами пользуетесь и для чего;\n• один-два примера процессов или сервисов, которые вы автоматизировали или сделали сами (ссылки приветствуются);\n• ваши зарплатные ожидания.\n\nКлючевые навыки: Автоматизация бизнес-процессов, Оптимизация бизнес-процессов, Бизнес-анализ, Искусственный интеллект, Анализ бизнес-процессов, Проектирование архитектуры, Моделирование бизнес-процессов",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:59",
+  "track": "ai",
+  "expected": "pass",
+  "why": "🤔: ежедневно Claude Code, React + TypeScript, удалёнка РБ; нужен коммерческий Python от 1 года",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "59",
+   "url": "https://example.com/vacancy/59",
+   "title": "Python-разработчик (fullstack, Junior+/Middle)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "Опыт 1–3 года; зарплата не указана; удалённо, ТК РБ (адрес — Минск, Вязынская улица, 10)\n\nЧем Вы будете заниматься\nразрабатывать модули платформы промышленной аналитики: приём данных с оборудования завода, расчёты и детекторы отклонений, API, экраны;\nписать backend на Python и FastAPI и запросы к PostgreSQL на больших объёмах данных (миллионы строк, временные ряды);\nделать экраны на React и TypeScript: таблицы, графики, формы;\nпокрывать код unit-и e2e-тестами — без тестов задача не считается готовой;\nдоводить задачу от тикета до работающего стенда: код, миграция, тесты, документация, проверка после выката;\nработать в паре с AI-ассистентами и отвечать за результат, который они выдают.\n\nМы ожидаем, что Вы\nимеете опыт коммерческой разработки на Python от 1 года;\nуверенно пишете на Python 3 с аннотациями типов;\nработали с FastAPI: роутеры, dependency injection, Pydantic, фоновые задачи;\nзнаете, SQL и PostgreSQL: join'ы, агрегаты, оконные функции, индексы, умеете прочитать план запроса;\nработали с SQLAlchemy (у нас Core, без ORM) и миграциями схемы;\nпишете тесты на pytest и понимаете, чем unit отличается от e2e;\nзнаете основы React и TypeScript: можете собрать экран из готовых компонентов и подключить его к API;\nиспользуете Docker и docker compose в повседневной работе;\nуверенно работаете с Git и командной строкой Linux, понимаете, как устроен CI (у нас GitHub Actions);\nежедневно используете AI-инструменты в разработке (Claude Code, Cursor, Codex или аналоги): умеете поставить задачу агенту, дать ему контекст, проверить результат и не принять код, который не понимаете;\nчитаете техническую документацию на английском.\n\nБудет плюсом\nопыт с промышленными данными: ПЛК, SCADA, OPC UA, временные ряды, телеметрия;\nпартиционирование, RLS и оптимизация тяжёлых запросов в PostgreSQL;\nочереди задач и планировщики (APScheduler, Celery или аналоги);\nMySQL — источники данных на заводах;\nPrometheus, Grafana, структурированные логи;\nPlaywright, Vitest;\nRecharts или другие библиотеки графиков;\nnginx, Ansible, blue-green-деплой;\nинтеграция LLM по API в продукт;\nопыт разработки под Windows (агенты сбора данных стоят на ПК завода);\nинженерно-техническое образование или опыт на производстве.\n\nМы предлагаем:\nудалённый формат работы;\nграфик 5/2, с 10:00 до 19:00 по минскому времени, час на обед;\nоформление согласно ТК РБ.\n* Перспективная вакансия",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "hh:60",
+  "track": "ai",
+  "expected": "pass",
+  "why": "🤔: LLM-сервисы, агенты, MCP, офис в Минске; оговорки: основной Python, «ведущий» без подчинённых",
+  "vacancy": {
+   "source": "hh",
+   "source_id": "60",
+   "url": "https://example.com/vacancy/60",
+   "title": "Ведущий разработчик (AI-проекты)",
+   "company": "[скрыто]",
+   "location": null,
+   "remote": null,
+   "text": "Опыт 1–3 года; зарплата не указана; Минск, проспект Победителей, 100 (офис)\n\nТехнические навыки:\nPython, FastAPI, REST API, JSON, SQL, Git.\nИнтеграция LLM: API моделей, structured output, tool calling.\nИИ-агенты: многошаговые сценарии, интеграции через MCP.\nRAG: эмбеддинги, индексация документов, векторный поиск.\nЛокальный инференс: Ollama, llama.cpp или vLLM.\nАвтоматизация: Bash, Python-скрипты, интеграция внутренних систем.\nРазвёртывание: Linux, Docker Compose, systemd, Nginx/Caddy.\nЭксплуатация: логи, метрики, диагностика сбоев и узких мест.\nТестирование LLM-сервисов: оценка качества ответов, замеры задержки и пропускной способности, A\\B-тестирование.\n\nЧем предстоит заниматься:\nРазрабатывать Python-сервисы на базе LLM и интегрировать их с внутренними системами через API.\nСоздавать RAG, CAG-ассистентов по внутренним документам с учётом прав доступа и ссылками на источники. Разработка агентов и MCP-серверов.\nРеализовывать многошаговые сценарии с вызовом инструментов и подтверждением действий сотрудником.\nРазворачивать сервисы в Linux и Docker, подключать облачные и локальные модели.\nСобирать тестовые наборы, проверять качество после изменений, замерять задержку и стоимость обработки.\nНастраивать логирование и мониторинг, разбирать сбои, документировать развёртывание и обновления.\n\nНаши условия:\nВ команде есть аналогичные специалисты,\nИнтересные кейсы: никакой рутины «перезагрузи 1С». Только действительно сложные, требующие мозгового штурма задачи.\nЗарплата: обсуждаем индивидуально, ориентируемся на опыт и знания конкретного кандидата,\nОфициальное оформление по ТК РБ, выплаты 2 раза в месяц,\nФормат работы: офис в Минске.\nУдаленная работа обсуждается после прохождения испытательного срока.",
+   "posted_at": "2026-11-28T00:00:00+03:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "telegram:9#ai",
+  "track": "ai",
+  "expected": "no",
+  "why": "AI-фулстек, но удалёнка только из РФ",
+  "vacancy": {
+   "source": "telegram",
+   "source_id": "9",
+   "url": "https://example.com/vacancy/9",
+   "title": "Senior Fullstack инженер (AI)",
+   "company": null,
+   "location": null,
+   "remote": null,
+   "text": "🎯 Senior Fullstack инженер (AI)\n📍 Location: 🇷🇺 Remote (Russia)\n\n📅 Published: 23 October 2026\n\n🏢 Company: [скрыто]\n📝 Description: Senior Fullstack инженер (AI): Развитие продукта в сфере ортодонтии по всему стеку — от Python-бэкен...\n\n💵 Salary: 250 000 – 350 000 ₽\n\n👉 APPLY NOW",
+   "posted_at": "2026-10-23T14:35:46+00:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "telegram:10#ai",
+  "track": "ai",
+  "expected": "no",
+  "why": "AI-фулстек, но удалёнка только из Великобритании",
+  "vacancy": {
+   "source": "telegram",
+   "source_id": "10",
+   "url": "https://example.com/vacancy/10",
+   "title": "Senior Fullstack Developer (AI)",
+   "company": null,
+   "location": null,
+   "remote": null,
+   "text": "🎯 Senior Fullstack Developer (AI)\n📍 Location: 🌍 Remote (United Kingdom)\n\n📅 Published: 23 October 2026\n\n🏢 Company: [скрыто]\n📝 Description: Senior Fullstack Developer (AI): Building and enhancing web applications, desktop software, and clou...\n\n💵 Salary: 70 000 – 85 000 £\n\n💡 Don't want to pay Hirify? Search this job on the company's LinkedIn job board\n\n👉 APPLY NOW",
+   "posted_at": "2026-10-23T14:52:14+00:00",
+   "skills": [],
+   "links": []
+  }
+ },
+ {
+  "key": "telegram:13#ai",
+  "track": "ai",
+  "expected": "no",
+  "why": "AI Engineer, но офис на Кипре и релокация",
+  "vacancy": {
+   "source": "telegram",
+   "source_id": "13",
+   "url": "https://example.com/vacancy/13",
+   "title": "Вакансия Full-stack AI Engineer в [скрыто], от 5 000 до 6 000 €, г. Лимасол, Кипр, релокейт, офис, фуллтайм",
+   "company": null,
+   "location": null,
+   "remote": null,
+   "text": "🔥 Вакансия Full-stack AI Engineer в [скрыто], от 5 000 до 6 000 €, г. Лимасол, Кипр, релокейт, офис, фуллтайм\n\n⭐ Современный прикладной AI-стек без воды: MCP-серверы, OpenRouter, Trigger.dev и evaluation\n⭐ Необычная задача: ревьюить код и проверять PR не только живых людей, но и самих AI-агентов\n⭐ Прозрачные условия: внятная зарплатная вилка (5000-6000 € на руки) и понятная роль внутреннего IDP-продукта",
+   "posted_at": "2026-10-23T13:32:07+00:00",
+   "skills": [],
+   "links": []
   }
  }
 ]

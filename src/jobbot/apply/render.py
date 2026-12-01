@@ -5,12 +5,14 @@ import re
 import shutil
 import subprocess
 import tempfile
+from collections.abc import Callable
 from html import escape
 from pathlib import Path
 from string import Template
 
 from jobbot.apply.master import Master, _month
 
+MAX_PAGES = 2
 TEMPLATE = Path(__file__).parent / "templates" / "cv.html"
 EDGE_PATHS = [
     Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
@@ -19,10 +21,12 @@ EDGE_PATHS = [
 LABELS = {
     "ru": {"summary": "О себе", "skills": "Навыки", "learning": "Изучаю", "experience": "Опыт работы",
            "education": "Образование", "languages": "Языки", "present": "н. в.", "stack": "Стек",
-           "previous": "До IT", "own_projects": "Личные проекты", "link": "Код"},
+           "previous": "До IT", "own_projects": "Личные проекты", "link": "Код", "site": "Сайт",
+           "workflow": "Как работаю с AI-агентами"},
     "en": {"summary": "Summary", "skills": "Skills", "learning": "Learning", "experience": "Experience",
            "education": "Education", "languages": "Languages", "present": "Present", "stack": "Stack",
-           "previous": "Before IT", "own_projects": "Personal projects", "link": "Code"},
+           "previous": "Before IT", "own_projects": "Personal projects", "link": "Code", "site": "Live",
+           "workflow": "How I work with AI agents"},
 }
 CONTACT_ORDER = ("phone", "email", "telegram", "linkedin")  # github comes last, from contacts or the master
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -37,7 +41,8 @@ def build_html(cv: dict, master: Master, contacts: dict, photo_uri: str | None, 
     photo = f'<img class="photo" src="{escape(photo_uri)}" alt="">' if cv.get("photo", True) and photo_uri else ""
 
     def jobs(own: bool) -> str:
-        return "".join(_project(b, master, lang) for b in cv.get("projects", []) if master.is_own(b["project"]) == own)
+        return "".join(_project(b, master, lang) for b in cv.get("projects", [])
+                       if master.is_own(b["project"]) == own and variant.shows(master.project(b["project"])))
 
     def skills() -> str:
         # always all of the variant's groups, in its order (an important one must never end up in the middle)
@@ -52,6 +57,7 @@ def build_html(cv: dict, master: Master, contacts: dict, photo_uri: str | None, 
         "skills": skills,
         "own_projects": lambda: jobs(own=True),
         "experience": lambda: jobs(own=False),
+        "workflow": lambda: _list(item[lang] for item in master.workflow) if master.workflow else "",
         "previous": lambda: _list(item[lang] for item in master.previous) if master.previous else "",
         "education": lambda: _list(e[lang] for e in master.education) if master.education else "",
         "languages": lambda: _list(item[lang] for item in master.languages) if master.languages else "",
@@ -67,10 +73,18 @@ def build_html(cv: dict, master: Master, contacts: dict, photo_uri: str | None, 
         stack_line=(f'<div class="stack-line">{escape(" · ".join(variant.header_stack))}</div>'
                     if variant.header_stack else ""),
         location=escape(master.location[lang]),
-        contacts=" · ".join(_contact_link(k, v) for k, v in contact_values.items() if v),
+        contacts=_contact_lines(contact_values),
         photo=photo,
         sections="\n".join(sections),
     )
+
+
+def _contact_lines(values: dict) -> str:
+    """Phone, email and Telegram, then the profile links on a new line: no "·" is left at the end of a line."""
+    profiles = ("linkedin", "github")
+    lines = [[_contact_link(k, v) for k, v in values.items() if v and (k in profiles) == second]
+             for second in (False, True)]
+    return "<br>".join(" · ".join(line) for line in lines if line)
 
 
 def _contact_link(kind: str, value: str) -> str:
@@ -102,8 +116,14 @@ def _project(block: dict, master: Master, lang: str) -> str:
     period = f"{_period(p['start'], lang)} — {_period(p['end'], lang) if p.get('end') else label['present']}"
     about = f'<p class="about">{escape(p["about"][lang])}</p>' if p.get("about") else ""
     stack = about + (f'<p class="stack">{label["stack"]}: {escape(", ".join(p["stack"]))}</p>' if p.get("stack") else "")
+    links = []
+    if site := p.get("site"):  # {"url", "note"?: {"ru", "en"}}; the note says what the site is, e.g. a test version
+        note = f' ({escape(site["note"][lang])})' if site.get("note") else ""
+        links.append(f'{label["site"]}{note}: {_contact_link("link", site["url"])}')
     if p.get("link"):
-        stack += f'<p class="stack">{label["link"]}: {_contact_link("link", p["link"])}</p>'
+        links.append(f'{label["link"]}: {_contact_link("link", p["link"])}')
+    if links:
+        stack += f'<p class="stack">{" · ".join(links)}</p>'
     bullets = _list(b["text"] for b in block.get("bullets", []))
     return (f'<div class="job"><div class="job-head"><span><b>{escape(p["role"][lang])}</b> — '
             f'{escape(p["company"][lang])}</span><span class="period">{period}</span></div>{stack}{bullets}</div>')
@@ -123,6 +143,19 @@ def pdf_pages(data: bytes) -> int:
         return leaves
     counts = [int(c) for c in re.findall(rb"/Count\s+(\d+)", data)]
     return max(counts, default=0)
+
+
+def fit_pdf(print_pdf: Callable[[bool], int]) -> tuple[int, bool]:
+    """Choose the layout. `print_pdf(compact)` prints the PDF and returns its page count. The compact layout
+    stays only if it brings the CV to one page or into the limit. Returns (pages, compact); the last PDF
+    printed is the chosen one."""
+    pages = print_pdf(False)
+    if pages == 1:
+        return 1, False
+    compact_pages = print_pdf(True)
+    if compact_pages == 1 or compact_pages <= MAX_PAGES < pages:
+        return compact_pages, True
+    return print_pdf(False), False
 
 
 def find_edge() -> Path:

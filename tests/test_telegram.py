@@ -147,3 +147,56 @@ def test_drops_posts_that_open_with_resume_without_a_hashtag():
 
     assert not [v.title for v in vacancies if "Резюме" in v.title]
     assert any(v.title.startswith("Вакансия Full-stack AI Engineer") for v in vacancies)
+
+
+def title_and_company(*lines):
+    text = "<br/>".join(lines)
+    html = (f'<div class="tgme_widget_message" data-post="itjobs_nocode/1">'
+            f'<div class="js-message_text">{text}</div></div>')
+    [v] = parse_channel_page(html, "itjobs_nocode")
+    return v.title, v.company
+
+
+LONG_COMPANY = "Simple. Дирекция по информационным технологиям"
+
+
+def test_long_company_above_the_role_is_recognised_in_a_vacancy_card():
+    tags = "#middle #гибрид #офис"
+    salary = "от 210 000 ₽ за месяц, на руки"
+
+    assert title_and_company(tags, "", LONG_COMPANY, "AI-разработчик", "Опыт работы: 3–6 лет",
+                             "Полная занятость") == ("AI-разработчик", LONG_COMPANY)
+    assert title_and_company(tags, "", LONG_COMPANY, "AI-разработчик", salary,
+                             "Опыт работы: 1–3 года") == ("AI-разработчик", LONG_COMPANY)
+
+
+def test_long_opening_phrase_is_not_a_company():
+    intro = "Привет! Мы растём и ищем нового человека в команду"
+
+    assert title_and_company("#вакансия", "", intro, "Frontend-разработчик",
+                             "Удалённо, полная занятость") == (intro, None)
+    assert title_and_company("#вакансия", "", intro, "", "Frontend-разработчик",
+                             "Опыт работы: 3–6 лет") == (intro, None)
+    assert title_and_company(intro, "Нужен разработчик на Angular", "Что делать:", "писать код",
+                             "Опыт работы: 3–6 лет") == (intro, None)
+
+
+def test_ai_role_under_the_company_is_the_title():
+    for role in ["Вайбкодер", "Вейб-кодер", "Vibe Coder", "Product Builder", "Автоматизатор на Claude Code",
+                 "AI Programmer"]:
+        assert title_and_company("#middle", "", "ACME", role, "Полная занятость") == (role, "ACME")
+        assert title_and_company("#middle", "", LONG_COMPANY, role, "Опыт работы: 1–3 года") == (role, LONG_COMPANY)
+        assert title_and_company("#middle", "", role, "ACME", "Опыт работы: 1–3 года") == (role, None)
+
+
+def test_broader_ai_role_words_count_only_in_a_vacancy_card():
+    for role in ["Специалист по автоматизации (ИИ)", "ИИ-интегратор", "AI Builder", "Специалист по вайбкодингу"]:
+        assert title_and_company("#middle", "", "ACME", role, "Опыт работы: 1–3 года") == (role, "ACME")
+    news = "Новости недели"
+    assert title_and_company(news, "Вышла новая версия Claude Code", "Что изменилось") == (news, None)
+
+
+def test_company_named_after_automation_stays_a_company():
+    for company in ["Центр автоматизации", "Системный интегратор КРОК", "Builder.ai"]:
+        assert title_and_company("#middle", "", company, "AI-разработчик",
+                                 "Опыт работы: 3–6 лет") == ("AI-разработчик", company)

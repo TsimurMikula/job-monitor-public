@@ -1,4 +1,5 @@
-"""Cheap pre-check for the hourly cron: is a real run due? Standard library only (runs before pip install)."""
+"""Cheap pre-check for automatic calls (the hourly Worker and the backup cron): is a real run due?
+Standard library only (runs before pip install)."""
 
 import os
 import sys

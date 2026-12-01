@@ -1,3 +1,4 @@
+import json
 from datetime import datetime, timedelta, timezone
 
 from jobbot.state import ChannelState, State
@@ -71,7 +72,8 @@ def test_maybe_digest_queue_survives_save_and_load_and_old_files_still_load(tmp_
 
     v = Vacancy("habr", "1", "https://career.habr.com/vacancies/1", "Angular", "ACME", None, True, "text",
                 datetime(2026, 10, 25, 10, 0, tzinfo=MINSK))
-    state = State(maybe=[Maybe(v, "неясен формат", "openai/gpt-oss-20b", datetime(2026, 10, 26, 12, 0, tzinfo=MINSK))],
+    at = datetime(2026, 10, 26, 12, 0, tzinfo=MINSK)
+    state = State(maybe=[Maybe(v, "неясен формат", "openai/gpt-oss-20b", at, tracks=("angular", "ai"))],
                   last_digest=date(2026, 10, 25))
     save_state(state, tmp_path / "state.json")
     assert load_state(tmp_path / "state.json") == state
@@ -79,3 +81,17 @@ def test_maybe_digest_queue_survives_save_and_load_and_old_files_still_load(tmp_
     (tmp_path / "old.json").write_text('{"seen": {}, "next_run": null}', encoding="utf-8")
     old = load_state(tmp_path / "old.json")
     assert old.maybe == [] and old.last_digest is None
+
+
+def test_maybe_saved_before_the_tracks_belongs_to_the_main_track(tmp_path):
+    from jobbot.state import Maybe
+    from jobbot.vacancy import Vacancy
+
+    at = datetime(2026, 11, 30, 12, 0, tzinfo=MINSK)
+    path = tmp_path / "state.json"
+    save_state(State(maybe=[Maybe(Vacancy("habr", "1", "u", "t", "c", None, True, "", None), "s", "m", at)]), path)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    del data["maybe"][0]["tracks"]
+    path.write_text(json.dumps(data), encoding="utf-8")
+
+    assert load_state(path).maybe[0].tracks == ("angular",)

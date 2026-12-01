@@ -7,7 +7,7 @@ import yaml
 
 from jobbot.apply.check import check_application
 from jobbot.apply.master import load_master, parse_master
-from jobbot.apply.render import build_html, pdf_pages
+from jobbot.apply.render import build_html, fit_pdf, pdf_pages
 
 FIXTURES = Path(__file__).parent / "fixtures" / "apply"
 MASTER = load_master(FIXTURES / "master.yaml")
@@ -102,7 +102,7 @@ def test_skill_synonym_from_any_group_is_known_but_other_technology_is_not(tmp_p
 def test_master_skill_groups_feed_skill_names_and_known_terms():
     assert MASTER.skill_names() == {"angular", "angular 17", "angular 2+", "typescript", "ts", "rxjs", "ngxs",
                                     "konva", "konva.js"}
-    assert {"konva.js", "nestjs"} <= MASTER.known_terms()
+    assert {"konva.js", "nestjs"} <= MASTER.known_terms(MASTER.variant(None))
 
 
 def test_every_fact_of_the_master_is_in_the_cv_in_any_order(tmp_path):
@@ -111,6 +111,17 @@ def test_every_fact_of_the_master_is_in_the_cv_in_any_order(tmp_path):
 
     trimmed = cv("en", projects=[{"project": "p1", "bullets": cv("en")["projects"][0]["bullets"][:1]}])
     assert any("p1.f2" in e for e in errors(folder(tmp_path, en=trimmed)))
+
+
+def test_one_bullet_may_join_several_facts_and_covers_all_of_them(tmp_path):
+    def joined(facts, text):
+        return errors(folder(tmp_path, ru=cv(projects=[{"project": "p1", "bullets": [{"fact": facts, "text": text}]}])))
+
+    both = MASTER.facts["p1.f1"]["ru"] + ". " + MASTER.facts["p1.f2"]["ru"]
+    assert joined(["p1.f1", "p1.f2"], both) == []
+    assert any("p1.f2" in e for e in joined(["p1.f1"], MASTER.facts["p1.f1"]["ru"]))  # p1.f2 is missing
+    assert any("77" in e for e in joined(["p1.f1", "p1.f2"], both + ", 77 библиотек"))
+    assert any("p1.f9" in e for e in joined(["p1.f1", "p1.f2", "p1.f9"], both))
 
 
 def test_skills_in_the_cv_json_are_an_error_they_come_from_the_master(tmp_path):
@@ -209,6 +220,12 @@ def test_contacts_are_links_to_the_right_addresses():
     assert '<a href="https://github.com/example">github.com/example</a>' in html  # from the master, https:// hidden
 
 
+def test_profile_links_start_a_new_line_without_a_dangling_separator():
+    html = build_html(cv("en"), MASTER, {**CONTACTS, "linkedin": "linkedin.com/in/ivan"}, photo_uri=None)
+    assert 'ivan@example.com</a><br><a href="https://linkedin.com/in/ivan">' in html
+    assert "· <br>" not in html and " ·<br>" not in html
+
+
 def test_compact_layout_is_marked_on_the_body():
     assert '<body class="compact">' in build_html(cv("en"), MASTER, CONTACTS, None, compact=True)
     assert '<body class="">' in build_html(cv("en"), MASTER, CONTACTS, None)
@@ -227,7 +244,7 @@ def test_pdf_page_count(count):
 
 # --- variants: a second CV (AI track) from the same master; the default CV must not change ---
 
-def _ai_master():
+def _ai_data():
     data = yaml.safe_load((FIXTURES / "master.yaml").read_text(encoding="utf-8"))
     data["skills"][0]["id"] = "frontend"
     data["skills"].append({"group": {"ru": "LLM", "en": "LLM"}, "id": "llm", "only": ["ai"],
@@ -235,7 +252,7 @@ def _ai_master():
     data["projects"][0]["facts"].append({"id": "p1.f3", "only": ["ai"], "ru": "Каждый день работаю с AI-агентами",
                                          "en": "Work with AI agents every day"})
     data["own_projects"] = [{
-        "id": "bot", "company": {"ru": "Бот вакансий", "en": "Job bot"},
+        "id": "bot", "only": ["ai"], "company": {"ru": "Бот вакансий", "en": "Job bot"},
         "role": {"ru": "Автор", "en": "Author"}, "start": "2026-10", "end": None, "link": "github.com/example/bot",
         "about": {"ru": "Бот на Python", "en": "A Python bot"}, "stack": ["Python", "Docker"],
         "facts": [{"id": "bot.f1", "ru": "Eval на 50 вакансиях", "en": "Eval on 50 vacancies"}]}]
@@ -245,10 +262,10 @@ def _ai_master():
         "header_stack": ["Python", "LLM API", "Angular"],
         "sections": ["summary", "own_projects", "experience", "skills", "languages"],
         "skill_groups": ["llm", "frontend"]}}
-    return parse_master(data)
+    return data
 
 
-AI = _ai_master()
+AI = parse_master(_ai_data())
 
 
 def ai_cv(lang="ru", **overrides):
@@ -281,9 +298,18 @@ def test_variant_only_fact_in_the_default_cv_is_an_error(tmp_path):
     assert any("p1.f3" in e for e in ai_errors(folder(tmp_path, ru=extra)))
 
 
-def test_own_project_in_a_cv_without_that_section_is_an_error(tmp_path):
+def test_ai_only_project_in_the_default_cv_is_an_error_and_is_not_rendered(tmp_path):
     extra = cv(projects=[*cv()["projects"], {"project": "bot", "bullets": [{"fact": "bot.f1", "text": "Eval"}]}])
-    assert any("bot" in e for e in ai_errors(folder(tmp_path, ru=extra)))
+    assert any("bot" in e and "ai" in e for e in ai_errors(folder(tmp_path, ru=extra)))
+    assert "Бот вакансий" not in build_html(extra, AI, CONTACTS, photo_uri=None)
+
+
+def test_own_project_in_a_variant_without_that_section_is_an_error(tmp_path):
+    data = _ai_data()
+    data["variants"]["ai"]["sections"].remove("own_projects")
+    path = folder(tmp_path, ru=ai_cv("ru"), en=ai_cv("en"))
+    issues = check_application(path, parse_master(data), VOCAB, STAMPS, CONTACTS, TODAY)
+    assert any("bot" in i.message and "own_projects" in i.message for i in issues)
 
 
 def test_variant_cv_passes_with_its_facts_and_requires_all_of_them(tmp_path):
@@ -299,7 +325,7 @@ def test_unknown_variant_is_an_error(tmp_path):
 
 
 def test_own_project_stack_is_known_but_does_not_count_as_experience():
-    assert "docker" in AI.known_terms()
+    assert "docker" in AI.known_terms(AI.variant("ai"))
     assert AI.experience_years(TODAY) == MASTER.experience_years(TODAY)
 
 
@@ -325,6 +351,26 @@ def test_own_project_goes_to_its_section_with_link_and_jobs_stay_in_experience()
     assert "Каждый день работаю с AI-агентами" in html
 
 
+@pytest.mark.parametrize("lang, title, line", [
+    ("ru", "Как работаю с AI-агентами", "Делю задачу на этапы"),
+    ("en", "How I work with AI agents", "Split a task into stages"),
+])
+def test_workflow_comes_from_the_master_in_every_cv_where_the_variant_puts_it(lang, title, line):
+    data = _ai_data()
+    data["workflow"] = [{"ru": "Делю задачу на этапы", "en": "Split a task into stages"}]
+    data["variants"]["ai"]["sections"] = ["summary", "workflow", "experience"]
+    master = parse_master(data)
+    section = f"<h2>{title}</h2><ul><li>{line}</li></ul>"
+
+    default = build_html(cv(lang), master, CONTACTS, photo_uri=None)
+    ai = build_html(ai_cv(lang), master, CONTACTS, photo_uri=None)
+
+    experience = {"ru": "<h2>Опыт работы</h2>", "en": "<h2>Experience</h2>"}[lang]
+    assert -1 < default.find(experience) < default.find(section)  # the default CV keeps the experience first
+    assert -1 < ai.find(section) < ai.find(experience)
+    assert title not in build_html(cv(lang), MASTER, CONTACTS, photo_uri=None)  # no lines, no section
+
+
 def test_variant_file_stem_and_default():
     assert AI.variant("ai").file_stem == "Petrov_Ivan_AI_Developer_CV"
     assert AI.variant(None).file_stem == MASTER.file_stem == "Petrov_Ivan_Frontend_Angular_CV"
@@ -338,3 +384,120 @@ def test_variant_header_stack_and_skill_groups_must_exist():
     data["variants"]["ai"] = {"file_stem": "X", "headline": {"ru": "X", "en": "X"}, "skill_groups": ["nope"]}
     with pytest.raises(ValueError, match="nope"):
         parse_master(data)
+
+
+# --- personal projects: some in every CV, some in one variant only ---
+
+def _shop_master():
+    """The AI master plus a shop for every CV; the bot stays in the AI variant only."""
+    data = _ai_data()
+    data["own_projects"].append({
+        "id": "shop", "company": {"ru": "Магазин чая", "en": "Tea shop"},
+        "role": {"ru": "Разработчик", "en": "Developer"}, "start": "2026-11", "end": None,
+        "about": {"ru": "Магазин", "en": "A shop"}, "stack": ["Angular", "Vue"],
+        "facts": [{"id": "shop.f1", "ru": "Больше 70 тестов", "en": "70+ tests"}]})
+    return parse_master(data)
+
+
+SHOP = _shop_master()
+
+
+def shop_block(lang):
+    return {"project": "shop", "bullets": [{"fact": "shop.f1", "text": SHOP.facts["shop.f1"][lang]}]}
+
+
+def shop_cv(lang="ru", make=cv, **overrides):
+    """The CV that `make` builds, plus the shop."""
+    return {**make(lang), "projects": [*make(lang)["projects"], shop_block(lang)], **overrides}
+
+
+def shop_errors(path, **kwargs):
+    issues = check_application(path, SHOP, VOCAB, STAMPS, CONTACTS, TODAY, **kwargs)
+    return [i.message for i in issues if i.level == "error"]
+
+
+def test_default_cv_needs_the_common_project_but_not_the_ai_only_one(tmp_path):
+    assert shop_errors(folder(tmp_path, ru=shop_cv("ru"), en=shop_cv("en"))) == []
+
+    found = shop_errors(folder(tmp_path, ru=shop_cv("ru"), en=cv("en")))
+    assert len(found) == 1 and "cv-en.json" in found[0] and "shop.f1" in found[0]
+
+
+def test_ai_cv_needs_both_projects(tmp_path):
+    both = {lang: shop_cv(lang, make=ai_cv) for lang in ("ru", "en")}
+    assert shop_errors(folder(tmp_path, **both)) == []
+
+    found = shop_errors(folder(tmp_path, ru=both["ru"], en=shop_cv("en", projects=ai_cv("en")["projects"][1:],
+                                                                make=ai_cv)))
+    assert any("bot.f1" in e for e in found) and any("shop.f1" in e for e in found)
+
+
+def test_summary_takes_stack_and_numbers_only_from_the_projects_its_variant_shows(tmp_path):
+    def found(summary, make=cv):
+        path = folder(tmp_path, ru=shop_cv("ru", make=make), en=shop_cv("en", make=make, summary=summary))
+        return shop_errors(path)
+
+    assert found("Developer, 4.5 years of experience, Vue, 70 tests.") == []  # the shop is in every CV
+    assert any("Docker" in e for e in found("Developer, Docker."))  # the bot is AI-only
+    assert any("50" in e for e in found("Developer, 50 vacancies."))
+    assert found("Developer, Docker, 50 vacancies.", make=ai_cv) == []
+
+
+def test_fact_with_only_null_is_for_the_default_cv_and_not_for_the_ai_one(tmp_path):
+    data = _ai_data()
+    data["projects"][0]["facts"] = data["projects"][0]["facts"][:2]
+    data["projects"][0]["facts"][1]["only"] = [None]
+    data["variants"]["ai"]["sections"] = ["summary", "experience"]
+    master = parse_master(data)
+
+    def found(facts, **extra):
+        files = {lang: cv(lang, **extra, projects=[{"project": "p1", "bullets": [
+            {"fact": f, "text": master.facts[f][lang]} for f in facts]}]) for lang in ("ru", "en")}
+        issues = check_application(folder(tmp_path, **files), master, VOCAB, STAMPS, CONTACTS, TODAY)
+        return [i.message for i in issues if i.level == "error"]
+
+    assert found(["p1.f1", "p1.f2"]) == []
+    assert any("p1.f2" in e for e in found(["p1.f1"]))  # still required in the default CV
+    assert found(["p1.f1"], variant="ai") == []
+    assert any("p1.f2" in e for e in found(["p1.f1", "p1.f2"], variant="ai"))
+
+
+@pytest.mark.parametrize("lang, line", [
+    ("ru", '<p class="stack">Сайт (тестовая версия): <a href="https://tea.example.dev">tea.example.dev</a>'
+           ' · Код: <a href="https://github.com/example/tea">github.com/example/tea</a></p>'),
+    ("en", '<p class="stack">Live (test version): <a href="https://tea.example.dev">tea.example.dev</a>'
+           ' · Code: <a href="https://github.com/example/tea">github.com/example/tea</a></p>'),
+])
+def test_project_site_is_a_link_with_its_note_next_to_the_code(lang, line):
+    data = _ai_data()
+    data["own_projects"][0].update(link="github.com/example/tea", site={
+        "url": "tea.example.dev", "note": {"ru": "тестовая версия", "en": "test version"}})
+    assert line in build_html(ai_cv(lang), parse_master(data), CONTACTS, photo_uri=None)
+
+
+@pytest.mark.parametrize("normal, compact, expected", [
+    (1, 1, (1, False)),  # fits as is
+    (2, 1, (1, True)),
+    (2, 2, (2, False)),  # compact gains nothing: keep the readable layout
+    (3, 2, (2, True)),  # over the 2-page limit
+    (3, 3, (3, False)),
+    (4, 3, (4, False)),  # still over the limit
+])
+def test_compact_layout_is_kept_only_when_it_gets_to_one_page_or_into_the_limit(normal, compact, expected):
+    printed = []
+
+    def print_pdf(is_compact):
+        printed.append(is_compact)
+        return compact if is_compact else normal
+
+    assert fit_pdf(print_pdf) == expected
+    assert printed[-1] == expected[1]  # the file left on disk is the chosen layout
+
+
+def test_sent_application_may_lack_facts_added_later_but_must_stay_truthful(tmp_path):
+    old = folder(tmp_path)  # complete before the shop appeared in the master
+    assert any("shop.f1" in e for e in shop_errors(old))
+    assert shop_errors(old, sent=True) == []
+
+    invented = cv("en", summary="Angular developer with 6 years of experience.")
+    assert any("6" in e for e in shop_errors(folder(tmp_path, en=invented), sent=True))

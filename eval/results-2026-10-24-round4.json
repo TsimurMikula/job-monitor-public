@@ -1,5 +1,5 @@
 {
- "telegram:angular_jobs_feed/2150": {
+ "telegram:1": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -28,9 +28,9 @@
     "quote": "Коммуникация на проекте на русском языке."
    }
   },
-  "summary": "Вакансия подходит по стеку и формату удалёнки, но требует более 8 лет опыта, что превышает желаемый уровень Middle/Senior для кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_remote/25176": {
+ "telegram:7": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -59,9 +59,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия интересна уровнем Senior, но стек не соответствует требованиям кандидата (нет Angular, Node.js/NestJS)."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:habr_career/76201": {
+ "telegram:11": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -93,9 +93,9 @@
     "quote": ""
    }
   },
-  "summary": "В списке нет вакансий с Angular или Node.js/NestJS, большинство позиций требуют другие технологии, уровни либо находятся за пределами Минска, поэтому они не подходят."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:job_react/5878": {
+ "telegram:15": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -129,9 +129,9 @@
     "quote": ""
    }
   },
-  "summary": "Это рекламное предложение мок‑интервью, а не вакансия, поэтому не подходит."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6098": {
+ "telegram:20": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -162,9 +162,9 @@
     "quote": "Английский на уровне чтения технической документации"
    }
   },
-  "summary": "Вакансия интересна форматом и уровнем, но не подходит, так как стек требует Qt/C++, а Angular/Node.js отсутствуют."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6105": {
+ "telegram:21": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -193,9 +193,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия предлагает удалённую работу backend‑разработки на Node.js/TypeScript, требует 4 года опыта и не требует разговорного английского, но не относится к фронтенду на Angular."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jsdevjob/2485": {
+ "telegram:23": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -228,9 +228,9 @@
     "quote": ""
    }
   },
-  "summary": "Это рекламный пост, а не описание вакансии."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:rabotafrontend/560": {
+ "telegram:25": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -261,9 +261,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия junior‑уровня, поэтому не подходит кандидату с опытом 3,5 года, ищущему middle/senior."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:rabotafrontend/576": {
+ "telegram:29": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -296,9 +296,9 @@
     "quote": ""
    }
   },
-  "summary": "Это рекламное предложение сервиса по подготовке к собеседованиям, а не вакансия."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:YotolabFrontend/1291": {
+ "telegram:31": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -328,9 +328,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия junior‑уровня для backend‑разработки без Angular, удалённая, разговорный английский не обязателен."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:YotolabFrontend/1302": {
+ "telegram:32": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -364,9 +364,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия отсутствует — это открытое тестирование игры, а не предложение работы."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JavaScript_Jobb/4334": {
+ "telegram:40": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -396,9 +396,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия ориентирована на backend‑разработку на TypeScript, требует 1–3 года опыта и не подразумевает работу с Angular, поэтому не соответствует желаемому стеку и уровню кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JavaScript_Jobb/4335": {
+ "telegram:41": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -428,9 +428,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит: основной стек – .NET, требуется минимум 5 лет опыта, а Angular упомянут лишь как плюс."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jobhunter_frontend/49": {
+ "telegram:43": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -463,9 +463,9 @@
     "quote": ""
    }
   },
-  "summary": "Текст вакансии отсутствует, поэтому нельзя оценить соответствие требованиям."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jobhunter_frontend/50": {
+ "telegram:44": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -477,7 +477,7 @@
   "answers": {
    "is_vacancy": {
     "value": "yes",
-    "quote": "Shopify Full Stack Developer — СпурАйТи, ЧУП"
+    "quote": "Shopify Full Stack Developer — [скрыто], ЧУП"
    },
    "stack": {
     "value": "no",
@@ -496,9 +496,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит, так как стек не включает Angular и Node.js/NestJS, а требует Shopify/Liquid и PHP/Laravel."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6088": {
+ "telegram:16": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -527,9 +527,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по уровню и формату удалёнки, но бекенд‑стек (ASP.NET) не входит в требуемый кандидатский стек."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jsjobru/2082": {
+ "telegram:37": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -539,7 +539,7 @@
   "answers": {
    "is_vacancy": {
     "value": "yes",
-    "quote": "Frontend Developer\nWinline, Москва"
+    "quote": "Frontend Developer\n[скрыто], Москва"
    },
    "stack": {
     "value": "yes",
@@ -558,9 +558,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по стеку и уровню, но требует работы в офисе в Москве, что не подходит кандидату из Минска, и не предполагает удалёнку."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:angular_jobs_feed/2151": {
+ "telegram:2": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -590,9 +590,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия требует опыт от 5 лет и удалённую работу только из России, а также бекенд на C#, что не подходит кандидату."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:forfrontend/7428": {
+ "telegram:3": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -625,9 +625,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия чисто бекенд на Node.js, требует работу в Варшаве, что не подходит кандидату."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:forfrontend/7436": {
+ "telegram:4": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -657,9 +657,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит: требуется работа в офисе в Санкт‑Петербурге и не предполагает Angular‑фронтенд."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:forfrontend/7437": {
+ "telegram:5": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -689,9 +689,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия предлагает удалённую работу на позицию Middle Frontend Engineer, но стек технологий и требования к английскому не указаны."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_remote/25172": {
+ "telegram:6": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -723,9 +723,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит: не указаны нужные технологии, уровень и удалёнка из Беларуси, а указано местоположение в Кипре."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_remote/25185": {
+ "telegram:8": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -757,9 +757,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит: отсутствует Angular/Node, требуемый опыт ниже уровня кандидата и работа в Москве без удалёнки."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_remote/25186": {
+ "telegram:9": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -789,9 +789,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия senior fullstack, но стек не соответствует Angular/Node/Nest, а работа удалённо только для России, что не подходит кандидату."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_remote/25187": {
+ "telegram:10": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -823,9 +823,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия старшего Fullstack разработчика удалённо из Великобритании, стек не указан, уровень подходит, но работа из Беларуси невозможна."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:javascript_jobs_feed/44428": {
+ "telegram:12": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -855,9 +855,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия удалённая для Middle/Senior JavaScript разработчика, но не указаны требуемые технологии и требования к английскому."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:javascript_jobs_feed/44446": {
+ "telegram:13": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -889,9 +889,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит: требуется релокация в Кипр и стек не содержит Angular/Node.js/NestJS."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:job_react/5867": {
+ "telegram:14": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -920,9 +920,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по стеку и уровню, но формат работы не уточнён, а требования к английскому не указаны."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6089": {
+ "telegram:17": {
   "verdict": "fit",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -949,9 +949,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит: удалённый фронтенд с указанием Angular, требуемый опыт 3–6 лет, без требования разговорного английского."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6095": {
+ "telegram:18": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -982,9 +982,9 @@
     "quote": ""
    }
   },
-  "summary": "Это вакансия на позицию junior backend (Java/Spring, Node.js) с обязательным офисным присутствием в Москве, без требований к английскому, поэтому не подходит кандидату."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6097": {
+ "telegram:19": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1014,9 +1014,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не подходит: требуется опыт с React и наличие в России, а не в Минске, и Angular в стеке отсутствует."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:JScript_jobs/6110": {
+ "telegram:22": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1047,9 +1047,9 @@
     "quote": "English level B2 or higher"
    }
   },
-  "summary": "Вакансия интересна уровнем Middle, но не подходит, так как это QA‑позиция без Angular и фронтенд‑разработки."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jsdevjob/2499": {
+ "telegram:24": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1060,7 +1060,7 @@
   "answers": {
    "is_vacancy": {
     "value": "yes",
-    "quote": "Selectel ищет fullstack-разработчика"
+    "quote": "[скрыто] ищет fullstack-разработчика"
    },
    "stack": {
     "value": "yes",
@@ -1079,9 +1079,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по стеку (Angular + Node.js) и предлагает удалённую работу, но не указаны требования к опыту и к разговорному английскому."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:rabotafrontend/563": {
+ "telegram:26": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1112,9 +1112,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по уровню, но стек и условия работы неясны, нет информации о требуемом фреймворке и возможности удалёнки из Беларуси."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:rabotafrontend/573": {
+ "telegram:27": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1144,9 +1144,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия senior JavaScript разработчика удалённо, но не указаны технологии и требования к английскому."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:rabotafrontend/575": {
+ "telegram:28": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1177,9 +1177,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия не уточняет используемый стек, уровень и ограничения по локации, поэтому нельзя оценить её соответствие требованиям кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:rabotafrontend/577": {
+ "telegram:30": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1209,9 +1209,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия интересна уровнем Middle, но не указаны требуемые технологии и условия удалённой работы из Беларуси, а про разговорный английский ничего не сказано."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:YotolabFrontend/1313": {
+ "telegram:33": {
   "verdict": "fit",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1238,9 +1238,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит: требуется Angular, уровень Middle, удалёнка без ограничений по стране и разговорный английский не требуется."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "habr:1000168612": {
+ "habr:34": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1269,9 +1269,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия Senior Angular‑разработчика с требованием минимум 5 лет опыта, что превышает текущий опыт кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "habr:1000168967": {
+ "habr:35": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1300,9 +1300,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит: требуются Angular и Node.js, предлагается удалённая работа без обязательного английского."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jsjobru/2075": {
+ "telegram:36": {
   "verdict": "fit",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1329,9 +1329,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит: Angular‑middle, удалёнка, без требования разговорного английского."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jsjobru/2086": {
+ "telegram:38": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1365,9 +1365,9 @@
     "quote": ""
    }
   },
-  "summary": "Это лишь список вакансий без деталей, поэтому невозможно оценить стек, уровень, локацию и требуемый английский."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jsjobru/2089": {
+ "telegram:39": {
   "verdict": "maybe",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1377,7 +1377,7 @@
   "answers": {
    "is_vacancy": {
     "value": "yes",
-    "quote": "Frontend-разработчик\nРТЛабс, Москва\nПолный рабочий день - Офис + удаленная"
+    "quote": "Frontend-разработчик\n[скрыто], Москва\nПолный рабочий день - Офис + удаленная"
    },
    "stack": {
     "value": "yes",
@@ -1396,9 +1396,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по стеку и уровню, но расположена в Москве с офисом, что не соответствует требованию работать в Минске или удаленно из Беларуси."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_rabota/3231": {
+ "telegram:42": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1427,9 +1427,9 @@
     "quote": "English level: B2 (Upper-Intermediate) or higher"
    }
   },
-  "summary": "Вакансия подходит: удалённая работа, уровень Middle/Senior, требуется английский, в стеке указан Angular."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jobhunter_frontend/55": {
+ "telegram:45": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1439,7 +1439,7 @@
   "answers": {
    "is_vacancy": {
     "value": "yes",
-    "quote": "Middle Frontend Developer Angular — Winline"
+    "quote": "Middle Frontend Developer Angular — [скрыто]"
    },
    "stack": {
     "value": "yes",
@@ -1458,9 +1458,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит по стеку и уровню, но требует работу в офисе в Москве, что не соответствует условиям кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:jobhunter_frontend/65": {
+ "telegram:46": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1472,7 +1472,7 @@
   "answers": {
    "is_vacancy": {
     "value": "yes",
-    "quote": "Angular Frontend-разработчик — ООО INNASOFT DIGITAL SERVICE"
+    "quote": "Angular Frontend-разработчик — ООО [скрыто]"
    },
    "stack": {
     "value": "yes",
@@ -1491,9 +1491,9 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия интересна технологически, но требует работу в офисе в Ташкенте, что не подходит кандидату из Минска."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_jobs_vakansii/2390": {
+ "telegram:47": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1524,9 +1524,9 @@
     "quote": "Уровень владения английским языком достаточен для прохождения собеседований и участия в совещаниях (B2)"
    }
   },
-  "summary": "Вакансия подходит по стеку и формату удалённой работы, но требует разговорный английский уровня B2, что не соответствует жесткому условию кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_jobs_vakansii/2401": {
+ "telegram:48": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1555,9 +1555,9 @@
     "quote": "Английский B1+, свободный русский"
    }
   },
-  "summary": "Вакансия подходит: senior Angular‑разработчик, полностью удалённо, работа над AI‑продуктом, требуются навыки из стека кандидата."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_jobs_vakansii/2410": {
+ "telegram:49": {
   "verdict": "no",
   "model": "openai/gpt-oss-120b",
   "failed": [
@@ -1588,9 +1588,9 @@
     "quote": "уровень английского B2 и выше"
    }
   },
-  "summary": "Вакансия требует 7 лет опыта, не предполагает Angular и требует уровня английского B2, поэтому не подходит кандидату."
+  "summary": "Пояснение модели в публичной копии скрыто."
  },
- "telegram:frontend_jobs_vakansii/2416": {
+ "telegram:50": {
   "verdict": "fit",
   "model": "openai/gpt-oss-120b",
   "failed": [],
@@ -1617,6 +1617,6 @@
     "quote": ""
    }
   },
-  "summary": "Вакансия подходит: требуются Angular‑разработчики уровня Middle/Senior, работа полностью удалённая, без требования английского."
+  "summary": "Пояснение модели в публичной копии скрыто."
  }
 }
