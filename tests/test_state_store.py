@@ -95,3 +95,31 @@ def test_maybe_saved_before_the_tracks_belongs_to_the_main_track(tmp_path):
     path.write_text(json.dumps(data), encoding="utf-8")
 
     assert load_state(path).maybe[0].tracks == ("angular",)
+
+
+def test_scoring_tracks_survive_save_and_load_and_old_files_still_load(tmp_path):
+    at = datetime(2026, 12, 2, 13, 0, tzinfo=MINSK)
+    state = State(scored={"habr:1": {"angular": at, "ai": at}, "ct:acme|вайбкодер": {"ai": at}})
+    state.mark_seen("habr:1", at)
+    save_state(state, tmp_path / "state.json")
+
+    saved = json.loads((tmp_path / "state.json").read_text(encoding="utf-8"))
+    assert saved["scored"]["habr:1"] == {"ai": at.isoformat(), "angular": at.isoformat()}
+    assert saved["seen"] == {"habr:1": at.isoformat()}  # `seen` keeps its old shape
+    assert load_state(tmp_path / "state.json") == state
+
+    (tmp_path / "old.json").write_text('{"seen": {"habr:1": "2026-11-29T10:00:00+03:00"}, "next_run": null}',
+                                       encoding="utf-8")
+    old = load_state(tmp_path / "old.json")
+    assert old.scored == {} and old.is_seen("habr:1")
+
+
+def test_the_previous_loader_reads_a_new_file(tmp_path):
+    """Rolling the bot back must work: the old load_state reads only the keys it knows, `scored` is ignored."""
+    at = datetime(2026, 12, 2, 13, 0, tzinfo=MINSK)
+    save_state(State(seen={"habr:1": at}, scored={"habr:1": {"ai": at}}), tmp_path / "state.json")
+    data = json.loads((tmp_path / "state.json").read_text(encoding="utf-8"))
+    data.pop("scored")
+    (tmp_path / "before.json").write_text(json.dumps(data), encoding="utf-8")
+
+    assert load_state(tmp_path / "before.json") == State(seen={"habr:1": at})

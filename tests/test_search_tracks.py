@@ -61,3 +61,62 @@ def test_applications_record_the_track_and_the_resume(tmp_path: Path):
 
     assert (old.track, old.resume) == ("angular", "")
     assert (new.track, new.resume) == ("ai", "PDF Petrov_Ivan_AI_Developer_CV")
+
+
+# --- what the bot's LLM scored by the AI profile (`scored` in the bot's state) ---
+
+def test_vacancy_the_bot_scored_for_ai_is_known_by_link_and_by_company_title():
+    state = {"seen": {"habr:5": "…"}, "dups": {},
+             "scored": {"habr:5": {"ai": "…"}, "ct:acme|вайбкодер": {"ai": "…"}}}
+    ai = known_index(EMPTY, [], state, track="ai")
+
+    assert known(card("https://career.habr.com/vacancies/5"), ai) == "бот, AI"
+    assert known(card("https://t.me/somechannel/9", company="Acme", title="Вайбкодер"), ai) == "бот, AI"
+    assert known(card("https://career.habr.com/vacancies/6"), ai) is None
+
+
+def test_vacancy_the_bot_scored_for_angular_only_is_new_for_the_ai_track():
+    state = {"seen": {"habr:5": "…"}, "dups": {"url:habr:5": {"habr": "…"}},
+             "scored": {"habr:5": {"angular": "…"}, "url:habr:5": {"angular": "…"}}}
+
+    assert known(card("https://career.habr.com/vacancies/5"), known_index(EMPTY, [], state)) == "бот"
+    assert known(card("https://career.habr.com/vacancies/5"), known_index(EMPTY, [], state, track="ai")) is None
+
+
+def test_old_bot_state_without_scored_counts_nothing_for_ai():
+    state = {"seen": {"habr:5": "…"}, "dups": {}}
+    assert known_index(EMPTY, [], state, track="ai") == {}
+
+
+def test_check_skips_for_ai_what_the_bot_scored_for_ai(tmp_path, monkeypatch, capsys):
+    """End to end: the bot's run -> state.json -> `jobbot.search check` for two AI cards."""
+    import json
+    import sys
+
+    from jobbot import search
+    from jobbot.run import run_once
+    from jobbot.state_store import save_state
+    from test_run import NOW as RUN_AT
+    from test_run import RULES, FakeSender, FakeSource, bootstrapped_state, vacancy
+    from test_run_scoring import FakeScorer
+
+    state = bootstrapped_state("habr")
+    run_once([FakeSource("habr", [vacancy("1", title="Вайбкодер"), vacancy("2")])], state, FakeSender(), RULES,
+             RUN_AT, scorer=FakeScorer())
+    save_state(state, tmp_path / "state.json")
+    saved = json.loads((tmp_path / "state.json").read_text(encoding="utf-8"))
+    cards = tmp_path / "cards.json"
+    cards.write_text(json.dumps([card("https://career.habr.com/vacancies/1", title="Вайбкодер", track="ai"),
+                                 card("https://career.habr.com/vacancies/2", title="Angular-разработчик",
+                                      track="ai")]), encoding="utf-8")
+    monkeypatch.setattr(search, "bot_state", lambda: saved)
+    monkeypatch.setattr(search, "SEARCH", tmp_path)
+    monkeypatch.setattr(search, "ROOT", tmp_path)  # no config/applications.yaml there
+    monkeypatch.setattr(sys, "argv", ["jobbot.search", "--dir", str(tmp_path), "check", str(cards)])
+
+    search.main()
+
+    out = capsys.readouterr().out.splitlines()
+    assert out[0].startswith("KNOWN https://career.habr.com/vacancies/1") and "[бот, AI]" in out[0]
+    assert out[1].startswith("NEW   https://career.habr.com/vacancies/2") and "[бот — только Angular]" in out[1]
+    assert out[-1] == "new=1 known=1"

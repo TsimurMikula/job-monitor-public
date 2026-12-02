@@ -63,6 +63,9 @@ class State:
     reminded: dict[str, datetime] = field(default_factory=dict)  # "<application id>@<followup date>" -> sent at
     maybe: list[Maybe] = field(default_factory=list)  # oldest first, for the daily digest
     last_digest: date | None = None  # day the last «maybe» digest went out (Minsk)
+    # key -> track -> first scored by the LLM: the vacancy key and its url:/ct: keys (for jobbot.search, AI track).
+    # Only tracks the LLM actually scored; entries older than FORGET_AFTER are dropped, like `seen`.
+    scored: dict[str, dict[str, datetime]] = field(default_factory=dict)
 
     def is_seen(self, key: str) -> bool:
         return key in self.seen
@@ -70,11 +73,19 @@ class State:
     def mark_seen(self, key: str, when: datetime) -> None:
         self.seen.setdefault(key, when)
 
+    def mark_scored(self, keys: list[str], track: str, when: datetime) -> None:
+        for key in keys:
+            self.scored.setdefault(key, {}).setdefault(track, when)
+
     def source(self, name: str) -> SourceState:
         return self.sources.setdefault(name, SourceState())
 
     def forget_old(self, now: datetime) -> None:
         self.seen = {k: t for k, t in self.seen.items() if now - t <= FORGET_AFTER}
+        self.scored = {
+            key: kept for key, tracks in self.scored.items()
+            if (kept := {t: at for t, at in tracks.items() if now - at <= FORGET_AFTER})
+        }
         self.dups = {
             key: kept for key, feeds in self.dups.items()
             if (kept := {f: t for f, t in feeds.items() if now - t <= DUPLICATE_WINDOW})

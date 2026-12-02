@@ -198,6 +198,7 @@ def _score_pending(state: State, sender, scorer, budget: int, report: RunReport,
             continue
         for track, a in sorted(judged.items(), key=lambda item: p.tracks.index(item[0])):
             report.scored.append((p.vacancy.key, track, a.verdict, a.model))
+            state.mark_scored(_scored_keys(p.vacancy), track, now)
             if a.fallback_why:
                 report.fallbacks.append((p.vacancy.key, a.fallback_why))
         assessment = next(iter(judged.values()))  # the best one
@@ -270,6 +271,11 @@ def _send(v: Vacancy, text: str, sender, state: State, report: RunReport) -> boo
     if stats := _channel_stats(v, state):
         stats.sent += 1
     return True
+
+
+def _scored_keys(v: Vacancy) -> list[str]:
+    """What jobbot.search matches a card by: the vacancy key, its links and company + title (not the text hash)."""
+    return [v.key, *(k for k in dedup.dedup_keys(v) if k.startswith(("url:", "ct:")))]
 
 
 def _remember(v: Vacancy, state: State, now: datetime) -> None:

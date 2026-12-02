@@ -33,9 +33,10 @@
   (`NAME:(Angular OR Frontend OR Front-end OR Фронтенд OR NestJS OR Fullstack OR Full-stack OR Фулстек OR TypeScript)`).
 - [A] По тексту: `https://rabota.by/search/vacancy?text=Angular&area=16&order_by=publication_time&search_period=<period>`
   (ловит «Frontend Developer» с Angular в описании; много чужих — .NET/Java с Angular в стеке).
-- [AI] По названию: `https://rabota.by/search/vacancy?text=<AI_NAME>&area=16&order_by=publication_time&search_period=<period>`,
+- [AI] По названию: `https://rabota.by/search/vacancy?text=<AI_NAME> NOT NAME:(торговый OR выкладке OR страховой OR коммерческий)&area=16&order_by=publication_time&search_period=<period>`,
   `<AI_NAME>` — ниже (28.11: 37 за 30 дней по всей РБ; 29.11 за неделю — 41, из них 30 «торговый агент»: hh ищет
-  «AI agent» как «агент» — отсев по названию). `professional_role=96` здесь не ставить: теряет Product Builder.
+  «AI agent» как «агент»). `NOT NAME:(…)` убирает большую часть таких карточек (02.12 за неделю — 16, Product Builder
+  на месте), остальные — отсев по названию. `professional_role=96` здесь не ставить: теряет Product Builder.
 - [AI] По тексту: `https://rabota.by/search/vacancy?text=<AI_TEXT>&area=16&professional_role=96&order_by=publication_time&search_period=<period>`
   (`professional_role=96` — «Программист, разработчик»; половина — чужой стек с Cursor «плюсом», отсев по названию).
 
@@ -64,7 +65,9 @@
 - [A] `https://hh.ru/search/vacancy?text=Angular&work_format=REMOTE&order_by=publication_time&search_period=<period>`
 - [A] `https://hh.ru/search/vacancy?text=NestJS&work_format=REMOTE&order_by=publication_time&search_period=<period>`
 - [AI] `https://hh.ru/search/vacancy?text=<AI_NAME>&work_format=REMOTE&professional_role=96&items_on_page=100&order_by=publication_time&search_period=<period>`
-  (28.11: 113 за 30 дней — самый большой источник AI-трека; ≈ 25 за неделю).
+  (28.11: 113 за 30 дней — самый большой источник AI-трека; ≈ 25 за неделю). Только здесь допиши внутрь скобок
+  `<AI_NAME>`: `OR "ИИ-ассистентами" OR "ИИ-автоматизация" OR "автоматизации AI"` (отдельно проверено 02.12:
+  за 7 дней 3 вакансии, все по теме, раньше терялись из-за названия).
 - [AI] `https://hh.ru/search/vacancy?text=<AI_TEXT>&work_format=REMOTE&professional_role=96&items_on_page=100&order_by=publication_time&search_period=<period>`
   с hh-вариантом `<AI_TEXT>`. `items_on_page=100`: карточки догружаются прокруткой окна (по ~1000 px, до конца).
   `<AI_NAME>` и `<AI_TEXT>` — в разделе rabota.by. Прежний `NAME:((AI OR LLM OR ИИ) AND (Frontend OR …))` входит в `<AI_NAME>`.

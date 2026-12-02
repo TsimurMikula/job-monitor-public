@@ -358,3 +358,77 @@ def test_without_a_scorer_the_message_still_names_the_track():
     run_once([FakeSource("habr", [vacancy("1", title="Вайбкодер")])], state, sender, RULES, NOW)
 
     assert "Трек: AI" in vacancy_messages(sender)[0]
+
+
+# --- the state remembers which tracks the LLM scored (for jobbot.search, AI track) ---
+
+def scored_tracks(state, key="habr:1"):
+    return set(state.scored.get(key, {}))
+
+
+def test_state_remembers_the_ai_track_with_the_links_and_company_title():
+    state, scorer = bootstrapped_state("habr"), FakeScorer()
+    run_once([FakeSource("habr", [vacancy("1", title="Вайбкодер")])], state, FakeSender(), RULES, NOW, scorer=scorer)
+
+    assert scorer.tracks == ["ai"]
+    assert state.scored == {"habr:1": {"ai": NOW}, "ct:acme|вайбкодер": {"ai": NOW}}
+
+
+def test_state_remembers_the_angular_track_only_when_only_angular_was_scored():
+    state = bootstrapped_state("habr")
+    run_once([FakeSource("habr", [vacancy("1")])], state, FakeSender(), RULES, NOW, scorer=FakeScorer())
+
+    assert scored_tracks(state) == {"angular"}
+
+
+def test_state_remembers_both_tracks_even_if_one_rejected():
+    state = bootstrapped_state("habr")
+    scorer = FakeScorer({(BOTH, "ai"): assessment("no", failed=["stack"])})
+    run_once([FakeSource("habr", [vacancy("1", title=BOTH)])], state, FakeSender(), RULES, NOW, scorer=scorer)
+
+    assert scored_tracks(state) == {"angular", "ai"}
+
+
+def test_failed_ai_call_leaves_no_ai_mark():
+    state = bootstrapped_state("habr")
+    run_once([FakeSource("habr", [vacancy("1", title=BOTH)])], state, FakeSender(), RULES, NOW,
+             scorer=SecondCallFails())
+
+    assert scored_tracks(state) == {"angular"}
+
+
+def test_no_mark_without_a_score_prefilter_reject_queue_or_llm_down():
+    state = bootstrapped_state("habr")
+    source = FakeSource("habr", [vacancy("1", title="Вайбкодер"), vacancy("2", title="Вайбкодер"),
+                                 vacancy("3", title="Java-разработчик")])
+    run_once([source], state, FakeSender(), RULES, NOW, scorer=FakeScorer(), budget=1)  # 2 waits, 3 rejected
+    assert set(state.scored) == {"habr:1", "ct:acme|вайбкодер"}
+    assert [p.vacancy.key for p in state.pending] == ["habr:2"]
+
+    state = bootstrapped_state("habr")
+    for i in range(3):  # the LLM is down: the third run sends it unscored
+        run_once([FakeSource("habr", [vacancy("1", title="Вайбкодер")], [], [])], state, FakeSender(), RULES,
+                 NOW + timedelta(hours=4 * i), scorer=FakeScorer(down=True))
+    assert state.scored == {} and state.pending == []
+
+
+def test_scoring_marks_do_not_change_messages_or_llm_calls():
+    plain, marked = FakeSender(), FakeSender()
+    scorer_a, scorer_b = FakeScorer(), FakeScorer()
+    vacancies = [vacancy("1", title="Вайбкодер"), vacancy("2"), vacancy("3", title=BOTH)]
+    run_once([FakeSource("habr", vacancies)], bootstrapped_state("habr"), plain, RULES, NOW, scorer=scorer_a)
+    state = bootstrapped_state("habr")
+    state.scored = {"habr:1": {"ai": NOW - timedelta(days=1)}}  # marks never skip or reorder anything
+    run_once([FakeSource("habr", vacancies)], state, marked, RULES, NOW, scorer=scorer_b)
+
+    assert plain.sent == marked.sent and scorer_a.tracks == scorer_b.tracks == ["ai", "angular", "angular", "ai"]
+
+
+def test_scoring_marks_are_forgotten_after_60_days_like_seen():
+    state = bootstrapped_state("habr")
+    state.scored = {"habr:old": {"ai": NOW - timedelta(days=61)},
+                    "habr:mixed": {"angular": NOW - timedelta(days=61), "ai": NOW - timedelta(days=59)}}
+
+    run_once([FakeSource("habr", [])], state, FakeSender(), RULES, NOW, scorer=FakeScorer())
+
+    assert state.scored == {"habr:mixed": {"ai": NOW - timedelta(days=59)}}

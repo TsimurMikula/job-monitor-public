@@ -45,6 +45,10 @@ def load_state(path: Path) -> State:
             for m in data.get("maybe", [])
         ],
         last_digest=date.fromisoformat(data["last_digest"]) if data.get("last_digest") else None,
+        scored={  # absent in files saved before 02.12.2026
+            key: {track: datetime.fromisoformat(t) for track, t in tracks.items()}
+            for key, tracks in data.get("scored", {}).items()
+        },
     )
 
 
@@ -70,6 +74,8 @@ def save_state(state: State, path: Path) -> None:
             for m in state.maybe
         ],
         "last_digest": state.last_digest.isoformat() if state.last_digest else None,
+        "scored": {key: {t: at.isoformat() for t, at in sorted(tracks.items())}
+                   for key, tracks in sorted(state.scored.items())},
         "seen": {k: v.isoformat() for k, v in sorted(state.seen.items())},
     }
     path.parent.mkdir(parents=True, exist_ok=True)

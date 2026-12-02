@@ -11,8 +11,11 @@ the freshness window, and the search memory `search/seen.yaml`. Keys are built b
   --dir search/rabota (before the command): separate memory for the `rabota` skill (default: search).
 
 Two tracks (skill poisk): Angular — `verdict` (config/profile.md), AI — `verdict_ai` (config/ai-profile.md).
-A card with `"track": "ai"` or `"both"` is checked only against what was judged for the AI track: the bot and
-searches before the AI track (entries without `verdict_ai`) judged for Angular only.
+A card with `"track": "ai"` or `"both"` is checked only against what was judged for the AI track: applications,
+searches with `verdict_ai`, and what the bot's LLM scored by the AI profile (`scored` in the bot's state, by the
+vacancy's link or company + title, kept 60 days like `seen`). The bot's `seen`/`dups` and searches without
+`verdict_ai` do not count for AI: the bot saw those vacancies, or judged them for Angular only. Bot states saved
+before 02.12.2026 have no `scored`, so nothing the bot judged before then counts for AI.
 """
 
 import argparse
@@ -29,6 +32,7 @@ import yaml
 
 from jobbot.applications import load_applications
 from jobbot.dedup import CANONICAL, dedup_keys
+from jobbot.profile import AI
 from jobbot.vacancy import Vacancy
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -79,9 +83,12 @@ def load_seen(path: Path) -> dict:
 
 def known_index(seen: dict, applications: list, bot_state: dict | None, track: str | None = None) -> dict[str, str]:
     """key -> where it is known from (shown to the owner). `track="ai"`: only what was judged for the AI track —
-    applications and searches with `verdict_ai`; the bot (Angular profile only) does not count."""
+    applications, searches with `verdict_ai`, and what the bot's LLM scored by the AI profile (`scored`)."""
     index: dict[str, str] = {}
     if track == "ai":
+        for key, tracks in (bot_state or {}).get("scored", {}).items():
+            if AI in tracks:
+                index.setdefault(key, "бот, AI")
         bot_state = None
     for key in (bot_state or {}).get("seen", {}):
         index.setdefault(key, "бот")
