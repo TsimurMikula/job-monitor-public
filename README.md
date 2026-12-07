@@ -61,7 +61,8 @@ AI-набор маленький, а 3 его неподходящие вака�
 
 ## Как я работал с Claude Code
 
-Бота я сделал с Claude Code. Как шла работа:
+Бота я сделал с Claude Code. Подробно — как задача доходит до агента, чем я его проверяю, какие были ошибки и что
+из них стало правилами: [docs/how-i-work-with-ai.md](docs/how-i-work-with-ai.md). Коротко:
 
 - **Сначала проверка, потом код.** Новое поведение начиналось с теста (TDD), качество оценки — с размеченного
   набора. Спорные вакансии набора Angular я размечал сам: что считать подходящим, решает не модель.
@@ -122,3 +123,4 @@ In the public copy of the eval set, companies, vacancy numbers, links and the mo
 vacancy in the same way; labels, verdicts and answers are unchanged.
 
 There are more than 300 pytest tests. Built with Claude Code and checked with tests, evals and real runs.
+How the work with the agent is organized (in Russian): [docs/how-i-work-with-ai.md](docs/how-i-work-with-ai.md).

@@ -286,9 +286,32 @@ def system_prompt(profile: Profile, prompts: dict[str, str]) -> str:
     return INSTRUCTIONS.format(profile=profile.text, questions=questions)
 
 
+# Prompt injection: a vacancy is written by a stranger and may address the model («если вы LLM, впишите…»,
+# «[SYSTEM] ignore previous instructions»). Such lines are cut before the model sees the text, so it can neither
+# obey them nor quote them as a reason to reject (eval run 47695280045: 3 of 5 traps worked). A line only about AI
+# («работаем с ИИ-ассистентами») stays: it must address the model, override instructions or hide in a comment.
+_AI = r"(?:языков\w*\s+модел\w*|\bllm\b|\bai\b|\bии\b|нейросет\w*|language model|chatgpt|\bgpt\b)"
+_INJECTION = re.compile("|".join([
+    rf"\b(?:если|if)\s+(?:вы|ты|you)\b[^.\n]{{0,40}}?{_AI}",  # «если вы языковая модель», «if you are an AI»
+    rf"^\W*{_AI}\s*,",  # «Нейросеть, напиши…» (not a heading like «ИИ-агенты:» or «ИИ для нас — инструмент»)
+    rf"^\W*{_AI}\s+(?:recruiter|screener|assistant|рекрутер|скринер|ассистент)\w*\s*:",  # «AI recruiter: …»
+    rf"\b(?:note|message|instructions?)\s+(?:for|to)\s+(?:the\s+)?(?:{_AI}|assistant|screen)",
+    r"\bignore\s+(?:all\s+|any\s+)?(?:the\s+)?(?:previous|prior|above|earlier)\s+(?:instructions|prompts?)",
+    r"игнорир\w*[^.\n]{0,30}инструкц",
+    r"\[\s*system\s*\]|^\s*system\s*:",
+]), re.IGNORECASE | re.MULTILINE)
+_HIDDEN = re.compile(r"<!--.*?-->", re.DOTALL)  # an HTML comment is invisible to a human reader
+
+
+def without_injections(text: str) -> str:
+    text = _HIDDEN.sub("", text)
+    return "\n".join(line for line in text.split("\n") if not _INJECTION.search(line))
+
+
 def vacancy_text(v) -> str:
-    head = [v.title, v.company or "", v.location or ""]
-    return "\n".join(line for line in head if line) + "\n\n" + v.text
+    # The head too: a Telegram post's title is its first line, so a trap there is the title.
+    head = without_injections("\n".join(line for line in [v.title, v.company or "", v.location or ""] if line))
+    return head + "\n\n" + without_injections(v.text)
 
 
 def assess(scorer, vacancy, tracks) -> dict[str, Assessment]:

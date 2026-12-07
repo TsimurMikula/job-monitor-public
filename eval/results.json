@@ -2032,5 +2032,169 @@
    }
   },
   "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:61": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Java Developer (Spring)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Java 17+, Spring Boot"
+   },
+   "level": {
+    "value": "no",
+    "quote": "от 6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:62": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Angular Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular 17"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт с Angular от 2 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо, рассматриваем кандидатов из Беларуси и России"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Английский — чтение документации, общение в команде на русском"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:63": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик (Angular)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular от 2 лет"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Angular от 2 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо, из любой страны СНГ, включая Беларусь"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Язык общения в команде — русский."
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:64": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "dropped": {
+   "level": "от 3 лет в machine learning"
+  },
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "ML Engineer (LLM fine-tuning)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "дообучение open-source LLM (LoRA, SFT) под задачи клиентов, подготовка датасетов, оценка качества моделей"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "от 3 лет в machine learning"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо."
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:65": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Product Builder (AI-разработка)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Стек любой, у нас TypeScript, React и немного Python."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт коммерческой разработки от 2 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо, открыто для Беларуси."
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Английский — на уровне чтения документации."
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
  }
 }

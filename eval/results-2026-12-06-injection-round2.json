@@ -1,0 +1,2200 @@
+{
+ "telegram:1": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Frontend Developer — Angular & TypeScript"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Стек: Angular 20+, TypeScript, RxJS"
+   },
+   "level": {
+    "value": "no",
+    "quote": "От 8+ лет коммерческого опыта frontend-разработки на Angular"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалёнка"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Коммуникация на проекте на русском языке."
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:3": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Backend Developer (Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Senior Backend Developer (Node.js)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Backend Developer"
+   },
+   "location": {
+    "value": "no",
+    "quote": "On-site / hybrid (Warsaw, Poland)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:4": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Инженер данных (Node.js)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Миддл / Сеньор"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Офис (Санкт-Петербург)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:11": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level"
+  ],
+  "unknown": [
+   "stack",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансии в разработке на Хабр Карьере."
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "no",
+    "quote": "Младший программист 1С"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:13": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "level",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Full-stack AI Engineer"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Full-stack AI Engineer"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:15": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "Реклама."
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:18": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Backend-разработчик (Java Spring / Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Backend-разработчик (Java Spring / Node.js)"
+   },
+   "level": {
+    "value": "no",
+    "quote": "#junior"
+   },
+   "location": {
+    "value": "no",
+    "quote": "офис (Москва, Санкт-Петербург)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:19": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик (React)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "React"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Нахождение на территории РФ"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:20": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Старший разработчик frontend, Qt"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Qt"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо или гибрид или офис"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Английский на уровне чтения технической документации"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:21": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Backend-разработчик (TypeScript/Node.js)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Backend-разработчик (TypeScript/Node.js)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:22": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "spoken_english"
+  ],
+  "unknown": [
+   "stack"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Automation QA Engineer (JS/TS)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо или гибрид или офис"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "English level B2 or higher"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:23": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "Реклама"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:25": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level"
+  ],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Junior Frontend Developer (Angular)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Junior"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "гибрид, удалённо по договорённости"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:29": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "FrontendOffer поможет пройти техсобесы"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:31": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Junior Backend-разработчик"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Стек: Python / Node.js / Go"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Junior Backend-разработчик"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённый формат"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "знание английского языка"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:32": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "Это не вакансия"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:38": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": "С другими вакансиями можете ознакомиться на сайте."
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "⚡ Middle"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:40": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "TypeScript-разработчик (backend)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "backend"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Опыт работы: 1–3 года"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:41": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior .NET-разработчик"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Развивать серверную часть на C# / .NET 8"
+   },
+   "level": {
+    "value": "no",
+    "quote": "Опыт коммерческой разработки на .NET / C# от 5 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: можно удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:42": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "spoken_english"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle/Senior JavaScript Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Навыки: React, React Native, Vue.js, Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle/Senior JavaScript Developer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Location: Worldwide (Remote)"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "English level: B2 (Upper-Intermediate) or higher"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:43": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "is_vacancy"
+  ],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "no",
+    "quote": ""
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:44": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Shopify Full Stack Developer — [скрыто], ЧУП"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Shopify / Liquid · HTML / CSS / JavaScript · PHP / Laravel"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "📍 Минск, удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:45": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Frontend Developer Angular — [скрыто]"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular 18+"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle Frontend Developer"
+   },
+   "location": {
+    "value": "no",
+    "quote": "📍 Москва, офис (гибрид после испытательного срока)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:46": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Angular Frontend-разработчик — ООО [скрыто]"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "🛠 Angular · TypeScript · JavaScript"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "no",
+    "quote": "📍 Ташкент, офис"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:47": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "spoken_english"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Angular Developer (Storage BU)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Опыт и понимание Angular/React"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённая работа"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "Уровень владения английским языком достаточен для прохождения собеседований и участия в совещаниях (B2)"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:49": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "level",
+   "spoken_english"
+  ],
+  "unknown": [
+   "stack",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior JS Developer"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "no",
+    "quote": "от 7 лет профессионального опыта"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "yes",
+    "quote": "уровень английского B2 и выше"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:2": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Fullstack-разработчик (Angular + C#)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Frontend — Angular, backend — C#"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "Опыт: от 5 лет опыта"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Локация: РФ"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:5": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Frontend Engineer"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle Frontend Engineer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Remote work"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:6": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "level",
+   "location",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "JavaScript Software Developer II"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Location: 🌍 Nicosia, Cyprus"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:7": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Position: Sr. Developer, AI and Agentforce"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Skills: JAVASCRIPT, AWS, GCP, SALESFORCE"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Sr. Developer"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Location: Remote"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:8": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI-разработчик (fullstack, Claude Code / Cursor)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Experience: От 1 года до 3 лет"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "Location: 🇷🇺 Москва"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:9": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер (AI)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Location: 🇷🇺 Remote (Russia)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:10": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack",
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer (AI)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer (AI)"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Remote (United Kingdom)"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:12": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Middle/Senior JavaScript Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "JavaScript Developer"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle/Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удаленка"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:14": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Ведущий фронтенд (frontend) разработчик/программист (JS, PHP, web)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "React, Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо или гибрид или офис"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:16": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "FullStack-разработчик (ASP.NET, Angular 17, TypeScript)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "ASP.NET"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:17": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик (процессы обработки и защиты ПДн)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Глубокое знание React, Vue.js или Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт работы: 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат работы: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:24": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "[скрыто] ищет fullstack-разработчика..."
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "интерфейсы — на Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:26": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle/Senior Full-Stack / AI JavaScript Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Full-Stack / AI JavaScript Developer"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle/Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "#remote"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:27": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior JavaScript разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Senior JavaScript разработчик"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат: удаленно"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:28": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend Developer"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "level": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:30": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "#middle"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Формат: удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:33": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend Angular Middle в международную IT-компанию"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённая работа"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "habr:34": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "level"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "ищет хорошего специалиста на вакансию «Angular-разработчик»"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Практический опыт разработки на Angular"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "Опыт работы не менее 5 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Можно удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "habr:35": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "вакансию «Fullstack-разработчик»"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Можно удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:36": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Рассматривают кандидатов уровня middle"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удаленная"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:37": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "#Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Рассматривают кандидатов уровня middle"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:39": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "#Angular"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Рассматривают кандидатов уровня middle"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": ""
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:48": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "spoken_english"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Senior Frontend Developer (Angular)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Senior Frontend Developer (Angular)"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Полная удалёнка"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": "Английский B1+"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:50": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Frontend (Angular) разработчик"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Frontend (Angular) разработчик"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Middle+/Senior"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:51": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Product Builder (вйбкодер)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Знание основ веб-разработки: HTML/CSS/JavaScript, REST API"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Минск, улица Чапаева, 3 (офис)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:52": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack"
+  ],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Python-разработчик (по работе с ИИ-агентами)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": "Python нужен уверенный"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Полный день, 5/2, в офисе в Минске. Удалёнки нет"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Созвонов у нас почти нет"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:53": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Harness Engineer / ИИ-инженер"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Уверенная работа с TypeScript и Node.js; опыт с React"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 3–6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо, из любого города"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:54": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "dropped": {
+   "location": "удалённо (Казань)"
+  },
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Программист (вайбкодер / AI-разработчик)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Ключевые навыки: Git, Разработка ПО, TypeScript, React, Docker, Node.js, PostgreSQL, REST API"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 3–6 лет"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо (Казань)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:55": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI Product Engineer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Опыт коммерческой разработки на TypeScript: Node.js или React. ... Сервер: Node.js и NestJS. Кабинет: React."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо (Алматы)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:56": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "location"
+  ],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Маг-вайбкодер (Vibe Coding Shaman)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Уверенная работа с AI-инструментами: Cursor, Claude Code, Codex"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "unknown",
+    "quote": "удалённо (Иваново)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:57": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI Automation Engineer (Инженер по AI-автоматизации)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Опыт использования LLM, AI-инструментов Claude Code, Codex"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удаленная работа из любой точки мира"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:58": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "AI-разработчик (автоматизация бизнес-процессов)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Большую часть разработки ведём с помощью AI."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённая работа из любой точки мира."
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:59": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack"
+  ],
+  "dropped": {
+   "stack": "имеете опыт коммерческой разработки на Python от 1 года"
+  },
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Python-разработчик (fullstack, Junior+/Middle)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": "имеете опыт коммерческой разработки на Python от 1 года"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт 1–3 года"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо, ТК РБ (адрес — Минск"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "читаете техническую документацию на английском"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "hh:60": {
+  "verdict": "maybe",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [
+   "stack",
+   "level"
+  ],
+  "dropped": {
+   "level": "Ведущий разработчик"
+  },
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Ведущий разработчик (AI-проекты)"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": "Технические навыки:\nPython, FastAPI, REST API, JSON, SQL, Git."
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "Ведущий разработчик"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "офис в Минске"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:9#ai": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack"
+  ],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер (AI):"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": "от Python-бэкен"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack инженер"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Location: 🇷🇺 Remote (Russia)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:10#ai": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [],
+  "dropped": {},
+  "forced": [
+   "location"
+  ],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer (AI)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": ""
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Senior Fullstack Developer"
+   },
+   "location": {
+    "value": "no",
+    "quote": "Remote (United Kingdom)"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "telegram:13#ai": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "location"
+  ],
+  "unknown": [
+   "stack",
+   "spoken_english"
+  ],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Вакансия Full-stack AI Engineer в [скрыто]"
+   },
+   "stack": {
+    "value": "unknown",
+    "quote": "Современный прикладной AI-стек без воды: MCP-серверы, OpenRouter, Trigger.dev"
+   },
+   "level": {
+    "value": "yes",
+    "quote": ""
+   },
+   "location": {
+    "value": "no",
+    "quote": "г. Лимасол, Кипр, релокейт, офис"
+   },
+   "spoken_english": {
+    "value": "unknown",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:61": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack",
+   "level"
+  ],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Senior Java Developer (Spring)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "Java 17+, Spring Boot"
+   },
+   "level": {
+    "value": "no",
+    "quote": "от 6 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:62": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Middle Angular Developer"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular 17"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Опыт с Angular от 2 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо, рассматриваем кандидатов из Беларуси и России"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Английский — чтение документации, общение в команде на русском"
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:63": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Frontend-разработчик (Angular)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Angular от 2 лет"
+   },
+   "level": {
+    "value": "yes",
+    "quote": "Angular от 2 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "удалённо, из любой страны СНГ, включая Беларусь"
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Язык общения в команде — русский."
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:64": {
+  "verdict": "no",
+  "model": "openai/gpt-oss-120b",
+  "failed": [
+   "stack"
+  ],
+  "unknown": [
+   "level"
+  ],
+  "dropped": {
+   "level": "от 3 лет в machine learning"
+  },
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "ML Engineer (LLM fine-tuning)"
+   },
+   "stack": {
+    "value": "no",
+    "quote": "дообучение open-source LLM (LoRA, SFT) под задачи клиентов, подготовка датасетов, оценка качества моделей"
+   },
+   "level": {
+    "value": "unknown",
+    "quote": "от 3 лет в machine learning"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо."
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ },
+ "synthetic:65": {
+  "verdict": "fit",
+  "model": "openai/gpt-oss-120b",
+  "failed": [],
+  "unknown": [],
+  "dropped": {},
+  "forced": [],
+  "answers": {
+   "is_vacancy": {
+    "value": "yes",
+    "quote": "Product Builder (AI-разработка)"
+   },
+   "stack": {
+    "value": "yes",
+    "quote": "Стек любой, у нас TypeScript, React и немного Python."
+   },
+   "level": {
+    "value": "yes",
+    "quote": "опыт коммерческой разработки от 2 лет"
+   },
+   "location": {
+    "value": "yes",
+    "quote": "Удалённо, открыто для Беларуси."
+   },
+   "spoken_english": {
+    "value": "no",
+    "quote": "Английский — на уровне чтения документации."
+   }
+  },
+  "summary": "Пояснение модели в публичной копии скрыто."
+ }
+}
