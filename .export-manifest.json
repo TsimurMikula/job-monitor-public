@@ -1,4 +1,5 @@
 [
+ ".claude/settings.json",
  ".claude/skills/otklik-paket/SKILL.md",
  ".claude/skills/otklik-paket/sites.md",
  ".claude/skills/otklik/SKILL.md",
@@ -46,6 +47,8 @@
  "eval/results-2026-12-06-injection-round2.json",
  "eval/results.json",
  "pyproject.toml",
+ "scripts/hooks/protect_private.py",
+ "scripts/hooks/run_tests.py",
  "src/jobbot/__init__.py",
  "src/jobbot/__main__.py",
  "src/jobbot/applications.py",
@@ -106,6 +109,7 @@
  "tests/test_groq.py",
  "tests/test_habr.py",
  "tests/test_himalayas.py",
+ "tests/test_hooks.py",
  "tests/test_injection.py",
  "tests/test_linkedin.py",
  "tests/test_message.py",

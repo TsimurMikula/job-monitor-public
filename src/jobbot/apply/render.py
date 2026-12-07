@@ -10,7 +10,7 @@ from html import escape
 from pathlib import Path
 from string import Template
 
-from jobbot.apply.master import Master, _month
+from jobbot.apply.master import Master, Variant, _month
 
 MAX_PAGES = 2
 TEMPLATE = Path(__file__).parent / "templates" / "cv.html"
@@ -41,7 +41,7 @@ def build_html(cv: dict, master: Master, contacts: dict, photo_uri: str | None, 
     photo = f'<img class="photo" src="{escape(photo_uri)}" alt="">' if cv.get("photo", True) and photo_uri else ""
 
     def jobs(own: bool) -> str:
-        return "".join(_project(b, master, lang) for b in cv.get("projects", [])
+        return "".join(_project(b, master, lang, variant) for b in cv.get("projects", [])
                        if master.is_own(b["project"]) == own and variant.shows(master.project(b["project"])))
 
     def skills() -> str:
@@ -110,7 +110,7 @@ def _list(items) -> str:
     return "<ul>" + "".join(f"<li>{escape(i)}</li>" for i in items) + "</ul>"
 
 
-def _project(block: dict, master: Master, lang: str) -> str:
+def _project(block: dict, master: Master, lang: str, variant: Variant) -> str:
     p = master.project(block["project"])
     label = LABELS[lang]
     period = f"{_period(p['start'], lang)} — {_period(p['end'], lang) if p.get('end') else label['present']}"
@@ -122,6 +122,10 @@ def _project(block: dict, master: Master, lang: str) -> str:
         links.append(f'{label["site"]}{note}: {_contact_link("link", site["url"])}')
     if p.get("link"):
         links.append(f'{label["link"]}: {_contact_link("link", p["link"])}')
+    for page in p.get("pages", []):  # {"url", "label": {"ru", "en"}, "only"?}: e.g. how the project was made
+        if variant.shows(page):
+            url = re.sub(r"^https?://", "", page["url"].strip())
+            links.append(f'<a href="https://{escape(url)}">{escape(page["label"][lang])}</a>')
     if links:
         stack += f'<p class="stack">{" · ".join(links)}</p>'
     bullets = _list(b["text"] for b in block.get("bullets", []))

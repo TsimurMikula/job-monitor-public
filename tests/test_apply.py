@@ -351,6 +351,22 @@ def test_own_project_goes_to_its_section_with_link_and_jobs_stay_in_experience()
     assert "Каждый день работаю с AI-агентами" in html
 
 
+def test_a_project_page_is_a_named_link_only_in_its_variant():
+    data = _ai_data()
+    data["own_projects"][0].pop("only")
+    data["own_projects"][0]["pages"] = [{"url": "https://github.com/example/bot/blob/main/docs/ai.md", "only": ["ai"],
+                                         "label": {"ru": "Как работаю с ИИ", "en": "How I work with AI"}}]
+    master = parse_master(data)
+
+    ai = build_html(ai_cv("ru"), master, CONTACTS, photo_uri=None)
+    default = build_html(cv("ru", projects=[*cv()["projects"], {"project": "bot", "bullets": []}]), master,
+                         CONTACTS, photo_uri=None)
+
+    link = '<a href="https://github.com/example/bot/blob/main/docs/ai.md">Как работаю с ИИ</a>'
+    assert f'github.com/example/bot</a> · {link}' in ai
+    assert "docs/ai.md" not in default and "github.com/example/bot</a>" in default
+
+
 @pytest.mark.parametrize("lang, title, line", [
     ("ru", "Как работаю с AI-агентами", "Делю задачу на этапы"),
     ("en", "How I work with AI agents", "Split a task into stages"),
